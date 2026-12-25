@@ -1,7 +1,11 @@
 'use strict';
 const fs = require('node:fs');
+const crypto = require('node:crypto');
 const path = require('node:path');
 const root = __dirname;
+// Cache-bust the assets on every content change: Pages caches for ten minutes, and a
+// fresh page with a stale site.js leaves the filter looking broken.
+const assetVersion = file => crypto.createHash('sha1').update(fs.readFileSync(path.join(root, file))).digest('hex').slice(0, 8);
 const db = JSON.parse(fs.readFileSync(path.join(root, 'data.json'), 'utf8'));
 const schools = db.institutions;
 const b = (ar, en) => ({ar, en});
@@ -25,6 +29,8 @@ const dateNote = b('المعلومات من المواقع الرسمية في �
 // Absolute base: link previews, the sitemap and robots.txt need full URLs, not paths.
 const SITE = 'https://m-m-scholarships.github.io/scholarships-outside-egypt/';
 const OG_IMAGE = `${SITE}og-image.png`;
+const CSS_V = assetVersion('style.css');
+const JS_V = assetVersion('site.js');
 const ogAlt = b(`${db.title.ar} — دليل التقديم · ${schools.length} فرصة`,`${db.title.en} — application guide · ${schools.length} opportunities`);
 // One line that keeps the honest research date next to the live bits.
 const liveNote = b(
@@ -96,7 +102,7 @@ function render(id,title,base,desc,content,relPath) {
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>${esc(pageTitle)}</title><meta name="description" content="${esc(desc.ar)}"><link rel="canonical" href="${esc(absolute)}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="${esc(db.title.ar)}"><meta property="og:locale" content="ar_EG"><meta property="og:locale:alternate" content="en_US"><meta property="og:title" content="${esc(pageTitle)}"><meta property="og:description" content="${esc(desc.ar)}"><meta property="og:url" content="${esc(absolute)}"><meta property="og:image" content="${esc(OG_IMAGE)}"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(ogAlt.ar)}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(pageTitle)}"><meta name="twitter:description" content="${esc(desc.ar)}"><meta name="twitter:image" content="${esc(OG_IMAGE)}"><meta name="twitter:image:alt" content="${esc(ogAlt.ar)}">
-<link rel="icon" href="data:,"><link rel="stylesheet" href="${base}style.css"><script src="${base}site.js"></script></head>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="${base}style.css?v=${CSS_V}"><script src="${base}site.js?v=${JS_V}"></script></head>
 <body data-page="${id}"><button type="button" class="language" id="language" hidden lang="en" dir="ltr">English</button>${views}</body></html>\n`;
 }
 function save(filename, ...args) {fs.writeFileSync(path.join(root, filename),render(...args,filename));}
