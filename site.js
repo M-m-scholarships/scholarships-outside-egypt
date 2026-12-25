@@ -19,12 +19,54 @@
       catch { if (disk) location.hash = next.hash; }
     }
   };
+  // One deadline model for the deadlines page, the cards and the institution pages.
+  // A published cutoff instant decides the exact moment; a bare date counts calendar
+  // days on the reader's device, so the number drops by one at local midnight.
+  const deadlineState = (date, ends) => {
+    const now = new Date();
+    const today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+    if (ends) {
+      const end = new Date(ends);
+      const endDay = Date.UTC(end.getFullYear(), end.getMonth(), end.getDate());
+      return {days: Math.round((endDay - today) / 86400000), passed: now.getTime() >= end.getTime()};
+    }
+    const [y, m, d] = date.split('-').map(Number);
+    const days = Math.round((Date.UTC(y, m - 1, d) - today) / 86400000);
+    return {days, passed: days < 0};
+  };
+  const countText = ({days, passed}, lang) => {
+    if (passed) return lang === 'ar' ? 'قفل' : 'Closed';
+    if (days === 0) return lang === 'ar' ? 'الديدلاين النهارده' : 'Due today';
+    if (lang === 'en') return `${days} ${days === 1 ? 'day' : 'days'} left`;
+    return days === 1 ? 'باقي يوم واحد' : days === 2 ? 'باقي يومين' : `باقي ${days} ${days <= 10 ? 'أيام' : 'يوم'}`;
+  };
   document.addEventListener('DOMContentLoaded', () => {
     const control = document.getElementById('language');
     const views = [...document.querySelectorAll('[data-language]')];
     const filters = ['q','status','country','cost'];
     const clean = x => x.normalize('NFKD').toLowerCase().replace(/\p{M}|\u0640/gu,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/[’‘]/g,"'").trim();
     for (const card of document.querySelectorAll('[data-school]')) card.searchText = clean(card.dataset.search);
+    const counts = [...document.querySelectorAll('[data-countdown]')];
+    const badges = [...document.querySelectorAll('[data-status-badge]')];
+    const paintDeadlines = () => {
+      for (const el of counts) {
+        const lang = el.closest('[data-language]').lang === 'en' ? 'en' : 'ar';
+        const state = deadlineState(el.dataset.date, el.dataset.ends);
+        el.textContent = countText(state, lang);
+        el.classList.toggle('passed', state.passed);
+        const row = el.closest('li');
+        if (row) row.classList.toggle('past', state.passed);
+      }
+      for (const el of badges) {
+        const state = deadlineState(el.dataset.date, el.dataset.ends);
+        const closed = el.dataset.status === 'open' && state.passed;
+        el.textContent = closed ? el.dataset.closedLabel : el.dataset.label;
+        el.classList.toggle('closed', closed);
+        el.classList.toggle('open', !closed && el.dataset.status === 'open');
+        const card = el.closest('[data-school]');
+        if (card) card.dataset.status = closed ? 'closed' : el.dataset.status;
+      }
+    };
     const updateIndex = () => {
       const params = state();
       for (const view of views) {
@@ -56,7 +98,7 @@
     }
     for (const form of document.querySelectorAll('[data-filters]')) {
       form.elements.q.addEventListener('input',() => setFilters(form));
-      form.addEventListener('change', () => setFilters(form));
+      form.addEventListener('change',() => setFilters(form));
       form.addEventListener('submit', e => { e.preventDefault(); setFilters(form); });
       form.addEventListener('reset', e => {
         e.preventDefault();
@@ -77,6 +119,7 @@
         const suffix = lang === 'en' ? (disk ? '#view:lang=en' : '?lang=en') : '';
         a.setAttribute('href',a.dataset.target+suffix);
       }
+      paintDeadlines();
     }
     control.hidden = false;
     control.addEventListener('click',() => {
@@ -99,25 +142,8 @@
         main.focus(); main.scrollIntoView();
       });
     }
-    const dateParts = date => date.split('-').map(Number);
-    const now = new Date();
-    const today = Date.UTC(now.getFullYear(),now.getMonth(),now.getDate());
-    const calendarItems = [...document.querySelectorAll('[data-date]')];
-    const paintCalendar = () => {
-      const now = new Date();
-      const today = Date.UTC(now.getFullYear(),now.getMonth(),now.getDate());
-      for (const el of calendarItems) {
-        const l = el.closest('[data-language]').lang;
-        const [y,m,d] = dateParts(el.dataset.date);
-        const days = el.dataset.ends ? Math.ceil((Date.parse(el.dataset.ends)-now.getTime())/86400000) : (Date.UTC(y,m-1,d)-today)/86400000;
-        const past = el.dataset.ends ? now.getTime() >= Date.parse(el.dataset.ends) : days < 0;
-        el.closest('li').classList.toggle('past', past);
-        el.classList.toggle('passed',past);
-        el.textContent = past ? (l==='ar'?'الديدلاين عدّى':'Deadline passed') : days===0 ? (l==='ar'?'الديدلاين النهارده':'Due today') : l==='ar' ? (days===1?'باقي يوم واحد':days===2?'باقي يومين':`باقي ${days} ${days<=10?'أيام':'يوم'}`) : `${days} ${days===1?'day':'days'} left`;
-      }
-    };
-    paintCalendar();
-    if (calendarItems.length) setInterval(paintCalendar,60000);
+    paintDeadlines();
+    if (counts.length || badges.length) setInterval(paintDeadlines,60000);
     sync();
   });
 })();
