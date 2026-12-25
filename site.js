@@ -43,7 +43,7 @@
   document.addEventListener('DOMContentLoaded', () => {
     const control = document.getElementById('language');
     const views = [...document.querySelectorAll('[data-language]')];
-    const filters = ['q','status','country','cost'];
+    const filters = ['q','status','country','cost','grade','birth'];
     const clean = x => x.normalize('NFKD').toLowerCase().replace(/\p{M}|\u0640/gu,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/[’‘]/g,"'").trim();
     for (const card of document.querySelectorAll('[data-school]')) card.searchText = clean(card.dataset.search);
     const counts = [...document.querySelectorAll('[data-countdown]')];
@@ -69,24 +69,72 @@
         if (card) card.dataset.status = effective;
       }
     };
+    // What an entry's own published condition says about this reader.
+    // 'no' means a recorded condition rules them out; 'unknown' means the entry has no
+    // recorded condition, or the reader hasn't given the detail needed to check it.
+    const fitState = (card, grade, birth) => {
+      const bf = card.dataset.condBirthFrom, bt = card.dataset.condBirthTo;
+      const minG = Number(card.dataset.condMinGrade) || 0;
+      const entryGrades = (card.dataset.condEntryGrades || '').split(' ').filter(Boolean).map(Number);
+      let fail = false, missing = false;
+      if (bf || bt) {
+        if (!birth) missing = true;
+        else {
+          if (bf && birth < new Date(`${bf}T00:00:00`)) fail = true;
+          if (bt && birth > new Date(`${bt}T00:00:00`)) fail = true;
+        }
+      }
+      if (minG) {
+        if (!grade) missing = true;
+        else if (grade - 1 < minG) fail = true;
+      }
+      if (entryGrades.length) {
+        if (!grade) missing = true;
+        else if (!entryGrades.includes(grade + 1)) fail = true;
+      }
+      const recorded = Boolean(bf || bt || minG || entryGrades.length);
+      return {state: fail ? 'no' : (missing || !recorded) ? 'unknown' : 'yes', missing, recorded};
+    };
+    const fitLabels = lang => lang === 'ar'
+      ? {yes:'ينفعلك', add:'كمّل بياناتك', none:'الشرط مش مسجل'}
+      : {yes:'Fits you', add:'Add your details', none:'No condition recorded'};
     const updateIndex = () => {
       const params = state();
       for (const view of views) {
         const form = view.querySelector('[data-filters]');
         if (!form) continue;
         for (const key of filters) form.elements[key].value = params.get(key) || '';
-        const {q,status,country,cost} = form.elements;
+        const {q,status,country,cost,grade,birth} = form.elements;
         const tokens = clean(q.value).split(/\s+/).filter(Boolean);
-        let n = 0;
+        const gradeValue = Number(grade.value) || 0;
+        const birthDate = birth.value ? new Date(`${birth.value}T00:00:00`) : null;
+        const fitOn = Boolean(gradeValue || birthDate);
+        const labels = fitLabels(view.lang === 'ar' ? 'ar' : 'en');
+        let n = 0, fits = 0, unclear = 0;
         for (const card of view.querySelectorAll('[data-school]')) {
-          const show = tokens.every(token => card.searchText.includes(token)) && (!status.value || card.dataset.status === status.value) && (!country.value || card.dataset.country.split(' ').includes(country.value)) && (!cost.value || card.dataset.cost.split(' ').includes(cost.value));
+          const fit = fitState(card, gradeValue, birthDate);
+          card.dataset.fit = fit.state;
+          const tag = card.querySelector('[data-fit-tag]');
+          if (tag) {
+            tag.hidden = !fitOn;
+            tag.textContent = fitOn ? (fit.state === 'yes' ? labels.yes : fit.missing ? labels.add : labels.none) : '';
+            tag.classList.toggle('yes', fit.state === 'yes');
+          }
+          const show = tokens.every(token => card.searchText.includes(token)) && (!status.value || card.dataset.status === status.value) && (!country.value || card.dataset.country.split(' ').includes(country.value)) && (!cost.value || card.dataset.cost.split(' ').includes(cost.value)) && (!fitOn || fit.state !== 'no');
           card.hidden = !show;
-          if (show) n++;
+          if (show) { n++; if (fitOn) { if (fit.state === 'yes') fits++; else unclear++; } }
         }
         const results = view.querySelector('[data-results]');
         results.dataset.count = n;
         results.textContent = view.lang === 'ar' ? `${n} من ${results.dataset.total} فرصة` : `${n} of ${results.dataset.total} opportunities`;
-        view.querySelector('[data-empty]').hidden = n > 0;
+        const summary = view.querySelector('[data-fit-summary]');
+        if (summary) {
+          summary.hidden = !fitOn;
+          summary.textContent = fitOn ? (view.lang === 'ar' ? `${fits} ينفعلك · ${unclear} محتاجة تأكيد` : `${fits} fit you · ${unclear} need checking`) : '';
+        }
+        const empty = view.querySelector('[data-empty]');
+        empty.hidden = n > 0;
+        empty.textContent = fitOn ? empty.dataset.emptyFit : empty.dataset.emptyBase;
       }
     };
     function setFilters(form) {

@@ -99,6 +99,10 @@
       },
       "url": "https://www.lajf.org/crs2027",
       "status": "open",
+      "eligibility": {
+        "birthFrom": "2010-08-26",
+        "birthTo": "2012-06-26"
+      },
       "money": {
         "ar": "منحة كاملة وصفر رسوم. السفر ممكن يتغطى كله أو جزء منه بمساعدة على حسب الحاجة بعد القبول، والفيزا مش مغطاة.",
         "en": "A full scholarship with no fees at all. Travel can be covered in full or in part by need-based help after you're accepted; visa costs aren't covered."
@@ -257,6 +261,10 @@
       },
       "url": "https://afs.org/global-stem/academies/",
       "status": "open",
+      "eligibility": {
+        "birthFrom": "2009-09-01",
+        "birthTo": "2012-04-01"
+      },
       "money": {
         "ar": "منحة كاملة بتغطي الدراسة والطيران الاقتصادي والسكن والتأمين والرحلات، ومش بتغطي التطعيمات والوزن الزيادة والضرايب ومصروفك. رسوم التقديم مش منشورة.",
         "en": "Fully funded: tuition, economy flights, housing, insurance and trips are covered. Vaccines, excess baggage, local taxes and spending money aren't. The application fee isn't published."
@@ -395,6 +403,7 @@
       },
       "url": "https://www.groton.org/admission/how-to-visit-interview-and-apply",
       "status": "open",
+      "eligibility": {},
       "money": {
         "ar": "منحة على حسب الحاجة لحد 100% منها، والسكن والأكل داخلين، والقبول need-blind. رسوم التقديم 50 دولار وفيه إعفاء.",
         "en": "Need-based aid up to 100% of demonstrated need, including room and board, and admission is need-blind. The application fee is $50, with a waiver."
@@ -513,6 +522,7 @@
       },
       "url": "https://deerfield.edu/admission/start-your-application",
       "status": "open",
+      "eligibility": {},
       "money": {
         "ar": "منحة على حسب الحاجة بتغطي لحد 100% من المصاريف الدراسية. رسوم التقديم 125 دولار للدوليين، والإعفاء نفسه متناقض على موقعهم.",
         "en": "Need-based aid covering up to 100% of tuition. The application fee is $125 for international students, and the school's own site contradicts itself on waivers."
@@ -631,6 +641,7 @@
       },
       "url": "https://www.milton.edu/admission/how-to-apply",
       "status": "open",
+      "eligibility": {},
       "money": {
         "ar": "منحة على حسب الحاجة، والمدرسة بتقول إنها بتحاول تغطي 100% من الحاجة، ومتوسط المنحة بيغطي 77% من المصاريف. رسوم التقديم 125 دولار للدوليين، والإعفاء بالتواصل مع القبول.",
         "en": "Need-based aid; Milton says it strives to meet 100% of demonstrated need, and the average grant covers 77% of costs. The application fee is $125 for international students; contact admissions for a waiver."
@@ -749,6 +760,7 @@
       },
       "url": "https://www.loomischaffee.org/admission/application-process",
       "status": "open",
+      "eligibility": {},
       "money": {
         "ar": "مساعدات على حسب الحاجة، من 1000 دولار لحد المصاريف كاملة، بس الموقع مش بيقول إن الدوليين يقدروا يقدموا عليها. رسوم التقديم 160 دولار + 1140 دولار رسوم دولية، والإعفاء بالتواصل معاهم.",
         "en": "Need-based aid, from $1,000 up to the full cost, but the school's site doesn't say whether international students can apply for it. The application fee is $160 plus a separate $1,140 international fee; ask them about a waiver."
@@ -867,6 +879,7 @@
       },
       "url": "https://www.sps.edu/admissions/applying",
       "status": "open",
+      "eligibility": {},
       "money": {
         "ar": "مساعدات الدوليين محدودة وأغلبها للأمريكان، والدولي عادة متوقع منه يساهم. رسوم التقديم مش منشورة، والإعفاء بالإيميل.",
         "en": "Aid for international students is limited and mostly goes to domestic applicants, and international students are usually expected to contribute. The application fee isn't published; email for a waiver."
@@ -984,6 +997,7 @@
       },
       "url": "https://www.standrews-de.org/admission/how-to-apply",
       "status": "open",
+      "eligibility": {},
       "money": {
         "ar": "مساعدات الدوليين محدودة، والمنشور إنها في أغلب الحالات لحد 50% من المصاريف الدراسية. رسوم التقديم مش منشورة، والإعفاء للأسر اللي دخلها أقل من 150 ألف دولار بعد استمارة الاستفسار.",
         "en": "International aid is limited, and the published policy caps it at 50% of tuition in nearly all cases. The application fee isn't published; a waiver is available to families under $150,000 who fill in the inquiry form."
@@ -1101,6 +1115,7 @@
       },
       "url": "https://www.blair.edu/admission/application-process",
       "status": "open",
+      "eligibility": {},
       "money": {
         "ar": "منحة على حسب الحاجة بتغطي 100% منها، منح مش قروض، ومتوسط منحة البوردينج 58,361 دولار. رسوم التقديم 140 دولار للدوليين، والإعفاء بعد استمارة الاستفسار.",
         "en": "Need-based aid meeting 100% of need through grants, not loans; the average boarding grant is $58,361. The application fee is $140 for international students, with a waiver after the inquiry form."
@@ -1219,6 +1234,7 @@
       },
       "url": "https://www.mastersny.org/admission/application-procedures",
       "status": "open",
+      "eligibility": {},
       "money": {
         "ar": "منحة على حسب الحاجة للدوليين اللي بيبعتوا الأوراق المطلوبة، ومتوسط المنحة 45,217 دولار. رسوم التقديم 150 دولار للدوليين، والإعفاء بالإيميل.",
         "en": "Need-based aid for international students who send the required documents; the average grant is $45,217. The application fee is $150 for international students; email for a waiver."
@@ -1337,6 +1353,7 @@
       },
       "url": "https://www.thacher.org/admission/how-to-apply",
       "status": "open",
+      "eligibility": {},
       "money": {
         "ar": "منحة على حسب الحاجة، والدوليين مسموح لهم يقدموا عليها، بس المدرسة مش need-blind. رسوم التقديم 120 دولار للدوليين، والإعفاء بالطلب منهم.",
         "en": "Need-based aid; international students can apply, but the school isn't need-blind. The application fee is $120 for international students; request a waiver."
@@ -1455,6 +1472,7 @@
       },
       "url": "https://www.webb.org/admission/how-to-apply",
       "status": "open",
+      "eligibility": {},
       "money": {
         "ar": "مساعدات على حسب الحاجة بس، ومتوسط منحة البوردينج 73,000 دولار مقابل مصاريف 87,430، وصفحة المساعدات مش بتقول حاجة عن الدوليين. رسوم التقديم 125 دولار (مكتوبة على Gateway، ومش على موقع المدرسة).",
         "en": "Need-based aid only; the average boarding grant is $73,000 against a cost of $87,430, and the aid page says nothing either way about international students. The application fee is $125, listed on Gateway but not on the school's own site."
@@ -1573,6 +1591,7 @@
       },
       "url": "https://www.westminster-school.org/admissions/applying",
       "status": "open",
+      "eligibility": {},
       "money": {
         "ar": "منح على حسب الحاجة من مساعدة بسيطة لحد المصاريف كاملة، ومفيش منح merit، والدوليين مؤهلين بعد استمارة المساعدات الدولية. رسوم التقديم 150 دولار للدوليين + 2,595 دولار تأمين صحي.",
         "en": "Need-based awards from modest help up to full tuition, no merit scholarships, and international students are eligible after the International Student Aid Profile. The application fee is $150 for international students plus $2,595 health insurance."
@@ -1691,6 +1710,7 @@
       },
       "url": "https://sks.org/admissions/application-process/",
       "status": "open",
+      "eligibility": {},
       "money": {
         "ar": "منحة على حسب الحاجة، منح مش قروض، والدوليين مؤهلين، ومتوسط المنحة 30,766 دولار مقابل مصاريف بوردينج 81,800. رسوم التقديم 125 دولار غير مستردة.",
         "en": "Need-based aid in grants, never loans; international families are eligible. The average grant is $30,766 against $81,800 boarding costs. The application fee is $125 and non-refundable."
@@ -1808,6 +1828,7 @@
       },
       "url": "https://www.nmhschool.org/admission/how-to-apply",
       "status": "open",
+      "eligibility": {},
       "money": {
         "ar": "مساعدات على حسب الحاجة، ومتوسط منحة البوردينج 57,472 دولار مقابل مصاريف 79,382، ومفيش أي كلام منشور عن منحة كاملة. رسوم التقديم مش منشورة.",
         "en": "Need-based aid; the average boarding grant is $57,472 against a cost of $79,382, and nothing published mentions a full scholarship. The application fee isn't published."
@@ -1925,6 +1946,7 @@
       },
       "url": "https://exeter.edu/admissions/apply/",
       "status": "open",
+      "eligibility": {},
       "money": {
         "ar": "منحة على حسب الحاجة، والقبول need-blind، ومفيش منح merit. رسوم التقديم 60 دولار للكل، وإعفاء لو بتقدم على مساعدات، والتأمين الصحي للدولي 2,595 دولار.",
         "en": "Need-based aid, need-blind admission, no merit scholarships. The application fee is $60 for everyone, waived if you apply for aid; health insurance for international students is $2,595."
@@ -2053,6 +2075,7 @@
       },
       "url": "https://www.choate.edu/admission/admission-process",
       "status": "open",
+      "eligibility": {},
       "money": {
         "ar": "منحة على حسب الحاجة بتغطي 100% منها، منح مش قروض، بس القبول مش need-blind. رسوم التقديم مش منشورة، والإعفاء بالإيميل على القبول.",
         "en": "Need-based aid meeting 100% of demonstrated need, grants not loans, but admission isn't need-blind. The application fee isn't published; email admissions for a waiver."
@@ -2178,6 +2201,7 @@
       },
       "url": "https://www.hotchkiss.org/admission/how-to-apply",
       "status": "open",
+      "eligibility": {},
       "money": {
         "ar": "مساعدات على حسب الحاجة بس، مفيش منح merit، ومفيش وعد بمنح كاملة. رسوم التقديم 75 دولار، والإعفاء بالتليفون أو الإيميل.",
         "en": "Need-based aid only, no merit scholarships, and no promise of full scholarships. The application fee is $75; request a waiver by phone or email."
@@ -2306,6 +2330,7 @@
       },
       "url": "https://www.lawrenceville.org/admission/application-process",
       "status": "open",
+      "eligibility": {},
       "money": {
         "ar": "منح على حسب الحاجة بس، ومفيش منح merit. رسوم التقديم 100 دولار للدوليين + امتحان مدفوع + Vericant مدفوع، ومفيش إعفاء دولي منشور.",
         "en": "Need-based grants only, no merit scholarships. The application fee is $100 for international applicants, plus a paid test and a paid Vericant interview, and no international waiver is published."
@@ -2444,6 +2469,7 @@
       },
       "url": "https://www.andover.edu/admission/apply",
       "status": "open",
+      "eligibility": {},
       "money": {
         "ar": "منحة على حسب الحاجة بتغطي 100% منها، والقبول need-blind، ومفيش منح merit. رسوم التقديم 125 دولار للدوليين، ومفيش إعفاء منشور.",
         "en": "Need-based aid meeting 100% of need, need-blind admission, no merit scholarships. The application fee is $125 for international applicants, with no published waiver."
@@ -2580,6 +2606,10 @@
         "ar": "بشرط الصف 10",
         "en": "Grade 10 required"
       },
+      "eligibility": {
+        "birthFrom": "2007-09-01",
+        "minCompletedGrade": 10
+      },
       "countries": [
         "south-africa"
       ],
@@ -2709,6 +2739,12 @@
         "ar": "دخول الصف 8 أو 10 بس",
         "en": "Grade 8 or 10 entry only"
       },
+      "eligibility": {
+        "entryGrades": [
+          8,
+          10
+        ]
+      },
       "countries": [
         "south-africa"
       ],
@@ -2830,6 +2866,11 @@
       },
       "url": "https://eg.uwc.org/how-to-apply/",
       "status": "closed",
+      "eligibility": {
+        "birthFrom": "2009-01-01",
+        "birthTo": "2011-12-31",
+        "minCompletedGrade": 9
+      },
       "money": {
         "ar": "المنحة ممكن تكون كاملة أو جزئية على حسب الحاجة، وأكتر من 80% من المختارين بياخدوا منحة كاملة أو جزئية. مفيش رسوم تقديم مذكورة.",
         "en": "Selected students may be fully or partly funded on demonstrated need, and more than 80% get a full or partial scholarship. No application fee is mentioned."
@@ -2966,6 +3007,9 @@
       },
       "url": "https://thinkglobalschool.org/admissions/",
       "status": "closed",
+      "eligibility": {
+        "minCompletedGrade": 10
+      },
       "money": {
         "ar": "منحة على حسب الحاجة، والمدرسة بتلتزم بعد القبول بتغطية 100% من الحاجة، بس بتقول إنها بتقدر تمول \"very few\" من الأسر اللي تقدر تدفع من صفر لـ5,000 دولار، والطيران مش مغطى. المصاريف الكاملة 94,050 دولار في السنة.",
         "en": "Need-based aid: after admission the school commits to meeting 100% of need, but says it can fund \"very few\" families who can pay zero to $5,000, and flights aren't covered. Full tuition is $94,050 a year."

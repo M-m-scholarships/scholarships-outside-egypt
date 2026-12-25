@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """Build og-image.png (1200x630), the link preview image for every page.
 
-The composition uses the site's own palette (style.css) and the Cairo family
-the site self-hosts in fonts/. Run from the repo root:
+The subject is a plane taking off from an open book: the picture says
+"study abroad" before any text is read. Palette and type come from the site
+(style.css and the Cairo family in fonts/). Run from the repo root:
 
     python3 tools/og-image.py
 
 Needs Pillow built with Raqm (for Arabic shaping and bidi). The Cairo files in
-fonts/ are static instances (Regular, SemiBold, ExtraBold) of the same OFL
-font the pages load, subset to Arabic + Latin so they stay small.
+fonts/ are static instances (Regular, SemiBold, ExtraBold) of the same OFL font
+the pages load, subset to Arabic + Latin so they stay small.
 """
 import json
 import pathlib
@@ -29,10 +30,8 @@ WHITE = (255, 255, 255)
 
 W, H = 1200, 630
 MARGIN = 72
-BAND = 72
-RIGHT = W - MARGIN             # right edge of the type block: the reading edge
-MEDALLION = (256, 300)         # centre of the count medallion
-MEDALLION_R = 148
+BAND = 68
+RIGHT = W - MARGIN
 
 EXTRA = FONTS / "Cairo-ExtraBold.ttf"
 SEMI = FONTS / "Cairo-SemiBold.ttf"
@@ -44,9 +43,8 @@ count = len(db["institutions"])
 AR = dict(direction="rtl", language="ar")
 
 
-def layer():
-    """A transparent layer, so translucent shapes blend instead of overwrite."""
-    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+def layer(size=(W, H)):
+    im = Image.new("RGBA", size, (0, 0, 0, 0))
     return im, ImageDraw.Draw(im)
 
 
@@ -55,7 +53,6 @@ def mix(a, b, t):
 
 
 def fit(path, text, size, max_width, floor=20):
-    """Largest size, counting down from `size`, that keeps `text` inside max_width."""
     while size > floor:
         font = ImageFont.truetype(str(path), size)
         if font.getlength(text) <= max_width:
@@ -64,95 +61,110 @@ def fit(path, text, size, max_width, floor=20):
     return ImageFont.truetype(str(path), floor)
 
 
-# --- background: a green field, a faint grid, and a soft light behind the type
+def draw_plane(scale=1.0):
+    """A side-view airliner, nose to the right, on its own transparent canvas."""
+    w, h = int(320 * scale), int(150 * scale)
+    im, d = layer((w, h))
+
+    def poly(points, fill=CREAM + (255,)):
+        d.polygon([(x * scale, y * scale) for x, y in points], fill=fill)
+
+    poly([(52, 70), (34, 30), (52, 34), (76, 70)])                 # tail fin
+    poly([(46, 84), (8, 92), (10, 102), (54, 94)])                 # tail plane
+    poly([(168, 80), (104, 120), (124, 128), (186, 88)])           # wing
+    d.rounded_rectangle([152 * scale, 88 * scale, 182 * scale, 103 * scale], radius=7 * scale, fill=CREAM + (255,))
+    poly([(40, 66), (250, 60), (288, 72), (250, 84), (40, 90)])    # fuselage
+    for x in range(112, 246, 22):                                  # cabin windows
+        d.ellipse([x * scale, 70 * scale, (x + 9) * scale, 79 * scale], fill=GREEN + (255,))
+    return im
+
+
+def draw_book():
+    """An open book, seen from the front, pages fanned to both sides."""
+    w, h = 460, 180
+    im, d = layer((w, h))
+    cx = w / 2
+    top, bottom = 24, 164
+    left_x, right_x = 14, w - 14
+    d.polygon([(cx, top + 8), (6, top + 26), (6, bottom - 14), (cx, bottom - 30),
+               (w - 6, bottom - 14), (w - 6, top + 26)], fill=(9, 40, 31, 255))
+    for side in (-1, 1):
+        x = left_x if side < 0 else right_x
+        d.polygon([(cx, top), (x, top + 18), (x, bottom - 26), (cx, bottom - 44)], fill=CREAM + (255,))
+        a = (cx, top); b = (x, top + 18); c = (x, bottom - 26); e = (cx, bottom - 44)
+        for i in range(4):
+            t = 0.18 + i * 0.19
+            p0 = (a[0] + (e[0] - a[0]) * t, a[1] + (e[1] - a[1]) * t)
+            p1 = (b[0] + (c[0] - b[0]) * t, b[1] + (c[1] - b[1]) * t)
+            inset = 0.12
+            q0 = (p0[0] + (p1[0] - p0[0]) * inset, p0[1] + (p1[1] - p0[1]) * inset)
+            q1 = (p1[0] - (p1[0] - p0[0]) * inset, p1[1] - (p1[1] - p0[1]) * inset)
+            d.line([q0, q1], fill=(120, 150, 138, 210), width=3)
+    d.line([(cx, top + 2), (cx, bottom - 44)], fill=(16, 69, 54, 70), width=5)
+    return im
+
+
+def paste_rotated(base, sprite, centre, angle):
+    rot = sprite.rotate(angle, resample=Image.BICUBIC, expand=True)
+    box = rot.getbbox()
+    rot = rot.crop(box)
+    x = round(centre[0] - rot.width / 2)
+    y = round(centre[1] - rot.height / 2)
+    base.alpha_composite(rot, (x, y))
+    return (x, y, rot.width, rot.height)
+
+
+# --- background: deep green, a slow vertical gradient, a soft light low-left
 base = Image.new("RGB", (W, H), GREEN_DEEP)
 d = ImageDraw.Draw(base)
 for y in range(H):
     d.line([(0, y), (W, y)], fill=mix(GREEN, GREEN_DEEP, y / (H - 1)))
-
-grid, gd = layer()
-for x in range(0, W + 1, 60):
-    gd.line([(x, 0), (x, H)], fill=WHITE + (11,))
-for y in range(0, H + 1, 60):
-    gd.line([(0, y), (W, y)], fill=WHITE + (11,))
-base = Image.alpha_composite(base.convert("RGBA"), grid)
+base = base.convert("RGBA")
 
 glow, gd = layer()
-gd.ellipse([RIGHT - 640, 90, RIGHT + 120, H - 90], fill=WHITE + (16,))
+gd.ellipse([-160, 210, 760, 700], fill=WHITE + (14,))
 base = Image.alpha_composite(base, glow.filter(ImageFilter.GaussianBlur(120)))
 
-# --- the count medallion, left of the type block
-disc, dd = layer()
-cx, cy = MEDALLION
-box = [cx - MEDALLION_R, cy - MEDALLION_R, cx + MEDALLION_R, cy + MEDALLION_R]
-dd.ellipse(box, fill=WHITE + (10,))
-dd.ellipse(box, outline=BORDER + (135,), width=3)
-dd.ellipse([box[0] + 13, box[1] + 13, box[2] - 13, box[3] - 13], outline=BORDER + (45,), width=1)
-base = Image.alpha_composite(base, disc)
+# --- the subject: book below, plane climbing out of it
+book = draw_book()
+paste_rotated(base, book, (330, 476), 3)
+plane = draw_plane(1.12)
+px, py, pw, ph = paste_rotated(base, plane, (470, 214), -26)
 
+# --- the type block, right aligned
 d = ImageDraw.Draw(base)
 
 
 def line(text, font, ink_top, fill, anchor="ra", x=RIGHT, **kw):
-    """Draw `text` so its ink starts at ink_top; return the ink height."""
     opts = {**AR, **kw}
     box = d.textbbox((x, 0), text, font=font, anchor=anchor, **opts)
     d.text((x, ink_top - box[1]), text, font=font, fill=fill, anchor=anchor, **opts)
     return box[3] - box[1]
 
 
-num_font = ImageFont.truetype(str(EXTRA), 116)
-word_font = ImageFont.truetype(str(SEMI), 34)
-def ink_box(text, font, **kw):
-    box = d.textbbox((0, 0), text, font=font, anchor="mm", **kw)
-    return box[1], box[3] - box[1]
+title_font = fit(EXTRA, "منح ومدارس", 92, RIGHT - 640)
+count_font = ImageFont.truetype(str(EXTRA), 52)
+label_font = ImageFont.truetype(str(SEMI), 30)
 
-
-GAP = 20
-num_top, num_h = ink_box(str(count), num_font, direction="ltr")
-word_top, word_h = ink_box("فرصة", word_font, **AR)
-cursor = cy - (num_h + GAP + word_h) / 2
-d.text((cx, cursor - num_top), str(count), font=num_font, fill=SAND + (255,), anchor="mm", direction="ltr")
-d.text((cx, cursor + num_h + GAP - word_top), "فرصة", font=word_font, fill=BORDER + (240,), anchor="mm", **AR)
-
-# --- the type block, right aligned
-eyebrow_font = ImageFont.truetype(str(SEMI), 30)
-title_font = fit(EXTRA, "منح ومدارس", 96, RIGHT - 560)
-sub_font = ImageFont.truetype(str(REGULAR), 28)
-
-cursor = 104
-d.rectangle([RIGHT - 120, cursor, RIGHT, cursor + 3], fill=BORDER + (120,))
-cursor += 24
-
-eyebrow = "دليل التقديم للطلبة المصريين"
-eb_h = line(eyebrow, eyebrow_font, cursor, BORDER + (255,), x=RIGHT - 30)
-eb_mid = cursor + eb_h / 2
-d.rectangle([RIGHT - 12, eb_mid - 6, RIGHT, eb_mid + 6], fill=CREAM + (255,))
-cursor += eb_h + 30
-
+cursor = 126
 for i, text in enumerate(["منح ومدارس", "برة مصر"]):
     h = line(text, title_font, cursor, WHITE + (255,))
-    cursor += h + (6 if i == 0 else 0)
+    cursor += h + (4 if i == 0 else 0)
 
-cursor += 44
-d.rectangle([RIGHT - 480, cursor, RIGHT, cursor + 3], fill=BORDER + (150,))
-cursor += 32
+cursor += 40
+d.rectangle([RIGHT - 150, cursor, RIGHT, cursor + 3], fill=BORDER + (150,))
+cursor += 30
 
-line("الديدلاينز والمتطلبات واللينك الرسمي لكل فرصة", sub_font, cursor, BORDER + (240,))
+line(f"{count} فرصة", count_font, cursor, SAND + (255,))
 
-# --- the footer band: domain and research date
+# --- footer: the domain, nothing else
 band, bd = layer()
 bd.rectangle([0, H - BAND, W, H], fill=(11, 44, 35, 235))
-bd.rectangle([0, H - BAND, W, H - BAND + 2], fill=BORDER + (55,))
+bd.rectangle([0, H - BAND, W, H - BAND + 2], fill=BORDER + (50,))
 base = Image.alpha_composite(base, band)
-
 d = ImageDraw.Draw(base)
-domain_font = ImageFont.truetype(str(REGULAR), 23)
-date_font = ImageFont.truetype(str(REGULAR), 23)
-d.text((MARGIN, H - BAND / 2), "m-m-scholarships.github.io", font=domain_font,
-       fill=BORDER + (235,), anchor="lm", direction="ltr")
-d.text((RIGHT, H - BAND / 2), "تاريخ البحث: 25 ديسمبر 2026", font=date_font,
-       fill=BORDER + (215,), anchor="rm", **AR)
+d.text((MARGIN, H - BAND / 2), "m-m-scholarships.github.io", font=ImageFont.truetype(str(REGULAR), 22),
+       fill=BORDER + (230,), anchor="lm", direction="ltr")
 
 base.convert("RGB").save(OUT, "PNG", optimize=True)
 print(f"wrote {OUT} ({OUT.stat().st_size} bytes) title={title_font.size}px count={count}")
