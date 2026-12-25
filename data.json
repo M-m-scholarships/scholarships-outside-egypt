@@ -1,0 +1,2982 @@
+{
+  "researchDate": "2026-12-25",
+  "title": {
+    "ar": "منح ومدارس برة مصر",
+    "en": "Scholarships and schools outside Egypt"
+  },
+  "tagline": {
+    "ar": "دليل لطالب مصري في تالتة إعدادي. كل رقم فيه متقرا من الموقع الرسمي للجهة يوم 25 ديسمبر 2026.",
+    "en": "A guide for an Egyptian student in 3rd prep. Every figure here was read on the institution's official site on 25 December 2026."
+  },
+  "intro": {
+    "ar": "أنا طالبة زيك، في تالتة إعدادي، وبدور على منحة برة مصر. عملت الصفحة دي لأني ضعت شهر كامل وأنا بدور على حاجات مفروض تكون في مكان واحد: مين بياخد إمتحان إنجليزي، مين بيطلب توصية من المدرس، فين الديدلاين، والرسوم كام.\n\nأنا مش مؤسسة ومش مستشارة. الصفحة دي فيها اللي وصلتله من مواقع الجهات نفسها، ومكتوب جنب كل حاجة اللينك اللي جبتها منه، عشان ترجعي تتأكدي بنفسك قبل ما تبعت أي حاجة. كل ما هو مكتوب \"مش منشور\" معناه إن الجهة ما نشرتش المعلومة، مش إنها مش موجودة.",
+    "en": "I'm a student like you, in 3rd prep, looking for a scholarship outside Egypt. I made this page because I lost a whole month looking for things that should've been in one place: who asks for an English test, who needs a teacher recommendation, when the deadline is and how much it costs.\n\nI'm not an organization or an adviser. This page has what I found on the institutions' own websites, with the link next to each entry so you can check it yourself before you send anything. If I say \"not published\", it means the institution hasn't posted the information, not that it doesn't exist."
+  },
+  "start": {
+    "ar": "لو عندك وقت لحاجتين بس، ابدأي بدول:\n\n**1. Camp Rising Sun** — ديدلاين 31 ديسمبر. مجاني بالكامل، مفيش رسوم ومفيش إمتحان، ومحتاج توصية واحدة من شخص كبير مش من العيلة. ده أقرب حاجة وأرخصها.\n\n**2. AFS Global STEM Academies** — ديدلاين 10 يناير. منحة كاملة، ومفيش امتحان، ومصر في قائمة الجنسيات المؤهلة.\n\nوبعدهم، لو لقيتي فلوس لإمتحان واحد بس: **Storm King** (15 يناير، الإمتحانات كلها اختيارية) أو **NMH** (15 يناير، محتاج TOEFL بس).",
+    "en": "If you only have time for two things, start with these:\n\n**1. Camp Rising Sun:** deadline 31 December. Totally free, no fees, no test, and you need one recommendation from an adult who isn't family. It's the closest deadline and the cheapest option.\n\n**2. AFS Global STEM Academies:** deadline 10 January. Fully funded, no test, and Egypt is on the list of eligible nationalities.\n\nAfter those, if you can only afford one test: **Storm King** (15 January, all tests are optional) or **NMH** (15 January, only TOEFL required)."
+  },
+  "guideIntro": {
+    "ar": "الكلام هنا عن الحاجات اللي في إيدك فعلاً، واللي مش في إيدك مش هتتلاقى في السطور دي.",
+    "en": "This is about the things you can actually do something about. The things you can't control aren't on this list."
+  },
+  "guide": [
+    {
+      "ar": "**1. درجة الإنجليزي.** دي الحاجة الوحيدة اللي تقدر تغيريها قبل الديدلاين. والأرقام المنشورة قدامك: Hotchkiss بتقول 100 في TOEFL iBT كحد أدنى، وAndover بتقول 135 Duolingo و100 TOEFL و7.5 IELTS كمستوى الطلبة اللي بيتقبلوا، وChoate بتقول 130 Duolingo و100 TOEFL و7 IELTS، وSt. Paul's بتقول 130 و100 و7.5. يعني في رقم واحد بيتكرر: 100 في TOEFL أو 130 في Duolingo. لو هتحضري لحاجة، حضري للرقم ده. ومدارس زي Exeter وLawrenceville وStorm King مش بتطلبوه، فلو الإنجليزي هو نقطة ضعفك دلوقتي، في مدارس في القائمة بتقبلك من غير ما تقفي عند الرقم.",
+      "en": "**1. Your English score.** This is the one thing you can change before the deadline. The published numbers are right there: Hotchkiss gives 100 TOEFL iBT as its minimum. Andover lists 135 Duolingo, 100 TOEFL and 7.5 IELTS as typical scores for students who get in. Choate gives 130 Duolingo, 100 TOEFL and 7 IELTS, and St. Paul's gives 130, 100 and 7.5. So the numbers that keep coming up are 100 TOEFL or 130 Duolingo. If you're preparing for a test, aim there. Exeter, Lawrenceville and Storm King don't require an English test, so if English is your weak spot right now, some schools here don't make you clear that score to apply."
+    },
+    {
+      "ar": "**2. علاقتك بالمدرسين.** التوصيات هي الحاجة اللي بتتحكم فيها أكتر من أي حاجة تانية، وبتبدأ قبل الديدلاين بشهور. Exeter مش بتقبل توصية منك إنتي، وChoate بتطلب المدرسين الحاليين وبتقول لو مش قادرين يبعتوا، إيميل للإدارة. يعني المدرس اللي مش بيرد على الإيميل هو مشكلة حقيقية. اسألي كل مدرس السؤال المباشر: \"ممكن تبعتوها من الإيميل بتاعكم؟\" قبل ما تطلبي منه يكتب حاجة أصلاً. وHotchkiss بتقبل مدرس السنة اللي فاتت أو السنة دي، وده بيدي مساحة لو المدرس الحالي مش متاح.",
+      "en": "**2. Your relationship with your teachers.** You have more control over recommendations than almost anything else, and it starts months before the deadline. Exeter won't accept a recommendation from you. Choate wants your current teachers and says to email admissions if they can't send it. A teacher who doesn't reply to emails is a real problem. Ask each teacher straight up: \"Can you send it from your own email?\" before you ask them to write anything. Hotchkiss accepts a teacher from this year or last year, which gives you room if your current teacher isn't available."
+    },
+    {
+      "ar": "**3. قدّمي على أكتر من مدرسة، من بروفايل واحد.** بروفايل Gateway واحد بيخدم تسع مدارس من الـ24 لوحدها، وسبع مدارس تانية بتقبل Gateway أو SAO، فبتقدري تستخدمي نفس البروفايل. الرقم اللي بيتكرر في الملفات هو 15 يناير: 17 مدرسة من الـ24 ديدلاينها 15 يناير بالظبط. يعني مش 24 أبليكيشن من الصفر، ده بروفايل واحد وشغل متكرر.",
+      "en": "**3. Apply to more than one school from one profile.** One Gateway profile works for nine of the 24 schools on its own, and another seven accept Gateway or SAO, so you can reuse the same profile. The date you see everywhere is 15 January: 17 of the 24 schools have a deadline right on 15 January. So it's not 24 applications from scratch. It's one profile and some repeat work."
+    },
+    {
+      "ar": "**4. ديدلاين المساعدات مش دايماً نفس ديدلاين الأبليكيشن.** Milton: الأبليكيشن 15 يناير والمساعدات 31 يناير. Loomis: نفس الحالة. Blair: المساعدات 1 فبراير. Thacher: المساعدات 15 فبراير. Deerfield: 15 يناير للدوليين بس. لو فوّتي ديدلاين المساعدات، القبول ممكن يوصل ومعاه فاتورة كاملة. اعملي تنبيهين لكل مدرسة، مش تنبيه واحد.",
+      "en": "**4. The aid deadline isn't always the application deadline.** Milton: application 15 January, aid 31 January. Loomis: same thing. Blair: aid due 1 February. Thacher: aid due 15 February. Deerfield: 15 January for international students only. Miss the aid deadline, and your acceptance could come with the full bill. Set two reminders for each school, not one."
+    },
+    {
+      "ar": "**5. اختاري المدارس اللي سياسة المساعدات للدوليين فيها مكتوبة ومعلنة.** دي مش نصيحة تحفيزية، دي الفرق بين مدرسة بتقول كلام واضح ومدرسة ساكتة:\n- **Groton:** up to 100% من الحاجة، شاملة السكن والأكل، والدوليين مؤهلين، والمدرسة need-blind.\n- **Deerfield:** بتغطي الحاجة الكاملة للدوليين، لحد 100% من المصاريف.\n- **Blair:** 100% من الحاجة، منح مش قروض، والدوليين مؤهلين.\n- **Andover و Exeter:** need-blind، والقرار مش متأثر بطلب المساعدات.\n- **St. Andrew's:** المساعدات للدوليين محدودة بـ50% من المصاريف في كل الحالات تقريباً.\n- **St. Paul's:** مساعدات الدوليين محدودة في العدد والمبلغ.\n- **Choate:** بتغطي الحاجة الكاملة بس مش need-blind، والحاجة ممكن تأثر على القرار.\n- **Thacher:** مش need-blind.\n- **Loomis و Webb:** صفحاتهم ما بتقولش حاجة عن الدوليين، وده سكوت مش وعد.\n- ومفيش منح merit في الخمسة الكبار ولا في Westminster.",
+      "en": "**5. Pick schools that spell out their aid policy for international students.** This isn't a pep talk. It's the difference between a school that gives you a clear answer and one that says nothing:\n- **Groton:** up to 100% of need, including room and board. International students are eligible, and the school is need-blind.\n- **Deerfield:** meets full need for international students, up to 100% of tuition.\n- **Blair:** 100% of need, grants not loans, and international students are eligible.\n- **Andover and Exeter:** need-blind, so applying for aid doesn't affect the decision.\n- **St. Andrew's:** aid for international students is capped at 50% of tuition in almost every case.\n- **St. Paul's:** aid for international students is limited in both number and amount.\n- **Choate:** meets full need but isn't need-blind, so need can affect the decision.\n- **Thacher:** not need-blind.\n- **Loomis and Webb:** their pages say nothing about international students. Silence isn't a promise.\n- None of the big five or Westminster offers merit scholarships."
+    },
+    {
+      "ar": "**6. الرسوم نفسها بتتحكم في عدد المحاولات.** إعفاء رسوم الأبليكيشن موجود عند Exeter وThacher وMasters وChoate وSt. Paul's وHotchkiss وBlair وLoomis وGroton، بس عند Lawrenceville مكتوب للأمريكان بس، وعند Andover مفيش طريقة منشورة. وإعفاء رسوم SSAT موجود عند Hotchkiss وLawrenceville. اطلبي الإعفاء قبل ما تدفعي، مش بعدها.",
+      "en": "**6. Fees decide how many tries you get.** Application fee waivers exist at Exeter, Thacher, Masters, Choate, St. Paul's, Hotchkiss, Blair, Loomis and Groton. Lawrenceville only lists them for US applicants, and Andover doesn't publish a process. Hotchkiss and Lawrenceville offer SSAT fee waivers. Ask for the waiver before you pay, not after."
+    },
+    {
+      "ar": "**7. الحاجة اللي مش في إيدك، قوليها لنفسك بصراحة.** في الملفات، الخمس مدارس الكبيرة (Andover وExeter وChoate وHotchkiss وLawrenceville) مفيش صفحة واحدة منهم بتذكر مصر ولا الشرق الأوسط: مفيش ضابط قبول مخصوص ولا معرض. ومفيش نسبة قبول منشورة لمصريين على أي صفحة رسمية. أي رقم زي ده هتلاقيه على موقع تاني، ومش مصدره المدرسة.",
+      "en": "**7. Be honest with yourself about what you can't control.** In the files for the big five (Andover, Exeter, Choate, Hotchkiss and Lawrenceville), not one school page mentions Egypt or the Middle East: no dedicated admissions officer, no fair. No official page publishes an acceptance rate for Egyptians. If you see a number like that somewhere else, it didn't come from the school."
+    }
+  ],
+  "calendarIntro": {
+    "ar": "مرتب بالتاريخ من الأقدم. \"مفتوح\" معناه الدورة شغالة، و\"مقفول\" معناه الديدلاين عدّى، و\"مش مؤهل\" معناه الشرط بيستبعد طالب في تاسعة.",
+    "en": "In date order, earliest first. \"Open\" means the cycle is running, \"closed\" means the deadline has passed, and \"not eligible\" means the rules rule out a Grade 9 student."
+  },
+  "sourceNote": {
+    "ar": "كل رقم في الصفحة دي اتقرا من الموقع الرسمي للجهة يوم 25 ديسمبر 2026. الحاجات اللي الجهات ما نشرتهاش مكتوبة هنا \"مش منشورة\" ومسيبتش فاضية: رسوم Choate وSt. Paul's وSt. Andrew's وNMH وWebb (على موقعها)، وسياسة Loomis وWebb تجاه مساعدات الدوليين، والحد الأدنى لـDuolingo وIELTS عند Hotchkiss، والحد الأدنى للإنجليزي عند Exeter، وقيمة منحة Macmillan عند Kingswood. الحاجات اللي الصفحات نفسها بتتناقض فيها مكتوبة بالتناقض: رسوم Deerfield وإعفاءها، وتاريخ إنترفيو Thacher، ومبلغ طلب مساعدات NMH، وتناقض Blair في شرط SSAT. الديدلاينز بتتغير، فالتاريخ اللي فوق هو تاريخ القراءة، والموقع الرسمي هو الحكم.",
+    "en": "Every figure on this page was read on the institution's official website on 25 December 2026. Things the institutions haven't published are marked \"not published\", not left blank: fees at Choate, St. Paul's, St. Andrew's, NMH and Webb (on its own website); how Loomis and Webb handle aid for international students; the Duolingo and IELTS minimums at Hotchkiss; the English-test minimum at Exeter; and the amount of the Macmillan scholarship at Kingswood. When the pages disagree, I've left both versions in: Deerfield's fees and waivers, Thacher's interview date, NMH's financial aid application fee and Blair's SSAT requirement. Deadlines change. The date above is when I read the pages, and the official website is the final word."
+  },
+  "credits": {
+    "ar": "أسست الموقع وبحثت محتواه وطوّرته مريم فتحي.",
+    "en": "Founded, researched and developed by Mariam Fathy."
+  },
+  "contactUrl": null,
+  "countries": {
+    "us": {
+      "ar": "أمريكا",
+      "en": "United States"
+    },
+    "brazil": {
+      "ar": "البرازيل",
+      "en": "Brazil"
+    },
+    "egypt": {
+      "ar": "مصر",
+      "en": "Egypt"
+    },
+    "india": {
+      "ar": "الهند",
+      "en": "India"
+    },
+    "south-africa": {
+      "ar": "جنوب أفريقيا",
+      "en": "South Africa"
+    },
+    "multiple": {
+      "ar": "عدة دول",
+      "en": "Multiple countries"
+    }
+  },
+  "institutions": [
+    {
+      "number": 1,
+      "slug": "camp-rising-sun",
+      "name": {
+        "ar": "Camp Rising Sun (LAJF)",
+        "en": "Camp Rising Sun (LAJF)"
+      },
+      "url": "https://www.lajf.org/crs2027",
+      "status": "open",
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "free"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://www.lajf.org/crs2027",
+            "en": "https://www.lajf.org/crs2027"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "31 ديسمبر 2026، 11:59 مساءً بتوقيت نيويورك. مصر مش في قائمة المناطق، فبتقع تحت \"كل الدول غير المذكورة\" = 31 ديسمبر. يعني تقريباً 7 صباح 1 يناير بتوقيت القاهرة.",
+            "en": "31 December 2026 at 11:59 pm New York time. Egypt isn't listed by region, so it falls under \"all unlisted countries\" and the deadline is 31 December. That's around 7 am on 1 January in Cairo."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "مجاني بالكامل. صفر رسوم، ومفيش إمتحان.",
+            "en": "Completely free. No fees, no test."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا (كامب في نيويورك، أربع أسابيع).",
+            "en": "United States (a four-week camp in New York)."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "\"Camp Rising Sun is a full scholarship program\". المنحة كاملة، والسفر بمساعدة على حسب الحاجة بتتطلب بعد القبول، وبيغطوا الطيران كلياً أو جزئياً، بس مش بيساعدوا في تكاليف الفيزا.",
+            "en": "\"Camp Rising Sun is a full scholarship program\". The scholarship is full. You can ask for need-based travel help after you're accepted. They can cover all or part of your flight, but they don't help with visa costs."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "صفر.",
+            "en": "Zero."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "مفيش أي إمتحان. لازم تعرفي تتكلمي إنجليزي، من غير درجة.",
+            "en": "No test at all. You need to be able to speak English, but there's no score requirement."
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "فورم LAJF نفسه، مش Gateway ولا SAO.",
+            "en": "LAJF's own form, not Gateway or SAO."
+          }
+        },
+        {
+          "label": {
+            "ar": "المطلوب",
+            "en": "What you need"
+          },
+          "text": {
+            "ar": "حاجتين بس: الفورم، وتوصية واحدة من شخص كبير مش من العيلة.",
+            "en": "Just two things: the form and one recommendation from an adult who isn't a family member."
+          }
+        },
+        {
+          "label": {
+            "ar": "التوصية",
+            "en": "Recommendation"
+          },
+          "text": {
+            "ar": "إنتي بتكتبي اسم الشخص وإيميله في خانة Candidate Reference، والجهة بتبعتله الطلب بنفسها، مش إنتي. وتقدري تبعت الأبليكيشن قبل ما التوصية توصل، بس هم بينصحوا بشدة إنك ما تعملهاش، لأن مش مضمون تغيير اسم الشخص بعد الإرسال.",
+            "en": "You put the person's name and email in the Candidate Reference field. The camp sends them the request, not you. You can submit before the reference comes in, but they strongly recommend waiting: you might not be able to change your referee after you submit."
+          }
+        },
+        {
+          "label": {
+            "ar": "الشروط",
+            "en": "Eligibility"
+          },
+          "text": {
+            "ar": "الميلاد بين 26 أغسطس 2010 و26 يونيو 2012. ولازم جواز سفر وفيزا للمشاركين الدوليين.",
+            "en": "You must have been born between 26 August 2010 and 26 June 2012. International participants need a passport and visa."
+          }
+        },
+        {
+          "label": {
+            "ar": "الحالة",
+            "en": "Status"
+          },
+          "text": {
+            "ar": "مفتوح.",
+            "en": "Open."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2026-12-31",
+        "name": {
+          "ar": "Camp Rising Sun",
+          "en": "Camp Rising Sun"
+        },
+        "text": {
+          "ar": "31 ديسمبر 2026، 11:59 مساءً نيويورك (حوالي 7 صباح 1 يناير بالقاهرة)",
+          "en": "31 December 2026, 11:59 pm New York time (around 7 am on 1 January in Cairo)"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        },
+        "endsAt": "2026-12-31T23:59:00-05:00"
+      }
+    },
+    {
+      "number": 2,
+      "slug": "afs-global-stem",
+      "name": {
+        "ar": "AFS Global STEM Academies",
+        "en": "AFS Global STEM Academies"
+      },
+      "url": "https://afs.org/global-stem/academies/",
+      "status": "open",
+      "countries": [
+        "us",
+        "brazil",
+        "egypt",
+        "india"
+      ],
+      "costs": [],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://afs.org/global-stem/academies/",
+            "en": "https://afs.org/global-stem/academies/"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "10 يناير 2027. النتائج 12 فبراير 2027.",
+            "en": "10 January 2027. Results on 12 February 2027."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "البرنامج بمنحة كاملة. رسوم التقديم مش منشورة، ومفيش إمتحان.",
+            "en": "The program is fully funded. The application fee isn't published, and there's no test."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا (البرنامج)، والدراسة في البرازيل أو مصر أو الهند بتحديد AFS.",
+            "en": "United States (program); study in Brazil, Egypt or India, as assigned by AFS."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "\"The program is available only via scholarship award\". المنحة بتغطي المصاريف الدراسية للبرنامج الرقمي 12 أسبوع والدراسة 4 أسابيع، والطيران الاقتصادي من بلدك، والتأمين الطبي، والسكن، وبعض الوجبات، والرحلات، والمساعدة في الفيزا. مش مغطى: التطعيمات، وزيارات الدكتور قبل السفر، والوزن الزيادة في الشنط، والضرايب المحلية، ومصروفك.",
+            "en": "\"The program is available only via scholarship award\". It covers tuition for the 12-week online program and four weeks of study, economy flights from your country, medical insurance, housing, some meals, trips and visa support. It doesn't cover vaccines, pre-travel doctor visits, excess baggage, local taxes or spending money."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "مش منشورة.",
+            "en": "Not published."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "مفيش امتحان مذكور، بس مشاركة كاملة بالإنجليزي.",
+            "en": "No test is listed, but you'll be taking part entirely in English."
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "بوابة AFS نفسها.",
+            "en": "AFS's own portal."
+          }
+        },
+        {
+          "label": {
+            "ar": "الشروط",
+            "en": "Eligibility"
+          },
+          "text": {
+            "ar": "مصر في قائمة الجنسيات المؤهلة. الميلاد بين 1 سبتمبر 2009 و1 أبريل 2012، والسن 15 إلى 17.5 وقت بداية البرنامج.",
+            "en": "Egypt is on the list of eligible nationalities. You must have been born between 1 September 2009 and 1 April 2012 and be 15 to 17.5 when the program starts."
+          }
+        },
+        {
+          "label": {
+            "ar": "الحالة",
+            "en": "Status"
+          },
+          "text": {
+            "ar": "مفتوح.",
+            "en": "Open."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-10",
+        "name": {
+          "ar": "AFS Global STEM Academies",
+          "en": "AFS Global STEM Academies"
+        },
+        "text": {
+          "ar": "10 يناير 2027",
+          "en": "10 January 2027"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        }
+      }
+    },
+    {
+      "number": 3,
+      "slug": "groton",
+      "name": {
+        "ar": "Groton School",
+        "en": "Groton School"
+      },
+      "url": "https://www.groton.org/admission/how-to-visit-interview-and-apply",
+      "status": "open",
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "fees",
+        "paid-test"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://www.groton.org/admission/how-to-visit-interview-and-apply",
+            "en": "https://www.groton.org/admission/how-to-visit-interview-and-apply"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "15 يناير 2027، والمساعدات نفس اليوم.",
+            "en": "15 January 2027. Financial aid is due the same day."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "50 دولار رسوم تقديم (والإعفاء موجود)، وإمتحانين مدفوعين: SSAT/ISEE + إنجليزي.",
+            "en": "$50 application fee (a waiver is available) and two paid tests: SSAT or ISEE, plus English."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "\"Both domestic and international families are eligible for up to 100% of demonstrated need, including room and board\". والمدرسة بتقول إنها need-blind: \"Groton does not consider a family's financial circumstances in making admission decisions\". وفي جملة \"free tuition for families earning less than $150,000\" على صفحة القبول، بس مش مكتوب فيها إنها تشمل الدوليين.",
+            "en": "\"Both domestic and international families are eligible for up to 100% of demonstrated need, including room and board\". The school says it's need-blind: \"Groton does not consider a family's financial circumstances in making admission decisions\". The admissions page also says \"free tuition for families earning less than $150,000\", but it doesn't say whether that includes international students."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "50 دولار، وفيه فورم طلب إعفاء. طلب المساعدات على Clarity بيتكلف 65 دولار. والمدرسة بتقول إنها مش بتدي إعفاء لرسوم الإمتحانات الدولية.",
+            "en": "$50, with a form to request a waiver. The Clarity financial aid application costs $65. Groton says it doesn't waive test fees for international applicants."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "SSAT (upper) أو ISEE. وإنجليزي Duolingo أو TOEFL iBT أو IELTS. والطلبة الدوليين اللي بيتقبلوا عادة فوق 7.5 IELTS و125 Duolingo. (رقم TOEFL اللي على صفحتهم مش منطقي، فمتحطيهوش.)",
+            "en": "Upper Level SSAT or ISEE. For English: Duolingo, TOEFL iBT or IELTS. International students who get in usually score above 7.5 on IELTS and 125 on Duolingo. (The TOEFL number on their page doesn't make sense, so I'm leaving it out.)"
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "Gateway.",
+            "en": "Gateway."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-15",
+        "name": {
+          "ar": "Groton",
+          "en": "Groton"
+        },
+        "text": {
+          "ar": "15 يناير 2027",
+          "en": "15 January 2027"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        }
+      }
+    },
+    {
+      "number": 4,
+      "slug": "deerfield",
+      "name": {
+        "ar": "Deerfield Academy",
+        "en": "Deerfield Academy"
+      },
+      "url": "https://deerfield.edu/admission/start-your-application",
+      "status": "open",
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "fees",
+        "paid-test"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://deerfield.edu/admission/start-your-application",
+            "en": "https://deerfield.edu/admission/start-your-application"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "15 يناير (priority)، والمساعدات 15 يناير للدوليين.",
+            "en": "15 January (priority deadline); financial aid is due 15 January for international students."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "125 دولار للدوليين، وإمتحانين مدفوعين: SSAT/ISEE + إنجليزي.",
+            "en": "$125 for international students and two paid tests: SSAT or ISEE, plus English."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "\"Yes. If admitted we meet the full demonstrated need of international students, up to 100% of tuition\". جملة الـ150 ألف \"هتدفع صفر\" مكتوب فيها إن الأسرة لازم تعيش وتشتغل في أمريكا بدخل W-2. والـneed-blind مش مذكور على أي صفحة.",
+            "en": "\"Yes. If admitted we meet the full demonstrated need of international students, up to 100% of tuition\". The line about paying zero under $150,000 says the family has to live and work in the US with W-2 income. The school doesn't say it's need-blind on any page."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "60 دولار لأمريكا وكندا، 125 دولار لبرة. وفي تناقض على موقعهم: فورم إعفاء موجود، ومكتوب في مكان إن مفيش إعفاء بعد 31 يناير، وفي مكان تاني إن مفيش إعفاء خالص دلوقتي.",
+            "en": "$60 for the US and Canada, $125 from elsewhere. The site contradicts itself: there's a fee waiver form, one page says no waivers after 31 January, and another says there are no waivers at all right now."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "SSAT أو ISEE، لازم يكونوا متعملين بين يناير 2026 ويناير 2027. وإنجليزي IELTS Academic أو TOEFL iBT أو Duolingo لو الإنجليزي مش لغة التدريس 3 سنين. (صفحتهم بتقول TOEFL 5.0 وده مش منطقي، فمفيش رقم.)",
+            "en": "SSAT or ISEE, taken between January 2026 and January 2027. Also IELTS Academic, TOEFL iBT or Duolingo if English hasn't been your language of instruction for three years. (Their page says TOEFL 5.0, which doesn't make sense, so there's no score here.)"
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "Gateway.",
+            "en": "Gateway."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-15",
+        "name": {
+          "ar": "Deerfield",
+          "en": "Deerfield"
+        },
+        "text": {
+          "ar": "15 يناير 2027",
+          "en": "15 January 2027"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        }
+      }
+    },
+    {
+      "number": 5,
+      "slug": "milton",
+      "name": {
+        "ar": "Milton Academy",
+        "en": "Milton Academy"
+      },
+      "url": "https://www.milton.edu/admission/how-to-apply",
+      "status": "open",
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "fees",
+        "paid-test"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://www.milton.edu/admission/how-to-apply",
+            "en": "https://www.milton.edu/admission/how-to-apply"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "15 يناير 2027 للأبليكيشن، و31 يناير 2027 للمساعدات.",
+            "en": "15 January 2027 for the application; 31 January 2027 for financial aid."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "125 دولار للدوليين، وإمتحان إنجليزي. الإمتحان القياسي مش مطلوب.",
+            "en": "$125 for international students, plus an English test. The standard admissions test isn't required."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "\"Financial aid is available to applicants who are not American citizens or legal permanent residents of the United States\". وبتقول \"strives to meet 100 percent of the demonstrated need\". المراجعة الأولية need-blind والمرحلة الأخيرة need-aware. 37% من الطلبة بياخدوا مساعدات، ومتوسط المنحة 77% من المصاريف.",
+            "en": "\"Financial aid is available to applicants who are not American citizens or legal permanent residents of the United States\". Milton says it \"strives to meet 100 percent of the demonstrated need\". The first review is need-blind; the last stage is need-aware. 37% of students get aid, and the average grant covers 77% of costs."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "65 دولار أمريكان، 125 دولار دولي، وإعفاء بالتواصل مع مكتب القبول. طلب المساعدات على Clarity بيتكلف 65 دولار.",
+            "en": "$65 for US applicants; $125 for international applicants. Contact admissions for a waiver. The Clarity financial aid application costs $65."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "الإمتحان القياسي مش مطلوب. TOEFL وIELTS وDuolingo مذكورين بالكودات.",
+            "en": "No standard admissions test required. TOEFL, IELTS and Duolingo are listed with their codes."
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "Gateway أو SAO.",
+            "en": "Gateway or SAO."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-15",
+        "name": {
+          "ar": "Milton",
+          "en": "Milton"
+        },
+        "text": {
+          "ar": "15 يناير 2027 (المساعدات 31 يناير)",
+          "en": "15 January 2027 (financial aid: 31 January)"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        }
+      }
+    },
+    {
+      "number": 6,
+      "slug": "loomis-chaffee",
+      "name": {
+        "ar": "Loomis Chaffee",
+        "en": "Loomis Chaffee"
+      },
+      "url": "https://www.loomischaffee.org/admission/application-process",
+      "status": "open",
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "fees",
+        "paid-test"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://www.loomischaffee.org/admission/application-process",
+            "en": "https://www.loomischaffee.org/admission/application-process"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "15 يناير 2027 للأبليكيشن، و31 يناير للمساعدات.",
+            "en": "15 January 2027 for the application; 31 January for financial aid."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "160 دولار + 1140 دولار رسوم دولية منفصلة، وإمتحان إنجليزي.",
+            "en": "$160 plus a separate $1,140 international fee, and an English test."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "موقع المدرسة **ما بيقولش** إن الدوليين يقدروا يقدموا على مساعدات ولا إن الحاجة الكاملة بتتغطى لهم. اللي مكتوب: المدرسة \"committed to enrolling the most outstanding applicants… regardless of their ability to pay\"، وفي 14.2 مليون دولار مساعدات لـ33% من الطلبة، والمنح من 1000 دولار لحد المصاريف كاملة، والمتوسط بيغطي 80%. وبيقولوا كمان إنهم في الأغلب بيقبلوا بس اللي يقدروا يمولوهم، وفيه قائمة انتظار للمساعدات.",
+            "en": "The school website **doesn't say** whether international students can apply for aid or whether it meets their full need. What it does say: the school is \"committed to enrolling the most outstanding applicants… regardless of their ability to pay\". It provides $14.2 million in aid to 33% of students; grants range from $1,000 to the full cost, and on average cover 80%. The school also says it generally only admits students it can fund, and there is a financial aid waitlist."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "75 دولار لأمريكا وكندا والمكسيك، و160 دولار لبرة أمريكا الشمالية، وبيتطلب money order من بنك أمريكي. إعفاء بالتواصل المباشر. وفيه رسوم دولية منفصلة للطالب الدولي 1140 دولار.",
+            "en": "$75 for the US, Canada and Mexico, $160 outside North America, with a money order from a US bank required. Contact the school directly for a waiver. There's a separate $1,140 international student fee."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "الإمتحان القياسي مش مطلوب، إلا لو الإنجليزي مش لغتك الأولى وعندك أقل من سنتين في مدرسة إنجليزي. TOEFL أو IELTS مطلوبين في الحالة دي، وDuolingo كخيار تالت لو الإمتحانين مش متاحين في بلدك. عادة IELTS 7 أو أعلى. (رقم TOEFL اللي على صفحتهم مش منطقي، فمتحطيهوش.)",
+            "en": "The standard test isn't required unless English isn't your first language and you've spent less than two years at an English-language school. In that case, TOEFL or IELTS is required, with Duolingo as a third option if neither is available in your country. The usual IELTS score is 7 or higher. (The TOEFL number on their page doesn't make sense, so I'm leaving it out.)"
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "Gateway أو SAO.",
+            "en": "Gateway or SAO."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-15",
+        "name": {
+          "ar": "Loomis Chaffee",
+          "en": "Loomis Chaffee"
+        },
+        "text": {
+          "ar": "15 يناير 2027 (المساعدات 31 يناير)",
+          "en": "15 January 2027 (financial aid: 31 January)"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        }
+      }
+    },
+    {
+      "number": 7,
+      "slug": "st-pauls",
+      "name": {
+        "ar": "St. Paul's School",
+        "en": "St. Paul's School"
+      },
+      "url": "https://www.sps.edu/admissions/applying",
+      "status": "open",
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "paid-test"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://www.sps.edu/admissions/applying",
+            "en": "https://www.sps.edu/admissions/applying"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "15 يناير للأبليكيشن والمساعدات.",
+            "en": "15 January for the application and financial aid."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "الرسوم مش منشورة (والإعفاء بالإيميل)، وإمتحانين مدفوعين: SSAT/ISEE + إنجليزي.",
+            "en": "Fees aren't published (email for a waiver), and there are two paid tests: SSAT or ISEE, plus English."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "\"Financial aid for international students is limited. While we do enroll international students that apply for aid, the majority of our support is directed towards domestic applicants\". وبقولوا إن الدولي عادة بيتطلب منه يساهم بحاجة. وحد الـ150 ألف للمصاريف كاملة للأمريكان المقيمين بس.",
+            "en": "\"Financial aid for international students is limited. While we do enroll international students that apply for aid, the majority of our support is directed towards domestic applicants\". They say international applicants are usually expected to chip in. The $150,000 threshold for full costs only applies to US residents."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "**مش منشورة**، وإعفاء بالإيميل على admissions@sps.edu.",
+            "en": "**Not published**. Email admissions@sps.edu for a waiver."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "القياسي مطلوب: SSAT أو ISEE أو PSAT أو PreACT أو ACT أو SAT، ومتعمل خلال سنة من الديدلاين. وإنجليزي TOEFL أو IELTS أو Duolingo لو مش بتتكلمي إنجليزي في البيت، ومعظم الدوليين فوق 100 TOEFL و130 Duolingo و7.5 IELTS. وبيقولوا إنهم بيقدروا يعفوا الدولي من شرط SSAT أو ISEE لو مش قادر يتعمله.",
+            "en": "A standard test is required: SSAT, ISEE, PSAT, PreACT, ACT or SAT, taken within a year of the deadline. For English, TOEFL, IELTS or Duolingo if you don't speak English at home. Most international applicants are above 100 on TOEFL, 130 on Duolingo and 7.5 on IELTS. The school says it can waive the SSAT or ISEE requirement for international students who can't take it."
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "Gateway.",
+            "en": "Gateway."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-15",
+        "name": {
+          "ar": "St. Paul's",
+          "en": "St. Paul's"
+        },
+        "text": {
+          "ar": "15 يناير 2027",
+          "en": "15 January 2027"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        }
+      }
+    },
+    {
+      "number": 8,
+      "slug": "st-andrews",
+      "name": {
+        "ar": "St. Andrew's School (Delaware)",
+        "en": "St. Andrew's School (Delaware)"
+      },
+      "url": "https://www.standrews-de.org/admission/how-to-apply",
+      "status": "open",
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "paid-test"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://www.standrews-de.org/admission/how-to-apply",
+            "en": "https://www.standrews-de.org/admission/how-to-apply"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "15 يناير للأبليكيشن والمساعدات. التوصيات والترانسكريبت بين 1 ديسمبر و31 يناير.",
+            "en": "15 January for the application and financial aid. Recommendations and transcripts are due between 1 December and 31 January."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "الرسوم مش منشورة، وإمتحانين مدفوعين: SSAT/ISEE + إنجليزي.",
+            "en": "Fees aren't published, and there are two paid tests: SSAT or ISEE, plus English."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "\"Yes, our financial aid program supports a limited number of international students\". وبسياسة منشورة: المساعدات للدوليين \"limited to 50% of tuition in nearly all cases\".",
+            "en": "\"Yes, our financial aid program supports a limited number of international students\". Its published policy says international aid is \"limited to 50% of tuition in nearly all cases\"."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "**مش منشورة**. الإعفاء متاح للعائلات اللي دخلها أقل من 150 ألف دولار ومعمولة استمارة الاستفسار.",
+            "en": "**Not published**. A waiver is available to families making under $150,000 who have filled out the inquiry form."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "SSAT أو ISEE، ولازم واحد من IELTS أو TOEFL لو الإنجليزي لغتك التانية. مفيش حد أدنى، بس اللي بيتقبلوا عادة فوق 110 TOEFL. ومفيش دعم إنجليزي.",
+            "en": "SSAT or ISEE. If English is your second language, you need IELTS or TOEFL. There's no minimum, but admitted students usually score over 110 on TOEFL. There's no English-language support."
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "SAO أو Gateway.",
+            "en": "SAO or Gateway."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-15",
+        "name": {
+          "ar": "St. Andrew's",
+          "en": "St. Andrew's"
+        },
+        "text": {
+          "ar": "15 يناير 2027 (الأوراق لحد 31 يناير)",
+          "en": "15 January 2027 (documents through 31 January)"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        }
+      }
+    },
+    {
+      "number": 9,
+      "slug": "blair",
+      "name": {
+        "ar": "Blair Academy",
+        "en": "Blair Academy"
+      },
+      "url": "https://www.blair.edu/admission/application-process",
+      "status": "open",
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "fees",
+        "paid-test"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://www.blair.edu/admission/application-process",
+            "en": "https://www.blair.edu/admission/application-process"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "15 يناير، وبعدها بياخدوا rolling. المساعدات 1 فبراير.",
+            "en": "15 January, then rolling admissions. Financial aid is due 1 February."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "140 دولار للدوليين، وإمتحانين مدفوعين: SSAT + إنجليزي.",
+            "en": "$140 for international students and two paid tests: SSAT and English."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "\"Yes, we provide financial aid to international students… we will commit to providing a need-based financial aid grant that meets the family's needs\". وبيقولوا إنهم بيغطوا 100% من الحاجة، منح مش قروض، ومتوسط منحة البوردينج 58,361 دولار.",
+            "en": "\"Yes, we provide financial aid to international students… we will commit to providing a need-based financial aid grant that meets the family's needs\". They say they cover 100% of need through grants, not loans. The average boarding grant is $58,361."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "75 دولار أمريكان، 140 دولار دولي. الإعفاء بيحتاج استمارة الاستفسار الأول. ومش بيدّوا إعفاء لطلب Clarity.",
+            "en": "$75 for US applicants; $140 for international applicants. Fill in the inquiry form before requesting a waiver. They don't waive the Clarity application fee."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "صفحات المدرسة بتتناقض: صفحة الدوليين بتقول SSAT مطلوب لتاسعة وعاشرة وحادية عشر، وصفحة الأسئلة بتقول \"asked, but not required\". والإنجليزي مطلوب: TOEFL أو TOEFL Essentials أو IELTS أو Duolingo، ومفيش برنامج دعم إنجليزي.",
+            "en": "The school's pages disagree. The international page says SSAT is required for Grades 9, 10 and 11. The FAQ says \"asked, but not required\". An English test is required: TOEFL, TOEFL Essentials, IELTS or Duolingo. There's no English support program."
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "SAO أو Gateway.",
+            "en": "SAO or Gateway."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-15",
+        "name": {
+          "ar": "Blair",
+          "en": "Blair"
+        },
+        "text": {
+          "ar": "15 يناير 2027 (المساعدات 1 فبراير)",
+          "en": "15 January 2027 (financial aid: 1 February)"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        }
+      }
+    },
+    {
+      "number": 10,
+      "slug": "masters",
+      "name": {
+        "ar": "The Masters School",
+        "en": "The Masters School"
+      },
+      "url": "https://www.mastersny.org/admission/application-procedures",
+      "status": "open",
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "fees",
+        "paid-test"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://www.mastersny.org/admission/application-procedures",
+            "en": "https://www.mastersny.org/admission/application-procedures"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "15 يناير 2027 للبوردينج، والأوراق المساندة (توصيات، عينة كتابة، ترانسكريبت، إمتحان إنجليزي) 1 فبراير 2027.",
+            "en": "15 January 2027 for boarding applications. Supporting documents (recommendations, writing sample, transcript, English test) are due 1 February 2027."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "150 دولار للدوليين، وإمتحانين مدفوعين: ISEE/SSAT + إنجليزي.",
+            "en": "$150 for international students and two paid tests: ISEE or SSAT, plus English."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "\"Yes, international students who demonstrate need are eligible for financial aid provided they submit all required financial aid documentation\". 27% من الطلبة بياخدوا مساعدات، ومتوسط المنحة 45,217 دولار.",
+            "en": "\"Yes, international students who demonstrate need are eligible for financial aid provided they submit all required financial aid documentation\". 27% of students receive aid, and the average grant is $45,217."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "75 دولار أمريكان، 150 دولار دولي، وإعفاء بالإيميل على admission@mastersny.org.",
+            "en": "$75 for US applicants; $150 for international applicants. Email admission@mastersny.org for a waiver."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "ISEE أو SSAT مطلوب لتاسعة لحد حادية عشر. وإنجليزي مطلوب: TOEFL iBT أو TOEFL Essentials أو Duolingo أو IELTS.",
+            "en": "ISEE or SSAT is required for Grades 9 through 11. English is required too: TOEFL iBT, TOEFL Essentials, Duolingo or IELTS."
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "SAO أو أبليكيشن المدرسة نفسها. مفيش Gateway.",
+            "en": "SAO or the school's own application. No Gateway."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-15",
+        "name": {
+          "ar": "Masters",
+          "en": "Masters"
+        },
+        "text": {
+          "ar": "15 يناير 2027 (الأوراق المساندة 1 فبراير)",
+          "en": "15 January 2027 (supporting documents: 1 February)"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        }
+      }
+    },
+    {
+      "number": 11,
+      "slug": "thacher",
+      "name": {
+        "ar": "The Thacher School",
+        "en": "The Thacher School"
+      },
+      "url": "https://www.thacher.org/admission/how-to-apply",
+      "status": "open",
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "fees",
+        "paid-test"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://www.thacher.org/admission/how-to-apply",
+            "en": "https://www.thacher.org/admission/how-to-apply"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "15 يناير 2027، والمساعدات 15 فبراير 2027. الإنترفيو لازم يخلص 20 أو 22 يناير (الصفحة نفسها بتقول الرقمين).",
+            "en": "15 January 2027; financial aid is due 15 February 2027. The interview has to be done by 20 or 22 January (the page itself gives both dates)."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "120 دولار للدوليين، وإمتحانين مدفوعين: SSAT/ISEE + إنجليزي.",
+            "en": "$120 for international students and two paid tests: SSAT or ISEE, plus English."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "\"Yes. International students are welcome to apply for need-based financial aid at Thacher\". والمدرسة بتقول إنها مش need-blind: \"While we are not need blind…\".",
+            "en": "\"Yes. International students are welcome to apply for need-based financial aid at Thacher\". The school says it isn't need-blind: \"While we are not need blind…\"."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "60 دولار أمريكان، 120 دولار دولي، وإعفاء بالطلب على admission@thacher.org. وبالنسبة لطلب Clarity: \"neither Clarity nor Thacher are able to offer automatic application fee waivers to international families\".",
+            "en": "$60 for US applicants; $120 for international applicants. Request a waiver at admission@thacher.org. As for Clarity, \"neither Clarity nor Thacher are able to offer automatic application fee waivers to international families\"."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "SSAT أو ISEE مطلوبين. وإنجليزي: TOEFL أو Duolingo مطلوبين لو الإنجليزي مش لغتك الأولى، إلا لو درستي 3 سنين في مدرسة إنجليزي.",
+            "en": "SSAT or ISEE is required. If English isn't your first language, TOEFL or Duolingo is required unless you've spent three years at an English-language school."
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "SAO أو Gateway.",
+            "en": "SAO or Gateway."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-15",
+        "name": {
+          "ar": "Thacher",
+          "en": "Thacher"
+        },
+        "text": {
+          "ar": "15 يناير 2027 (المساعدات 15 فبراير)",
+          "en": "15 January 2027 (financial aid: 15 February)"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        }
+      }
+    },
+    {
+      "number": 12,
+      "slug": "webb",
+      "name": {
+        "ar": "The Webb Schools",
+        "en": "The Webb Schools"
+      },
+      "url": "https://www.webb.org/admission/how-to-apply",
+      "status": "open",
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "fees",
+        "paid-test"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://www.webb.org/admission/how-to-apply",
+            "en": "https://www.webb.org/admission/how-to-apply"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "15 يناير 2027، والمساعدات نفس اليوم. الديدلاين بتاع حجز الإنترفيو كان 18 ديسمبر 2026 وعدّى.",
+            "en": "15 January 2027, with financial aid due the same day. The deadline to book an interview was 18 December 2026 and has passed."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "125 دولار، وإمتحان إنجليزي. المدرسة test-blind، يعني SSAT مش مطلوب.",
+            "en": "$125 and an English test. The school is test-blind, so you don't need the SSAT."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "مساعدات على حسب الحاجة بس. 7 مليون دولار+ في السنة، 28% من العائلات بتاخد مساعدات، ومتوسط منحة البوردينج 73,000 دولار مقابل مصاريف 87,430 دولار. صفحة المساعدات **ما بتقولش** حاجة عن الدوليين لا إيجاباً ولا سلباً.",
+            "en": "Need-based aid only. Over $7 million a year, 28% of families receive aid, and the average boarding grant is $73,000 against a cost of $87,430. The financial aid page **doesn't say** anything either way about international applicants."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "**مش منشورة على موقع المدرسة**. صفحتها على Gateway بتقول 75 دولار أمريكان و125 دولار دولي.",
+            "en": "**Not published on the school's website**. Its Gateway page lists $75 for US applicants and $125 for international applicants."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "المدرسة test-blind في SSAT وISEE. وإنجليزي TOEFL أو IELTS أو Duolingo مطلوب لغير الناطقين بالإنجليزي اللي ما درسوش سنتين كاملين بالإنجليزي.",
+            "en": "The school's test-blind policy applies to the SSAT and ISEE. TOEFL, IELTS or Duolingo is required for non-native English speakers who haven't studied in English for two full years."
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "Gateway.",
+            "en": "Gateway."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-15",
+        "name": {
+          "ar": "Webb",
+          "en": "Webb"
+        },
+        "text": {
+          "ar": "15 يناير 2027",
+          "en": "15 January 2027"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        }
+      }
+    },
+    {
+      "number": 13,
+      "slug": "westminster",
+      "name": {
+        "ar": "Westminster School (CT)",
+        "en": "Westminster School (CT)"
+      },
+      "url": "https://www.westminster-school.org/admissions/applying",
+      "status": "open",
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "fees",
+        "paid-test"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://www.westminster-school.org/admissions/applying",
+            "en": "https://www.westminster-school.org/admissions/applying"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "15 يناير للأبليكيشن والمساعدات.",
+            "en": "15 January for the application and financial aid."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "150 دولار للدوليين + 2595 دولار تأمين صحي، وإمتحانين مدفوعين.",
+            "en": "$150 for international students, plus $2,595 for health insurance and two paid tests."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "\"Awards range from modest assistance to full tuition\"، ومفيش منح merit أو رياضية أو أكاديمية. الدوليين مؤهلين بس لازم يملاوا International Student Aid Profile ويبعتوه لمكتب المساعدات.",
+            "en": "\"Awards range from modest assistance to full tuition\". No merit, athletic or academic scholarships. International students are eligible, but they need to fill out the International Student Aid Profile and send it to the financial aid office."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "75 دولار أمريكان، 150 دولار دولي. والمصاريف الكاملة للبوردينج 81,380 دولار شاملة الرسوم، والدولي لازم يشتري تأمين صحي بـ2,595 دولار.",
+            "en": "$75 for US applicants; $150 for international applicants. The full cost for boarders is $81,380 including fees, and international students must buy $2,595 health insurance."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "TOEFL مطلوب لأي حد الإنجليزي مش لغته الأولى. وSSAT أو واجب كتابة متقيّم من السنة الدراسية دي لتاسعة وعاشرة.",
+            "en": "TOEFL is required if English isn't your first language. For Grades 9 and 10, submit either the SSAT or a graded writing assignment from this school year."
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "SAO أو Gateway.",
+            "en": "SAO or Gateway."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-15",
+        "name": {
+          "ar": "Westminster",
+          "en": "Westminster"
+        },
+        "text": {
+          "ar": "15 يناير 2027",
+          "en": "15 January 2027"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        }
+      }
+    },
+    {
+      "number": 14,
+      "slug": "storm-king",
+      "name": {
+        "ar": "Storm King School",
+        "en": "Storm King School"
+      },
+      "url": "https://sks.org/admissions/application-process/",
+      "status": "open",
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "fees"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://sks.org/admissions/application-process/",
+            "en": "https://sks.org/admissions/application-process/"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "15 يناير (priority)، وبعدها بيراجعوا \"as space allows\".",
+            "en": "15 January (priority). After that, they review applications \"as space allows\"."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "125 دولار، والإمتحانات كلها اختيارية.",
+            "en": "$125 and all tests are optional."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "\"Storm King financial aid is need-based: grants, never loans\". والدوليين مؤهلين بالنص: \"Families applying from outside the United States are welcome to apply for need-based aid through the same Clarity application\". متوسط المنحة 30,766 دولار، ومصاريف البوردينج 81,800 دولار.",
+            "en": "\"Storm King financial aid is need-based: grants, never loans\". International families are eligible, in the school's own words: \"Families applying from outside the United States are welcome to apply for need-based aid through the same Clarity application\". The average grant is $30,766, and boarding costs $81,800."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "85 دولار أمريكان، 125 دولار دولي، غير مستردة.",
+            "en": "$85 for US applicants; $125 for international applicants. Non-refundable."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "اختيارية (SSAT، TOEFL، Duolingo، iTEP). مطلوب ترانسكريبت وتوصية مدرس واحدة وإنترفيو بدعوة. وفيه تكاليف إضافية ممكنة: توجيه الطالب الدولي الجديد 2,500 دولار، ودعم تعلم الإنجليزي 6,650 دولار.",
+            "en": "Tests are optional (SSAT, TOEFL, Duolingo, iTEP). You need a transcript, one teacher recommendation and an interview by invitation. Possible extra costs: $2,500 for new international student orientation and $6,650 for English learning support."
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "بوابة المدرسة نفسها.",
+            "en": "The school's own portal."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-15",
+        "name": {
+          "ar": "Storm King",
+          "en": "Storm King"
+        },
+        "text": {
+          "ar": "15 يناير 2027 (priority، وبعدها حسب الأماكن)",
+          "en": "15 January 2027 (priority; after that, as space allows)"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        }
+      }
+    },
+    {
+      "number": 15,
+      "slug": "northfield-mount-hermon",
+      "name": {
+        "ar": "Northfield Mount Hermon (NMH)",
+        "en": "Northfield Mount Hermon (NMH)"
+      },
+      "url": "https://www.nmhschool.org/admission/how-to-apply",
+      "status": "open",
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "paid-test"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://www.nmhschool.org/admission/how-to-apply",
+            "en": "https://www.nmhschool.org/admission/how-to-apply"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "15 يناير 2027، والنتائج 10 مارس.",
+            "en": "15 January 2027. Results on 10 March."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "الرسوم مش منشورة، وإمتحان إنجليزي مطلوب (TOEFL).",
+            "en": "Fees aren't published. An English test is required (TOEFL)."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "مساعدات على حسب الحاجة. 14.5 مليون دولار لأكتر من 40% من العائلات، ومتوسط منحة البوردينج 57,472 دولار مقابل مصاريف 79,382 دولار. ومساعدات غير المصاريف ممكن تغطي السفر والموسيقى والأدوات والكتب واللابتوب. والدوليين داخلين بشرط International Applicant Supplement. **مفيش أي جملة عن منحة كاملة أو 100%**.",
+            "en": "Need-based aid. $14.5 million for more than 40% of families. The average boarding grant is $57,472 against a cost of $79,382. Aid beyond tuition can cover travel, music, equipment, books and a laptop. International students need the International Applicant Supplement. **There is no mention of a full scholarship or 100% coverage**."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "رسوم الأبليكيشن **مش منشورة**. طلب المساعدات 65 دولار في صفحة المساعدات و60 دولار في صفحة how-to-apply، والإعفاء التلقائي للأمريكان المؤهلين بس.",
+            "en": "The application fee is **not published**. The aid application is $65 on the financial aid page and $60 on the how-to-apply page. Automatic waivers are only for eligible US applicants."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "الإمتحان العام اختياري السنة دي. TOEFL مطلوب لغير الناطقين بالإنجليزي، والتوقع المنشور 100 iBT أو أعلى، وبياخدوا IELTS وEIKEN وDuolingo. والإنترفيو مطلوب.",
+            "en": "The general admissions test is optional this year. TOEFL is required for non-native English speakers, with a published expectation of 100 iBT or higher. They also accept IELTS, EIKEN and Duolingo. The interview is required."
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "SAO أو Gateway.",
+            "en": "SAO or Gateway."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-15",
+        "name": {
+          "ar": "NMH",
+          "en": "NMH"
+        },
+        "text": {
+          "ar": "15 يناير 2027",
+          "en": "15 January 2027"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        }
+      }
+    },
+    {
+      "number": 16,
+      "slug": "exeter",
+      "name": {
+        "ar": "Phillips Exeter Academy",
+        "en": "Phillips Exeter Academy"
+      },
+      "url": "https://exeter.edu/admissions/apply/",
+      "status": "open",
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "fees",
+        "paid-test"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://exeter.edu/admissions/apply/",
+            "en": "https://exeter.edu/admissions/apply/"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "15 يناير 2027، والمساعدات نفس اليوم.",
+            "en": "15 January 2027, with financial aid due the same day."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "60 دولار للكل (والإعفاء موجود لو بتقدمي على مساعدات)، وإمتحان SSAT/ISEE مطلوب.",
+            "en": "$60 for everyone (a waiver is available if you're applying for aid). SSAT or ISEE is required."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "need-blind، وبتغطي الحاجة، ومفيش منح merit. مبادرة \"مصاريف مجانية تحت 150 ألف\" بتشترط العيش والعمل في أمريكا بدخل W-2، فمش بتنطبق على أسرة مصرية. والتأمين الصحي للطالب الدولي 2,595 دولار لسنة 2026-27.",
+            "en": "Need-blind, meets demonstrated need and doesn't offer merit scholarships. The \"free tuition under $150,000\" initiative requires living and working in the US with W-2 income, so it doesn't apply to an Egyptian family. Health insurance for international students is $2,595 for 2026-27."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "60 دولار للكل، أمريكان ودوليين. إعفاء لأي حد ناوي يقدم على مساعدات من شاشة الدفع في Gateway.",
+            "en": "$60 for everyone, US and international. Anyone planning to apply for aid can get a waiver at the Gateway checkout screen."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "SSAT أو ISEE Upper مطلوبين لتاسعة، متعملين خلال سنة من الديدلاين، ومتبعتين من شركة الإمتحان مباشرة. والإنجليزي منصوح بيه بقوة ومش مطلوب، ومفيش حد أدنى منشور.",
+            "en": "Upper Level SSAT or ISEE is required for Grade 9. Take it within a year of the deadline and have the testing company send it directly. An English test is strongly recommended, not required. No minimum is published."
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "Gateway + بوابة Exeter.",
+            "en": "Gateway plus Exeter's portal."
+          }
+        },
+        {
+          "label": {
+            "ar": "ملاحظة",
+            "en": "Note"
+          },
+          "text": {
+            "ar": "Exeter مش بتقبل ترانسكريبت ولا توصية يبعتهم المتقدم نفسه.",
+            "en": "Exeter won't accept a transcript or recommendation sent by the applicant."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-15",
+        "name": {
+          "ar": "Exeter",
+          "en": "Exeter"
+        },
+        "text": {
+          "ar": "15 يناير 2027",
+          "en": "15 January 2027"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        }
+      }
+    },
+    {
+      "number": 17,
+      "slug": "choate",
+      "name": {
+        "ar": "Choate Rosemary Hall",
+        "en": "Choate Rosemary Hall"
+      },
+      "url": "https://www.choate.edu/admission/admission-process",
+      "status": "open",
+      "countries": [
+        "us"
+      ],
+      "costs": [],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://www.choate.edu/admission/admission-process",
+            "en": "https://www.choate.edu/admission/admission-process"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "15 يناير 2027، والمساعدات نفس اليوم. ولو درجات الترم مش نازلة، لازم يبان أداء السنة الحالية قبل 1 فبراير.",
+            "en": "15 January 2027, with financial aid due the same day. If your term grades aren't out, there still has to be a record of this year's performance before 1 February."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "الرسوم مش منشورة، والإمتحان القياسي اختياري، وإمتحان إنجليزي منصوح بيه.",
+            "en": "Fees aren't published. The standard test is optional, and an English test is recommended."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "بتغطي 100% من الحاجة، **بس مش need-blind**: \"there are instances when the overall financial need of the applicant pool exceeds our financial aid budget… financial need… may influence our admission decisions\". مفيش منح merit ومفيش قروض.",
+            "en": "Meets 100% of demonstrated need, **but isn't need-blind**: \"there are instances when the overall financial need of the applicant pool exceeds our financial aid budget… financial need… may influence our admission decisions\". No merit scholarships and no loans."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "**مش منشورة** في أي صفحة على موقع المدرسة. الإعفاء بالإيميل على مكتب القبول، وClarity هي اللي بتقرر إعفاء رسوم المساعدات، و\"Choate does not provide any additional fee waivers\".",
+            "en": "**Not published** on any page of the school's site. Email admissions for a waiver. Clarity decides who gets a financial aid application fee waiver, and \"Choate does not provide any additional fee waivers\"."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "القياسي اختياري. لو هتبعتي لتاسعة: SSAT أو ISEE بتاريخ يونيو 2026 أو بعدها. والإنجليزي منصوح بيه بقوة، والتوجيه المنشور: TOEFL 100، IELTS 7، Duolingo 130.",
+            "en": "The standard test is optional. If you're sending a score for Grade 9, it should be SSAT or ISEE from June 2026 or later. English testing is strongly recommended. Published guidance: TOEFL 100, IELTS 7, Duolingo 130."
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "Gateway + بوابة الحالة.",
+            "en": "Gateway plus the application status portal."
+          }
+        },
+        {
+          "label": {
+            "ar": "ملاحظة",
+            "en": "Note"
+          },
+          "text": {
+            "ar": "توصية الإنجليزي والرياضيات لازم من المدرسين الحاليين، والطريقة الوحيدة اللي بيقولوها لو مش قادرين: إيميل على admission@choate.edu.",
+            "en": "Your English and maths recommendations have to come from your current teachers. The only alternative they mention if those teachers can't do it is emailing admission@choate.edu."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-15",
+        "name": {
+          "ar": "Choate",
+          "en": "Choate"
+        },
+        "text": {
+          "ar": "15 يناير 2027",
+          "en": "15 January 2027"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        }
+      }
+    },
+    {
+      "number": 18,
+      "slug": "hotchkiss",
+      "name": {
+        "ar": "The Hotchkiss School",
+        "en": "The Hotchkiss School"
+      },
+      "url": "https://www.hotchkiss.org/admission/how-to-apply",
+      "status": "open",
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "fees",
+        "paid-test"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://www.hotchkiss.org/admission/how-to-apply",
+            "en": "https://www.hotchkiss.org/admission/how-to-apply"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "15 يناير 2027، والمساعدات نفس اليوم، والنتائج 10 مارس، والرد 10 أبريل.",
+            "en": "15 January 2027 for applications and financial aid. Results on 10 March, replies due 10 April."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "75 دولار (إعفاء بالتليفون أو الإيميل)، وإمتحانين مدفوعين.",
+            "en": "$75 (phone or email for a waiver) and two paid tests."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "على حسب الحاجة بس، ومفيش منح merit. طلب المساعدات على SSS. ومفيش منح كاملة مذكورة كوعد.",
+            "en": "Need-based only, no merit scholarships. Apply for aid through SSS. The school doesn't promise full scholarships."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "75 دولار، وإعفاء بالتليفون 860-435-3102 أو بالإيميل. وإعفاء رسوم SSAT من financialaid@hotchkiss.org.",
+            "en": "$75. Request a waiver by calling 860-435-3102 or by email. For an SSAT fee waiver, contact financialaid@hotchkiss.org."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "SSAT أو ISEE لتاسعة وعاشرة. وإنجليزي مطلوب: TOEFL أو Duolingo أو IELTS، والحد المنشور TOEFL 100 إنترنت أو 600 ورق. والمدرسة بتقول صريح: مفيش دعم إنجليزي وكل الطلبة لازم يكونوا طلقاء في الإنجليزي.",
+            "en": "SSAT or ISEE for Grades 9 and 10. English test required: TOEFL, Duolingo or IELTS. The published minimum is TOEFL 100 online or 600 on paper. The school is clear: there's no English support and all students have to be fluent."
+          }
+        },
+        {
+          "label": {
+            "ar": "التوصيات",
+            "en": "Recommendations"
+          },
+          "text": {
+            "ar": "مدرس الإنجليزي ومدرس الرياضيات، بتاع السنة دي أو السنة اللي فاتت، والترانسكريبت بيتبعت من المدرسة مباشرة والملف أقل من 1 ميجا.",
+            "en": "An English teacher and a maths teacher, from this year or last year. Your school sends the transcript directly, and the file has to be under 1 MB."
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "Gateway.",
+            "en": "Gateway."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-15",
+        "name": {
+          "ar": "Hotchkiss",
+          "en": "Hotchkiss"
+        },
+        "text": {
+          "ar": "15 يناير 2027",
+          "en": "15 January 2027"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        }
+      }
+    },
+    {
+      "number": 19,
+      "slug": "lawrenceville",
+      "name": {
+        "ar": "The Lawrenceville School",
+        "en": "The Lawrenceville School"
+      },
+      "url": "https://www.lawrenceville.org/admission/application-process",
+      "status": "open",
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "fees",
+        "paid-test"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://www.lawrenceville.org/admission/application-process",
+            "en": "https://www.lawrenceville.org/admission/application-process"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "15 يناير، والمساعدات نفس اليوم، والرد 10 أبريل.",
+            "en": "15 January for applications and financial aid. Replies due 10 April."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "100 دولار للدوليين، وإمتحان مدفوع + Vericant مدفوع للإنترفيو.",
+            "en": "$100 for international applicants, a paid test and a paid Vericant interview."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "منح على حسب الحاجة بس، ومفيش منح merit مذكورة.",
+            "en": "Need-based grants only. No merit scholarships mentioned."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "50 دولار أمريكان، 100 دولار دولي. جملة الإعفاء المنشورة بتذكر العائلات الأمريكية بس، ومفيش طريقة إعفاء دولية مكتوبة. وإعفاء رسوم SSAT/ISEE بالإيميل على financialaid@lawrenceville.org بموضوع \"SSAT/ISEE Waiver Request\".",
+            "en": "$50 for US applicants; $100 for international applicants. The published fee waiver only mentions US families, and no waiver route is listed for international applicants. For an SSAT or ISEE waiver, email financialaid@lawrenceville.org with the subject \"SSAT/ISEE Waiver Request\"."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "SSAT أو ISEE متعملين في يونيو أو بعدها. TOEFL وIELTS مكتوبين اختياري.",
+            "en": "SSAT or ISEE taken in June or later. TOEFL and IELTS are listed as optional."
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "Gateway + بوابة Lawrenceville.",
+            "en": "Gateway plus Lawrenceville's portal."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإنترفيو",
+            "en": "Interview"
+          },
+          "text": {
+            "ar": "في الكامبس قبل 15 يناير، والدوليين اللي بيدرسوا برة ممكن يعملوه أونلاين من خلال Vericant، وده بيغطي الشرط كامل. Vericant خدمة مدفوعة من طرف تالت.",
+            "en": "An on-campus interview before 15 January. International applicants studying abroad can do it online through Vericant, which fully meets the interview requirement. Vericant is a paid third-party service."
+          }
+        },
+        {
+          "label": {
+            "ar": "ملاحظة",
+            "en": "Note"
+          },
+          "text": {
+            "ar": "المتقدمين الدوليين لازم يترجموا تقارير الدرجات للإنجليزي.",
+            "en": "International applicants have to translate their grade reports into English."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-15",
+        "name": {
+          "ar": "Lawrenceville",
+          "en": "Lawrenceville"
+        },
+        "text": {
+          "ar": "15 يناير 2027",
+          "en": "15 January 2027"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        }
+      }
+    },
+    {
+      "number": 20,
+      "slug": "andover",
+      "name": {
+        "ar": "Phillips Academy (Andover)",
+        "en": "Phillips Academy (Andover)"
+      },
+      "url": "https://www.andover.edu/admission/apply",
+      "status": "open",
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "fees",
+        "paid-test"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://www.andover.edu/admission/apply",
+            "en": "https://www.andover.edu/admission/apply"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "1 فبراير 2027، والمساعدات نفس اليوم، والنتائج 10 مارس. ده آخر ديدلاين في القائمة.",
+            "en": "1 February 2027, with financial aid due the same day. Results on 10 March. This is the last deadline on the list."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "125 دولار للدوليين، وإمتحانين مدفوعين.",
+            "en": "$125 for international applicants and two paid tests."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "need-blind، وبتغطي 100% من الحاجة، منح مش قروض، ومفيش منح merit. التقديم على المساعدات بيتم من خلال Clarity وبيتكلف 65 دولار، والأسر غير الأمريكية مطلوب منها ما ترفعش نماذج ضرايب أمريكية.",
+            "en": "Need-blind, meets 100% of need with grants, not loans, and offers no merit scholarships. The financial aid application goes through Clarity and costs $65. Non-US families are told not to upload US tax forms."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "60 دولار أمريكان، 125 دولار دولي. **مفيش طريقة إعفاء منشورة** لرسوم الأبليكيشن. فيه إعفاء لرسوم الإمتحانات لأصحاب طلبات المساعدات من داخل البوابة.",
+            "en": "$60 for US applicants; $125 for international applicants. **No application fee waiver process is published**. Financial aid applicants can request test fee waivers in the portal."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "واحد من SSAT Upper أو ISEE Upper أو PSAT أو SAT أو ACT، **زائد** إنجليزي TOEFL iBT أو IELTS أو Duolingo لأي حد في مدرسة برة أمريكا مش إنجليزي. الأرقام اللي بيقولوها لمستوى الطلبة الدوليين اللي بيتقبلوا: TOEFL 100، IELTS 7.5، Duolingo 135. مفيش مسار بديل أو دعم إنجليزي مذكور.",
+            "en": "One of Upper Level SSAT, Upper Level ISEE, PSAT, SAT or ACT, **plus** TOEFL iBT, IELTS or Duolingo for anyone at a non-English-speaking school outside the US. The school lists these as typical scores for admitted international students: TOEFL 100, IELTS 7.5, Duolingo 135. No alternative route or English support is mentioned."
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "Gateway + بوابة Andover (الإنترفيو والفيديو القصير وطلب إعفاء رسوم الإمتحان).",
+            "en": "Gateway plus Andover's portal (interview, short video and test fee waiver requests)."
+          }
+        },
+        {
+          "label": {
+            "ar": "التوصيات",
+            "en": "Recommendations"
+          },
+          "text": {
+            "ar": "أربع: الناظر أو الكاونسلور، ومدرس الإنجليزي الحالي، ومدرس الرياضيات الحالي، وتوصية شخصية من شخص كبير مش مدرس. كلها بتتبعت من خلال Gateway، مش منك إنتي، وفيه كمان توصية اهتمام خاص وتكملة فنون أو رياضة اختيارية.",
+            "en": "Four: your principal or counsellor, current English teacher, current maths teacher and a personal recommendation from an adult who isn't a teacher. These all go through Gateway, not through you. An optional special-interest recommendation and an arts or sports supplement are also available."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-02-01",
+        "name": {
+          "ar": "Andover",
+          "en": "Andover"
+        },
+        "text": {
+          "ar": "1 فبراير 2027",
+          "en": "1 February 2027"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        }
+      }
+    },
+    {
+      "number": 21,
+      "slug": "african-leadership-academy",
+      "name": {
+        "ar": "African Leadership Academy (ALA)",
+        "en": "African Leadership Academy (ALA)"
+      },
+      "url": "https://www.africanleadershipacademy.org/apply/",
+      "status": "ineligible",
+      "countries": [
+        "south-africa"
+      ],
+      "costs": [],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://www.africanleadershipacademy.org/apply/",
+            "en": "https://www.africanleadershipacademy.org/apply/"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "القرار العادي 15 يناير 2027، الساعة 5 مساءً على بوابة التقديم. القرار المبكر كان 15 أكتوبر 2026 وقفل.",
+            "en": "Regular decision: 15 January 2027, 5 pm on the application portal. Early decision closed on 15 October 2026."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "مفيش امتحان مذكور، والرسوم مش منشورة. بس مش مؤهلة السنة دي.",
+            "en": "No test mentioned, and fees aren't published. But you aren't eligible this year."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "جنوب أفريقيا.",
+            "en": "South Africa."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "\"Everyone who applies and is then admitted to ALA, regardless of background or nationality, is eligible to receive significant financial assistance\". 97% من الطلبة بياخدوا مساعدة، والمصاريف 30,900 دولار في السنة وشاملة السكن والأكل والزي. والمنحة بتتحدد بعد القبول على حسب دخل الأسرة.",
+            "en": "\"Everyone who applies and is then admitted to ALA, regardless of background or nationality, is eligible to receive significant financial assistance\". 97% of students get aid. It costs $30,900 a year including housing, meals and uniform. The grant is decided after admission based on family income."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "مش منشورة.",
+            "en": "Not published."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "مش مذكورة.",
+            "en": "Not mentioned."
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "Submittable.",
+            "en": "Submittable."
+          }
+        },
+        {
+          "label": {
+            "ar": "ليه مش متاحة",
+            "en": "Why it’s not available"
+          },
+          "text": {
+            "ar": "الشرط المنشور إن المتقدم لازم يكون خلّص على الأقل الصف العاشر (Grade 10). طالب في تاسعة مش مؤهل للدورة دي. (شرط الميلاد بعد 1 سبتمبر 2007 والسن 15-18 بيتوفر فيك، بس شرط الصف هو اللي بيوقفك.)",
+            "en": "The published rule is that you need to have finished at least Grade 10. If you're in Grade 9, you aren't eligible this cycle. (You meet the birth date and age rules, born after 1 September 2007 and aged 15 to 18, but it's your grade that rules you out.)"
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-15",
+        "name": {
+          "ar": "ALA (قرار عادي)",
+          "en": "ALA (regular decision)"
+        },
+        "text": {
+          "ar": "15 يناير 2027، 5 مساءً",
+          "en": "15 January 2027, 5 pm"
+        },
+        "status": {
+          "ar": "مش مؤهل (لازم صف 10 مكتمل)",
+          "en": "Not eligible (must have finished Grade 10)"
+        }
+      }
+    },
+    {
+      "number": 22,
+      "slug": "kingswood",
+      "name": {
+        "ar": "Kingswood College — منحة Macmillan",
+        "en": "Kingswood College: Macmillan Scholarship"
+      },
+      "url": "https://kingswoodcollege.com/admissions/scholarships/",
+      "status": "ineligible",
+      "countries": [
+        "south-africa"
+      ],
+      "costs": [],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://kingswoodcollege.com/admissions/scholarships/ (اللينك القديم kingswoodcollege.co.za مش شغال، والموقع الحالي .com)",
+            "en": "https://kingswoodcollege.com/admissions/scholarships/ (the old kingswoodcollege.co.za link doesn’t work; the current site uses .com)"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "22 يناير 2027. المقابلات والاختبارات في ماكداندا 19 فبراير 2027، والنتيجة بحلول 31 مارس 2027.",
+            "en": "22 January 2027. Interviews and tests in Makhanda on 19 February 2027. Results by 31 March 2027."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "مفيش امتحان مذكور. بس المنحة لدخول صف 10 في 2028.",
+            "en": "No test mentioned. But the scholarship is for entry to Grade 10 in 2028."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "جنوب أفريقيا.",
+            "en": "South Africa."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "صفحة منحة Macmillan بتقول الشروط بس (تفوق أكاديمي ورياضي وثقافي، ومشاركة في الأنشطة، وخدمة مجتمع، وقدرة قيادية) **وما بتقولش قيمة المنحة ولا الجنسية المطلوبة**. المنحة الوحيدة اللي ناشرة تغطيتها هي HP De Villiers: \"Partial to full scholarship covering up to 100% tuition and boarding fees\"، ومكتوب صريح إنها لمواطني جنوب أفريقيا. والمساعدة على حسب الحاجة بيديرها مكتب المالية، وبيقولوا إنها محدودة وبتطلب إفصاح مالي كامل.",
+            "en": "The Macmillan page lists the criteria (strong academics, sports and culture, activity participation, community service and leadership potential) **but doesn't give the scholarship amount or say which nationalities qualify**. The only scholarship that publishes what it covers is HP De Villiers: \"Partial to full scholarship covering up to 100% tuition and boarding fees\". It says explicitly that it's for South African citizens. The finance office handles need-based aid, and says it's limited and requires full financial disclosure."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "مش منشورة. مصاريف البوردينج 2027 هي 387,060 راند في السنة للصفوف 10-12، والطالب الدولي لازم يدفع ترم كامل كتأمين.",
+            "en": "Not published. 2027 boarding costs R387,060 a year for Grades 10 to 12, and international students must pay a full term as a deposit."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "مش مذكورة.",
+            "en": "Not mentioned."
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "فورم المدرسة نفسها.",
+            "en": "The school's own form."
+          }
+        },
+        {
+          "label": {
+            "ar": "ليه مش مناسبة",
+            "en": "Why it’s not a fit"
+          },
+          "text": {
+            "ar": "المنح للدخول في الصف 8 أو الصف 10 في 2028. اللي هيدخل الصف 11 في 2028 ويعمل دخول صف 10 بيعيد سنة. يعني لو دخلتيها، هتكوني بتعيدي سنة، وقيمة المنحة نفسها مش منشورة.",
+            "en": "The scholarships are for entry into Grade 8 or Grade 10 in 2028. If you'd normally be entering Grade 11 in 2028 and enter Grade 10 instead, you'd repeat a year. So if you went for this, you'd be repeating a year, and the scholarship amount still isn't published."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-22",
+        "name": {
+          "ar": "Kingswood (منح 2028)",
+          "en": "Kingswood (2028 scholarships)"
+        },
+        "text": {
+          "ar": "22 يناير 2027",
+          "en": "22 January 2027"
+        },
+        "status": {
+          "ar": "مفتوح، بس دخول صف 10 في 2028 = إعادة سنة",
+          "en": "Open, but Grade 10 entry in 2028 means repeating a year"
+        }
+      }
+    },
+    {
+      "number": 23,
+      "slug": "uwc-egypt",
+      "name": {
+        "ar": "UWC Egypt",
+        "en": "UWC Egypt"
+      },
+      "url": "https://eg.uwc.org/how-to-apply/",
+      "status": "closed",
+      "countries": [
+        "egypt"
+      ],
+      "costs": [],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://eg.uwc.org/how-to-apply/ (البوابة: https://apply.uwc.org/prog/uwc_egypt_application_2027/)",
+            "en": "https://eg.uwc.org/how-to-apply/ (portal: https://apply.uwc.org/prog/uwc_egypt_application_2027/)"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "فتح 29 أكتوبر 2026، وقفل 19 نوفمبر 2026 الساعة 11 مساءً بتوقيت القاهرة. **الدورة مقفولة.**",
+            "en": "Opened 29 October 2026 and closed on 19 November 2026 at 11 pm Cairo time. **This cycle is closed.**"
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "مفيش رسوم ولا امتحان مذكورين. الدورة مقفولة.",
+            "en": "No fee or test is mentioned. This cycle is closed."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "تقديم من مصر لمنح UWC في مدارس مختلفة.",
+            "en": "Apply from Egypt for UWC scholarships at different schools."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "اللي بيتقبل \"may be fully or partially funded depending on demonstrated need\"، وكل المتقدمين بيطلب منهم معلومات مالية. وUWC International بتقول إن أكتر من 80% من الطلبة المختارين بياخدوا منح كاملة أو جزئية، والمنحة الكاملة عادة بتغطي المصاريف والسكن والكتب وإمتحانات IB والرحلات والفيزا والسفر والطيران والعودة ومصروف شخصي.",
+            "en": "Admitted students \"may be fully or partially funded depending on demonstrated need\". All applicants are asked for financial information. UWC International says more than 80% of selected students get full or partial scholarships. A full scholarship usually covers tuition, housing, books, IB exams, trips, visas, travel, flights, the trip back and personal spending money."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "مفيش رسوم مذكورة.",
+            "en": "No fee mentioned."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "مفيش امتحان مذكور. الإنجليزي مش شرط في التقديم، بس معرفة أساسية ورغبة في التحسن. واللجنة بتمنع أدوات الذكاء الاصطناعي والترجمة في الإجابات.",
+            "en": "No test is mentioned. English isn't an application requirement, though you need basic English and a willingness to improve. The committee doesn't allow AI or translation tools in your answers."
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "بوابة apply.uwc.org، عن طريق اللجنة الوطنية المصرية.",
+            "en": "The apply.uwc.org portal, through Egypt's national committee."
+          }
+        },
+        {
+          "label": {
+            "ar": "الشروط",
+            "en": "Eligibility"
+          },
+          "text": {
+            "ar": "الميلاد بين 1 يناير 2009 و31 ديسمبر 2011، وإتمام تالتة إعدادي، ومواطنة مصرية أو إقامة فيها.",
+            "en": "You must have been born between 1 January 2009 and 31 December 2011, finish 3rd prep, and be an Egyptian citizen or resident."
+          }
+        },
+        {
+          "label": {
+            "ar": "الحالة",
+            "en": "Status"
+          },
+          "text": {
+            "ar": "مقفول. الدورة الجاية هي الفرصة، والمواعيد بتتعلن على eg.uwc.org.",
+            "en": "Closed. The next cycle is your chance. Dates are announced at eg.uwc.org."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2026-11-19",
+        "name": {
+          "ar": "UWC Egypt",
+          "en": "UWC Egypt"
+        },
+        "text": {
+          "ar": "19 نوفمبر 2026، 11 مساءً القاهرة",
+          "en": "19 November 2026, 11 pm Cairo time"
+        },
+        "status": {
+          "ar": "مقفول",
+          "en": "Closed"
+        },
+        "endsAt": "2026-11-19T23:00:00+02:00"
+      }
+    },
+    {
+      "number": 24,
+      "slug": "think-global-school",
+      "name": {
+        "ar": "THINK Global School (TGS)",
+        "en": "THINK Global School (TGS)"
+      },
+      "url": "https://thinkglobalschool.org/admissions/",
+      "status": "closed",
+      "countries": [
+        "multiple"
+      ],
+      "costs": [],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://thinkglobalschool.org/admissions/",
+            "en": "https://thinkglobalschool.org/admissions/"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "التقديم الأولي كان 1 ديسمبر 2026. الموقع نفسه بيقول \"Applications for the 2027-28 School Year are now closed\".",
+            "en": "The initial application deadline was 1 December 2026. The site itself says \"Applications for the 2027-28 School Year are now closed\"."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "مقفولة، ومش مؤهلة أصلاً.",
+            "en": "Closed, and you wouldn't be eligible anyway."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "مدرسة بترحل بين دول، المصاريف بالدولار.",
+            "en": "A school that moves between countries. Tuition is in US dollars."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "\"individualized, need-based sliding scale\"، والمصاريف الكاملة 94,050 دولار للسنة. وبيقولوا إنهم بعد القبول بيلتزموا بتغطية 100% من الحاجة. بس بيقولوا كمان إنهم بيقدروا يمولو \"very few\" من العائلات اللي تقدر تدفع من صفر لـ5,000 دولار. والطيران مش مغطى.",
+            "en": "An \"individualized, need-based sliding scale\". Full tuition is $94,050 a year. They say they commit to meeting 100% of need after admission. They also say they can fund \"very few\" families who can pay zero to $5,000. Flights aren't covered."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "مش منشورة.",
+            "en": "Not published."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "مش مذكورة، بس إنجليزي مكتوب وعام متقدم.",
+            "en": "No tests mentioned, but advanced written and general English is expected."
+          }
+        },
+        {
+          "label": {
+            "ar": "النظام",
+            "en": "Application system"
+          },
+          "text": {
+            "ar": "أبليكيشن المدرسة نفسها.",
+            "en": "The school's own application."
+          }
+        },
+        {
+          "label": {
+            "ar": "ليه مش متاحة",
+            "en": "Why it’s not available"
+          },
+          "text": {
+            "ar": "مقفولة، وكمان الدخول للصف 11 بس، ولازم تكوني خلّصتي ما يعادل الصف العاشر الأمريكي. طالب في تاسعة مش مؤهل من الأصل.",
+            "en": "It's closed and only takes students entering Grade 11. You have to have completed the equivalent of US Grade 10. If you're in Grade 9, you don't qualify in the first place."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2026-12-01",
+        "name": {
+          "ar": "THINK Global School",
+          "en": "THINK Global School"
+        },
+        "text": {
+          "ar": "1 ديسمبر 2026",
+          "en": "1 December 2026"
+        },
+        "status": {
+          "ar": "مقفول (وكمان مش مؤهل: دخول صف 11 بس)",
+          "en": "Closed (and not eligible: Grade 11 entry only)"
+        }
+      }
+    }
+  ]
+}
