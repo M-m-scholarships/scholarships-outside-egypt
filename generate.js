@@ -8,7 +8,7 @@ const b = (ar, en) => ({ar, en});
 const esc = x => String(x).replace(/[&<>"']/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[c]));
 const urlRx = /^https?:\/\//;
 const sections = {index:b('الرئيسية','Home'),opportunities:b('الفرص','Opportunities'),guides:b('دليل التقديم','Application guide'),calendar:b('الديدلاينز','Deadlines'),about:b('عن الموقع','About')};
-const status = {open:b('مفتوح','Open'),ineligible:b('مش مؤهل السنة دي','Not eligible this year'),closed:b('مقفول','Closed')};
+const status = {open:b('مفتوح','Open'),ineligible:b('بشرط','Conditional'),closed:b('مقفول','Closed')};
 const costs = {free:b('مجاني','Free'),fees:b('فيه رسوم','Fees'), 'paid-test':b('محتاج امتحان مدفوع','Needs a paid test')};
 const months = {ar:'يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر'.split(' '),en:'January February March April May June July August September October November December'.split(' ')};
 const dateLabel = (iso,l) => {const [y,m,d]=iso.split('-').map(Number); return `${d} ${months[l][m-1]} ${y}`;};
@@ -37,6 +37,7 @@ for (const s of schools) {
   sPages.add(s.slug);
   for (const item of [s.name,s.calendar.name,s.calendar.text,s.calendar.status,...s.fields.flatMap(f=>[f.label,f.text])]) if (!item.ar || !item.en) throw new Error(`Both languages are required for ${s.slug}`);
   if (s.calendar.endsAt && Number.isNaN(Date.parse(s.calendar.endsAt))) throw new Error(`endsAt must be a date-time: ${s.slug}`);
+  if (s.statusLabel && (!s.statusLabel.ar || !s.statusLabel.en)) throw new Error(`statusLabel needs both languages: ${s.slug}`);
 }
 if(db.contactUrl && !/^(?:https:\/\/|mailto:)/.test(db.contactUrl)) throw new Error('contactUrl must use https or mailto');
 // Only a tiny subset of formatting is needed: bold, plain lists, and links.
@@ -60,6 +61,7 @@ const schoolHref = (base,slug) => `${base}institutions/${slug}.html`;
 const local = (href, text, cls='') => `<a data-local href="${esc(href)}"${cls?` class="${cls}"`:''}>${text}</a>`;
 const badge = (key,text) => `<span class="badge ${key}">${esc(text)}</span>`;
 // A status badge carries its research value and its deadline so the page can close it on its own.
+const badgeLabel = (s,l) => s.statusLabel ? s.statusLabel[l] : status[s.status][l];
 const statusBadge = (key,label,closedLabel,s) => `<span class="badge ${key}" data-status-badge data-status="${esc(key)}" data-date="${esc(s.calendar.date)}"${s.calendar.endsAt?` data-ends="${esc(s.calendar.endsAt)}"`:''} data-label="${esc(label)}" data-closed-label="${esc(closedLabel)}">${esc(label)}</span>`;
 const countdown = s => `<span class="count" data-countdown data-date="${esc(s.calendar.date)}"${s.calendar.endsAt?` data-ends="${esc(s.calendar.endsAt)}"`:''}></span>`;
 const titleBlock = (eyebrow,name,copy='') => `<header class="page-title"><div class="kicker">${esc(eyebrow)}</div><h1>${esc(name)}</h1>${copy?`<p class="lead">${esc(copy)}</p>`:''}</header>`;
@@ -108,7 +110,7 @@ function pick(k,label,items,l) {
 function field(s,label) {const f=s.fields.find(f=>f.label.en===label);return f?f.text:b('','');}
 function searchCard(s,l) {
   const text=[s.name,...s.fields.map(f=>f.text),...s.fields.map(f=>f.label),...s.countries.map(k=>db.countries[k]),status[s.status],...s.costs.map(k=>costs[k])].flatMap(x=>[x.ar,x.en]).map(strip).join(' ');
-  return `<article class="school-card" data-school="${s.slug}" data-status="${s.status}" data-country="${s.countries.join(' ')}" data-cost="${s.costs.join(' ')}" data-search="${esc(text)}"><div class="card-meta"><span class="ordinal">${String(s.number).padStart(2,'0')}</span>${statusBadge(s.status,status[s.status][l],status.closed[l],s)}</div><h2>${local(schoolHref('',s.slug),`<bdi>${esc(s.name[l])}</bdi>`)}</h2><p class="country">${rich(field(s,'Country')[l])}</p><dl class="card-info"><div><dt>${b('الديدلاين','Deadline')[l]}</dt><dd>${rich(field(s,'Deadline')[l])}</dd></div><div><dt>${b('الفلوس في سطر','Cost at a glance')[l]}</dt><dd>${rich(field(s,'Cost at a glance')[l])}</dd></div></dl><p class="card-count">${countdown(s)}</p></article>`;
+  return `<article class="school-card" data-school="${s.slug}" data-status="${s.status}" data-country="${s.countries.join(' ')}" data-cost="${s.costs.join(' ')}" data-search="${esc(text)}"><div class="card-meta"><span class="ordinal">${String(s.number).padStart(2,'0')}</span>${statusBadge(s.status,badgeLabel(s,l),status.closed[l],s)}</div><h2>${local(schoolHref('',s.slug),`<bdi>${esc(s.name[l])}</bdi>`)}</h2><p class="country">${rich(field(s,'Country')[l])}</p><dl class="card-info"><div><dt>${b('الديدلاين','Deadline')[l]}</dt><dd>${rich(field(s,'Deadline')[l])}</dd></div><div><dt>${b('الفلوس في سطر','Cost at a glance')[l]}</dt><dd>${rich(field(s,'Cost at a glance')[l])}</dd></div></dl><p class="card-count">${countdown(s)}</p></article>`;
 }
 save('opportunities.html','opportunities',sections.opportunities,'',desc.opportunities,l=>`${titleBlock(b('دليل التقديم','Application guide')[l],b('المدارس والمنح','Schools and scholarships')[l],b('دوّروا بالاسم أو البلد أو أي كلمة في التفاصيل. الفلاتر بتشتغل مع بعض.','Search by name, country or anything in the details. You can combine filters.')[l])}
 <form class="filters" data-filters role="search"><label>${b('البحث','Search')[l]}<input type="search" name="q" placeholder="${b('مثلاً: TOEFL أو جنوب أفريقيا','For example: TOEFL or South Africa')[l]}"></label>${pick('status',b('الحالة','Status'),status,l)}${pick('country',b('البلد','Country'),db.countries,l)}${pick('cost',b('التكلفة','Cost'),costs,l)}<button type="reset" class="button secondary">${b('امسحوا الفلاتر','Clear filters')[l]}</button></form>
@@ -132,7 +134,7 @@ for (const [i,s] of schools.entries()) {
     const leftover = s.fields.filter(f=>!detailTop.has(f.label.en) && !detailGroups.some(g=>g.labels.includes(f.label.en)));
     grouped[grouped.length-1] = grouped[grouped.length-1].concat(leftover);
     const sections = detailGroups.map((g,i)=>grouped[i].length?`<section class="detail-section"><h2>${esc(g.heading[l])}</h2><dl class="detail-fields">${grouped[i].map(f=>`<div><dt>${esc(f.label[l])}</dt><dd>${rich(f.text[l])}</dd></div>`).join('')}</dl></section>`:'').join('');
-    return `<article class="detail"><div class="backline">${local('../opportunities.html',b('كل الفرص','All opportunities')[l])}<span class="ordinal">${String(s.number).padStart(2,'0')} / ${schools.length}</span></div><header class="detail-head"><div class="detail-head-copy"><div class="detail-status">${statusBadge(s.status,status[s.status][l],status.closed[l],s)}</div><h1><bdi>${esc(s.name[l])}</bdi></h1><p class="lead">${rich(field(s,'Country')[l])}</p><p class="actions"><a class="button" href="${esc(s.url)}">${official[l]}</a></p></div><div class="detail-deadline"><p class="deadline-label">${b('الديدلاين','Deadline')[l]}</p><p class="deadline-text">${rich(field(s,'Deadline')[l])}</p><p class="deadline-count">${countdown(s)}</p><p class="count-note">${esc(countNote[l])}</p></div></header>${sections}${note(l)}<nav class="neighbors" aria-label="${b('الفرص المجاورة','Adjacent opportunities')[l]}">${neighbor(schools[i-1],b('الفرصة اللي قبلها','Previous opportunity')[l])}${neighbor(schools[i+1],b('الفرصة اللي بعدها','Next opportunity')[l])}</nav></article>`;
+    return `<article class="detail"><div class="backline">${local('../opportunities.html',b('كل الفرص','All opportunities')[l])}<span class="ordinal">${String(s.number).padStart(2,'0')} / ${schools.length}</span></div><header class="detail-head"><div class="detail-head-copy"><div class="detail-status">${statusBadge(s.status,badgeLabel(s,l),status.closed[l],s)}</div><h1><bdi>${esc(s.name[l])}</bdi></h1><p class="lead">${rich(field(s,'Country')[l])}</p><p class="actions"><a class="button" href="${esc(s.url)}">${official[l]}</a></p></div><div class="detail-deadline"><p class="deadline-label">${b('الديدلاين','Deadline')[l]}</p><p class="deadline-text">${rich(field(s,'Deadline')[l])}</p><p class="deadline-count">${countdown(s)}</p><p class="count-note">${esc(countNote[l])}</p></div></header>${sections}${note(l)}<nav class="neighbors" aria-label="${b('الفرص المجاورة','Adjacent opportunities')[l]}">${neighbor(schools[i-1],b('الفرصة اللي قبلها','Previous opportunity')[l])}${neighbor(schools[i+1],b('الفرصة اللي بعدها','Next opportunity')[l])}</nav></article>`;
   });
 }
 save('guides.html','guides',sections.guides,'',desc.guides,l=>`${titleBlock(sections.guides[l],b('إزاي تزوّدوا فرصكم','How to improve your chances')[l],db.guideIntro[l])}<article class="guide readable">${db.guide.map(g=>{

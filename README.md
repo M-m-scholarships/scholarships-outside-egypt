@@ -40,7 +40,7 @@ node generate.js
 
 ### صورة المشاركة
 
-`og-image.png` هي الصورة اللي بتظهر لما اللينك يتشارك على واتساب أو فيسبوك. متولّدة من `tools/og-image.py` (محتاجة Python وPillow وخط Noto). بعد أي تغيير في اسم الموقع: `python3 tools/og-image.py`. كل الصفحات فيها وسوم Open Graph وTwitter بلينكات كاملة للصورة، وبتتكتب من `generate.js`.
+`og-image.png` هي الصورة اللي بتظهر لما اللينك يتشارك على واتساب أو فيسبوك. متولّدة من `tools/og-image.py` (محتاجة Python وPillow مبنية بـRaqm، وبتستخدم خط Cairo اللي في `fonts/`: Regular وSemiBold وExtraBold). بعد أي تغيير في اسم الموقع أو عدد الفرص: `python3 tools/og-image.py`. كل الصفحات فيها وسوم Open Graph وTwitter بلينكات كاملة للصورة، وبتتكتب من `generate.js`.
 
 ### sitemap و robots
 
