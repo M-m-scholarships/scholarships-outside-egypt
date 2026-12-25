@@ -59,12 +59,14 @@
       }
       for (const el of badges) {
         const state = deadlineState(el.dataset.date, el.dataset.ends);
-        const closed = el.dataset.status === 'open' && state.passed;
-        el.textContent = closed ? el.dataset.closedLabel : el.dataset.label;
-        el.classList.toggle('closed', closed);
-        el.classList.toggle('open', !closed && el.dataset.status === 'open');
+        const autoClosed = el.dataset.status === 'open' && state.passed;
+        const effective = autoClosed ? 'closed' : el.dataset.status;
+        el.textContent = autoClosed ? el.dataset.closedLabel : el.dataset.label;
+        el.classList.toggle('closed', effective === 'closed');
+        el.classList.toggle('open', effective === 'open');
+        el.classList.toggle('ineligible', effective === 'ineligible');
         const card = el.closest('[data-school]');
-        if (card) card.dataset.status = closed ? 'closed' : el.dataset.status;
+        if (card) card.dataset.status = effective;
       }
     };
     const updateIndex = () => {
