@@ -589,7 +589,7 @@
     "birthTo": "2012-06-26",
     "source": "https://www.lajf.org/crs2027",
     "note": {
-     "ar": "المولودون بين 26 أغسطس 2010 و26 يونيو 2012، حسب صفحة البرنامج.",
+     "ar": "المولودون من 26 أغسطس 2010 لحد 26 يونيو 2012، حسب صفحة البرنامج.",
      "en": "Applicants born between 26 August 2010 and 26 June 2012, per the programme page."
     },
     "basis": "entry"
@@ -711,7 +711,7 @@
       "en": "Eligibility"
      },
      "text": {
-      "ar": "الميلاد بين 26 أغسطس 2010 و26 يونيو 2012. ولازم جواز سفر وفيزا للمشاركين الدوليين.",
+      "ar": "الميلاد من 26 أغسطس 2010 لحد 26 يونيو 2012. ولازم جواز سفر وفيزا للمشاركين الدوليين.",
       "en": "You must have been born between 26 August 2010 and 26 June 2012. International participants need a passport and visa."
      }
     },
@@ -744,7 +744,7 @@
    },
    "fit": {
     "suits": {
-     "ar": "مولود بين 26 أغسطس 2010 و26 يونيو 2012، وعندك إنجليزي شغال من غير درجة، وتقدر تسافر أربع أسابيع لنيويورك.",
+     "ar": "مولود من 26 أغسطس 2010 لحد 26 يونيو 2012، وعندك إنجليزي شغال من غير درجة، وتقدر تسافر أربع أسابيع لنيويورك.",
      "en": "You were born between 26 August 2010 and 26 June 2012, you can work in English with no score needed, and you can travel to New York for four weeks."
     },
     "weighs": {
@@ -785,7 +785,7 @@
     "birthTo": "2012-04-01",
     "source": "https://afs.org/global-stem/academies/",
     "note": {
-     "ar": "المولودون بين 1 سبتمبر 2009 و1 أبريل 2012، حسب صفحة البرنامج.",
+     "ar": "المولودون من 1 سبتمبر 2009 لحد 1 أبريل 2012، حسب صفحة البرنامج.",
      "en": "Applicants born between 1 September 2009 and 1 April 2012, per the programme page."
     },
     "basis": "entry"
@@ -888,7 +888,7 @@
       "en": "Eligibility"
      },
      "text": {
-      "ar": "مصر في قائمة الجنسيات المؤهلة. الميلاد بين 1 سبتمبر 2009 و1 أبريل 2012، والسن 15 إلى 17.5 وقت بداية البرنامج.",
+      "ar": "مصر في قائمة الجنسيات المؤهلة. الميلاد من 1 سبتمبر 2009 لحد 1 أبريل 2012، والسن 15 إلى 17.5 وقت بداية البرنامج.",
       "en": "Egypt is on the list of eligible nationalities. You must have been born between 1 September 2009 and 1 April 2012 and be 15 to 17.5 when the program starts."
      }
     },
@@ -920,7 +920,7 @@
    },
    "fit": {
     "suits": {
-     "ar": "مصري أو مقيم في مصر، مولود بين 1 سبتمبر 2009 و1 أبريل 2012، عندك 15 لـ17.5 سنة وقت بداية البرنامج، وتقدر تدرس كله بالإنجليزي.",
+     "ar": "مصري أو مقيم في مصر، مولود من 1 سبتمبر 2009 لحد 1 أبريل 2012، عندك 15 لـ17.5 سنة وقت بداية البرنامج، وتقدر تدرس كله بالإنجليزي.",
      "en": "Egyptian or resident in Egypt, born between 1 September 2009 and 1 April 2012, 15 to 17.5 when the program starts, and able to study entirely in English."
     },
     "weighs": {
@@ -1287,7 +1287,7 @@
     "basis": "entry",
     "source": "https://www.milton.edu/admission/faqs",
     "note": {
-     "ar": "بيقولوا إن البوردينج بيقبل في الصفوف 9 و10 و11، وإن آخر نقطة قبول هي الصف 11.",
+     "ar": "بيقولوا إن البوردينج بيقبل في الصفوف 9 أو 10 أو 11، وإن آخر نقطة قبول هي الصف 11.",
      "en": "They say boarding admission is at grades 9, 10 and 11, and that the last point of admission is grade 11."
     }
    },
@@ -1757,7 +1757,7 @@
     "basis": "entry",
     "source": "https://www.standrews-de.org/admission/10th-11th-grade-admission",
     "note": {
-     "ar": "عندهم صفحة قبول للصفين 10 و11، والمدرسة صفوفها 9-12.",
+     "ar": "عندهم صفحة قبول للصفين 10 أو 11، والمدرسة صفوفها 9-12.",
      "en": "They run an admission page for 10th and 11th grade entry, and the school is grades 9-12."
     }
    },
@@ -1915,7 +1915,7 @@
     "basis": "entry",
     "source": "https://www.blair.edu/admission/application-process/faqs-about-blair-admission",
     "note": {
-     "ar": "بيتكلموا عن متقدمين للصفوف 9 و10 و11 في شروط الامتحانات.",
+     "ar": "بيتكلموا عن متقدمين للصفوف 9 أو 10 أو 11 في شروط الامتحانات.",
      "en": "Their test requirements speak of applicants for 9th, 10th and 11th grades."
     }
    },
@@ -3025,7 +3025,7 @@
     "basis": "entry",
     "source": "https://exeter.edu/admissions/apply/",
     "note": {
-     "ar": "صفحة التقديم فيها أقسام للمتقدمين للصف 9، وللصفين 10 و11.",
+     "ar": "صفحة التقديم فيها أقسام للمتقدمين للصف 9، وللصفين 10 أو 11.",
      "en": "The application page has sections for applicants to grade 9 and for applicants to grades 10 and 11."
     }
    },
@@ -3194,7 +3194,7 @@
     "basis": "entry",
     "source": "https://www.choate.edu/admission/frequently-asked-questions",
     "note": {
-     "ar": "شروط الامتحانات عندهم مكتوبة للمتقدمين للصفوف 9 و10 و11.",
+     "ar": "شروط الامتحانات عندهم مكتوبة للمتقدمين للصفوف 9 أو 10 أو 11.",
      "en": "Their test requirements are written for applicants to grades 9, 10 and 11."
     }
    },
@@ -4032,7 +4032,7 @@
     "en": "The Macmillan award amount isn't published; need-based aid is limited and needs full financial disclosure. Boarding is R387,060 a year, and international students pay a full term as a deposit. The application fee isn't published."
    },
    "statusLabel": {
-    "ar": "دخول الصفين 8 و 10",
+    "ar": "دخول الصف 8 أو الصف 10",
     "en": "Entry to Grades 8 and 10"
    },
    "eligibility": {
@@ -4306,7 +4306,7 @@
       "en": "Eligibility"
      },
      "text": {
-      "ar": "الميلاد بين 1 يناير 2009 و31 ديسمبر 2011، وإتمام تالتة إعدادي، ومواطنة مصرية أو إقامة فيها.",
+      "ar": "الميلاد من 1 يناير 2009 لحد 31 ديسمبر 2011، وإتمام تالتة إعدادي، ومواطنة مصرية أو إقامة فيها.",
       "en": "You must have been born between 1 January 2009 and 31 December 2011, finish 3rd prep, and be an Egyptian citizen or resident."
      }
     },
@@ -4969,7 +4969,7 @@
       "en": "Tests"
      },
      "text": {
-      "ar": "SSAT أو ISEE للصفين 9 و10، والإمتحان لازم يكون بين 15 يناير 2026 و15 يناير 2027، والطلبة المنافسين عادةً في الـ80th percentile.",
+      "ar": "SSAT أو ISEE للصفين 9 أو 10، والإمتحان لازم يكون من 15 يناير 2026 لحد 15 يناير 2027، والطلبة المنافسين عادةً في الـ80th percentile.",
       "en": "SSAT or ISEE for grade 9 and grade 10 applicants, taken between 15 January 2026 and 15 January 2027; competitive students usually score around the 80th percentile."
      }
     },
@@ -4999,7 +4999,7 @@
       "en": "Eligibility"
      },
      "text": {
-      "ar": "بتقبل متقدمين للصفوف 9 و10 و11، فدخول الصف 10 متاح.",
+      "ar": "بتقبل متقدمين للصفوف 9 أو 10 أو 11، فدخول الصف 10 متاح.",
       "en": "It accepts 9th, 10th and 11th grade applicants, so grade 10 entry is open."
      }
     }
@@ -5067,7 +5067,7 @@
     ],
     "source": "https://egypt.afs.org/flexglobal/",
     "note": {
-     "ar": "المولودون بين 15 أغسطس 2010 و15 أغسطس 2012، وفي الصفوف 9-11.",
+     "ar": "المولودون من 15 أغسطس 2010 لحد 15 أغسطس 2012، وفي الصفوف 9-11.",
      "en": "Applicants born between 15 August 2010 and 15 August 2012, in grades 9-11."
     },
     "basis": "entry"
@@ -5139,7 +5139,7 @@
       "en": "Eligibility"
      },
      "text": {
-      "ar": "جنسية مصرية، والطالب لازم يكون مسجل في صف 9 أو 10 أو 11 في سنة 2026/2027، ومولود بين 15 أغسطس 2010 و15 أغسطس 2012، وجايبه 80% أو أكتر في 2024/2025 و2025/2026، ومفيش تقديم على هجرة للطالب أو أهله.",
+      "ar": "جنسية مصرية، والطالب لازم يكون مسجل في صف 9 أو 10 أو 11 في سنة 2026/2027، ومولود من 15 أغسطس 2010 لحد 15 أغسطس 2012، وجايبه 80% أو أكتر في 2024/2025 وكذلك 2025/2026، ومفيش تقديم على هجرة للطالب أو أهله.",
       "en": "Egyptian nationality; enrolled in grade 9, 10 or 11 in 2026/2027; born between 15 August 2010 and 15 August 2012; grades of 80% or higher in 2024/2025 and 2025/2026; and no immigration application by the student or their parents."
      }
     },
@@ -5181,7 +5181,7 @@
    },
    "fit": {
     "suits": {
-     "ar": "لو مصري في الصف التاسع أو العاشر أو الحادي عشر، ومولود بين 15 أغسطس 2010 و15 أغسطس 2012، ودرجاتك 80% أو أكتر.",
+     "ar": "لو مصري في الصف التاسع أو العاشر أو الحادي عشر، ومولود من 15 أغسطس 2010 لحد 15 أغسطس 2012، ودرجاتك 80% أو أكتر.",
      "en": "You're Egyptian, in grade 9, 10 or 11, born between 15 August 2010 and 15 August 2012, with grades of 80% or higher."
     },
     "weighs": {
@@ -5224,7 +5224,7 @@
     ],
     "source": "https://www.yesprograms.org/countries/egypt",
     "note": {
-     "ar": "المولودون بين 1 يناير 2009 و1 يناير 2012، ولازم يكونوا في ثانوي وقت التقديم.",
+     "ar": "المولودون من 1 يناير 2009 لحد 1 يناير 2012، ولازم يكونوا في ثانوي وقت التقديم.",
      "en": "Applicants born between 1 January 2009 and 1 January 2012, enrolled in secondary school when applying."
     },
     "basis": "entry"
@@ -5296,7 +5296,7 @@
       "en": "Eligibility"
      },
      "text": {
-      "ar": "لازم تكون مسجل في مدرسة ثانوية وقت التقديم، ومولود بين 1 يناير 2009 و1 يناير 2012، وجايب تقدير B أو أحسن من غير مواد راسبة، وبتوفر شروط فيزا J-1. **الإعدادي مش ثانوي**، فالطالب في إعدادي مش مؤهل للدورة دي، وبيبقى مؤهل لما يدخل أولى ثانوي.",
+      "ar": "لازم تكون مسجل في مدرسة ثانوية وقت التقديم، ومولود من 1 يناير 2009 لحد 1 يناير 2012، وجايب تقدير B أو أحسن من غير مواد راسبة، وبتوفر شروط فيزا J-1. **الإعدادي مش ثانوي**، فالطالب في إعدادي مش مؤهل للدورة دي، وبيبقى مؤهل لما يدخل أولى ثانوي.",
       "en": "You have to be enrolled in a secondary school when you apply, born between 1 January 2009 and 1 January 2012, hold the equivalent of a B average with no failing grades, and meet US J-1 visa requirements. **Preparatory school is not secondary school**, so a prep student isn't eligible for this cycle and becomes eligible in first secondary."
      }
     },
@@ -5338,7 +5338,7 @@
    },
    "fit": {
     "suits": {
-     "ar": "لو في ثانوي وقت التقديم، ومولود بين 1 يناير 2009 و1 يناير 2012، وعندك تقدير B من غير رسوب، ومستعد تمتحن إنجليزي.",
+     "ar": "لو في ثانوي وقت التقديم، ومولود من 1 يناير 2009 لحد 1 يناير 2012، وعندك تقدير B من غير رسوب، ومستعد تمتحن إنجليزي.",
      "en": "You're in secondary school when you apply, born between 1 January 2009 and 1 January 2012, holding a B average with no failing grades, and ready for an English exam."
     },
     "weighs": {
@@ -5375,7 +5375,7 @@
     "basis": "none",
     "source": "https://techgirlsglobal.org/apply/eligibility-and-application-2/",
     "note": {
-     "ar": "دورة 2026 كانت بتطلب مولودين بين 12 يوليو 2008 و11 يوليو 2011، والصف مش مذكور.",
+     "ar": "دورة 2026 كانت بتطلب مولودين من 12 يوليو 2008 لحد 11 يوليو 2011، والصف مش مذكور.",
      "en": "The 2026 cycle asked for applicants born between 12 July 2008 and 11 July 2011; no grade is stated."
     },
     "birthFrom": "2008-07-12",
@@ -5438,7 +5438,7 @@
       "en": "Eligibility"
      },
      "text": {
-      "ar": "الدورة اللي قفلت (2026) كانت بتطلب: السن بين 15 و17 في بداية التبادل، والميلاد بين 12 يوليو 2008 و11 يوليو 2011، ومهارة متقدمة واهتمام جدي بالعلوم والتكنولوجيا والهندسة والرياضيات، وإنجليزي متوسط متقدم على الأقل، والالتزام بترم دراسي إضافي واحد على الأقل في الثانوي بعد الرجوع، ومشروع مجتمعي. السن بيتحرك كل دورة، فالميلاد لازم يتأكد على صفحة دورة 2027 لما تفتح.",
+      "ar": "الدورة اللي قفلت (2026) كانت بتطلب: السن من 15 لحد 17 في بداية التبادل، والميلاد من 12 يوليو 2008 لحد 11 يوليو 2011، ومهارة متقدمة واهتمام جدي بالعلوم والتكنولوجيا والهندسة والرياضيات، وإنجليزي متوسط متقدم على الأقل، والالتزام بترم دراسي إضافي واحد على الأقل في الثانوي بعد الرجوع، ومشروع مجتمعي. السن بيتحرك كل دورة، فالميلاد لازم يتأكد على صفحة دورة 2027 لما تفتح.",
       "en": "The cycle that closed (2026) asked for: aged 15 to 17 at the start of the exchange, born between 12 July 2008 and 11 July 2011, demonstrated advanced skills and a serious interest in STEM, at least advanced intermediate English, a commitment to at least one more semester of secondary school after returning, and a community project. The age window moves every cycle, so check it on the 2027 page when it opens."
      }
     },
@@ -5480,7 +5480,7 @@
    },
    "fit": {
     "suits": {
-     "ar": "لو بنت بين 15 و17 سنة، ومهتمة بالعلوم والتكنولوجيا والهندسة والرياضيات بمستوى متقدم، وإنجليزي متوسط متقدم على الأقل.",
+     "ar": "لو بنت من 15 لحد 17 سنة، ومهتمة بالعلوم والتكنولوجيا والهندسة والرياضيات بمستوى متقدم، وإنجليزي متوسط متقدم على الأقل.",
      "en": "For a girl aged 15 to 17 with advanced skills and a serious interest in STEM, and at least advanced intermediate English."
     },
     "weighs": {
