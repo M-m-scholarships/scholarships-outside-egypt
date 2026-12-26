@@ -2,3 +2,6 @@
 .env*
 .env.local
 .vercel/
+
+# local screenshot scaffolding
+_s-*.html
