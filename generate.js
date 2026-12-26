@@ -14,7 +14,7 @@ const urlRx = /^https?:\/\//;
 const sections = {index:b('الرئيسية','Home'),start:b('ابدأ من هنا','Start here'),opportunities:b('الفرص','Opportunities'),guides:b('دليل التقديم','Application guide'),calendar:b('الديدلاينز','Deadlines'),about:b('عن الموقع','About')};
 const status = {open:b('مفتوح','Open'),ineligible:b('بشرط','Conditional'),closed:b('مقفول','Closed')};
 const costs = {free:b('مجاني','Free'),fees:b('فيه رسوم','Fees'), 'paid-test':b('محتاج امتحان مدفوع','Needs a paid test')};
-const types = {school:b('منحة ثانوي','High school'),summer:b('برنامج صيفي','Summer programme'),program:b('برنامج','Programme'),training:b('تدريب','Training')};
+const types = {school:b('منحة ثانوي','High school'),summer:b('برنامج صيفي','Summer programme'),program:b('برنامج','Programme')};
 const typeLabel = (s,l) => (types[s.type]||types.program)[l];
 const grades = [
   {v:7, ar:'أولى إعدادي', en:'Prep 1 (Grade 7)'},
