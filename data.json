@@ -95,6 +95,10 @@
     "multiple": {
       "ar": "عدة دول",
       "en": "Multiple countries"
+    },
+    "switzerland": {
+      "ar": "سويسرا",
+      "en": "Switzerland"
     }
   },
   "institutions": [
@@ -3840,6 +3844,149 @@
         "text": {
           "ar": "دورة 2026 قفلت. مفيش موعد منشور للدورة الجاية.",
           "en": "The 2026 cycle is closed. No date is published for the next one."
+        },
+        "status": {
+          "ar": "مقفول",
+          "en": "Closed"
+        }
+      }
+    },
+    {
+      "number": 31,
+      "slug": "aiglon",
+      "name": {
+        "ar": "Aiglon College (سويسرا)",
+        "en": "Aiglon College (Switzerland)"
+      },
+      "url": "https://www.aiglon.ch/admissions/scholarships",
+      "status": "closed",
+      "eligibility": {
+        "entryGrades": [
+          10,
+          11
+        ]
+      },
+      "money": {
+        "ar": "منحة كاملة: المصاريف وامتحانات IB والكتب والسكن والأكل والتأمين والزي وبدل شخصي. رسوم التقديم مش منشورة.",
+        "en": "A fully funded scholarship: tuition, IB fees, textbooks, boarding, meals, insurance, uniform and a personal allowance. The application fee isn't published."
+      },
+      "countries": [
+        "switzerland"
+      ],
+      "costs": [
+        "free"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://www.aiglon.ch/admissions/scholarships",
+            "en": "https://www.aiglon.ch/admissions/scholarships"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "دورة أغسطس 2027 قفلت. المدرسة بتقول إن أول مرحلة لدخول أغسطس هي ملء الفورم أونلاين \"by mid-November\"، فالموعد اللي فات كان منتصف نوفمبر 2026، والنافذة الجاية بنفس القاعدة: منتصف نوفمبر 2027 لدخول أغسطس 2028. مفيش يوم محدد منشور، والمدرسة بتكلم اللي بيعدّوا للمرحلة اللي بعدها في ديسمبر.",
+            "en": "The August 2027 round is closed. The school says the first stage for August entry is the online form \"by mid-November\", so the deadline that passed was mid-November 2026, and the next window follows the same rule: mid-November 2027 for August 2028. No exact day is published, and the school contacts applicants who move to the next stage in December."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "منحة كاملة بتغطي المصاريف والسكن والأكل والكتب وامتحانات IB والتأمين والزي وبدل شخصي. رسوم التقديم مش منشورة.",
+            "en": "A fully funded scholarship covering tuition, boarding, meals, textbooks, IB exams, insurance, uniform and a personal allowance. The application fee isn't published."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "سويسرا.",
+            "en": "Switzerland."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "المدرسة بتقول إن المنحة بتشمل \"tuition fees, plus the extra costs\" وبتعدّد: امتحانات IB والكتب والمواد الدراسية والامتحانات العامة ودعم التقديم للجامعات، والسكن وكل الأكل وبرامج الرفاهية والدروس الخصوصية والرعاية الصحية في المدرسة، والرياضة وتصاريح وعدة التزلج والرحلات والبرامج الثقافية، وضريبة الإقامة والتصاريح والغسيل والمفروشات وتأمين السفر والرحلات الاجتماعية. وكمان بدل شخصي بيتصرف بإشراف مشرف البيت، وبيغطي المصاريف الشخصية والسفر والرحلات التعليمية والمصاريف الطبية والزي والتكنولوجيا والدروس الخاصة.",
+            "en": "The school says a scholarship covers \"tuition fees, plus the extra costs\" and lists: IB fees, textbooks, class materials, public examinations and university application support; accommodation, all meals, wellbeing programmes, tutoring and on-site healthcare; sport, ski passes and equipment, expeditions and cultural programmes; residence tax, permits, laundry, bedding, travel insurance and planned social trips. There is also a personal allowance managed with houseparent guidance, covering personal expenses, travel, educational trips, medical costs, uniform, technology and private lessons."
+          }
+        },
+        {
+          "label": {
+            "ar": "الشروط",
+            "en": "Eligibility"
+          },
+          "text": {
+            "ar": "دخول السنة 11 (اللي هي Grade 10 أمريكي) أو السنة 12 (Grade 11). اللي بيدخل السنة 11 لازم يكون عنده 15 سنة على الأقل يوم 1 سبتمبر، واللي بيدخل السنة 12 لازم يكون 16 على الأقل و18 على الأكثر في نفس اليوم. المنحة merit-based وبتتقاس على دخل الأسرة كمان، والأسرة بتقدم معلوماتها المالية في المراحل الأخيرة. اللي مش تابع لمدرسة أو مؤسسة شريكة بيقدم من خلال الـ Independent Scholarship Pathway.",
+            "en": "Entry is to Year 11 (US Grade 10) or Year 12 (US Grade 11). Year 11 applicants must be at least 15 by 1 September; Year 12 applicants must be at least 16 and at most 18 by the same date. The award is merit-based and means-assessed, and parents provide financial information in the later stages. Students not affiliated with a partner school or organisation apply through the Independent Scholarship Pathway."
+          }
+        },
+        {
+          "label": {
+            "ar": "المطلوب",
+            "en": "What you need"
+          },
+          "text": {
+            "ar": "الفورم أونلاين: معلومات شخصية، وخلفية البيت والتعليم، والاهتمامات، والطموح، وبيان شخصي، وتقارير المدرسة لآخر سنتين دراسيتين كاملتين.",
+            "en": "The online form asks for personal information, home and educational background, interests, aspirations, a personal statement, and school reports from the last two full academic years."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "رسوم التقديم مش منشورة.",
+            "en": "The application fee isn't published."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "مش مذكورة.",
+            "en": "Not mentioned."
+          }
+        },
+        {
+          "label": {
+            "ar": "ملاحظة",
+            "en": "Note"
+          },
+          "text": {
+            "ar": "للأسئلة: scholarships@aiglon.ch. والمنحة بتفضل مع الطالب لحد التخرج بشرط مراجعة إنجاز سنوية.",
+            "en": "Questions go to scholarships@aiglon.ch. A scholarship stays with the student until graduation, subject to an annual achievement review."
+          }
+        }
+      ],
+      "calendar": {
+        "date": null,
+        "name": {
+          "ar": "Aiglon (منحة مستقلة)",
+          "en": "Aiglon (Independent Scholarship)"
+        },
+        "text": {
+          "ar": "دورة أغسطس 2027 قفلت. النافذة الجاية منتصف نوفمبر 2027 لدخول أغسطس 2028.",
+          "en": "The August 2027 round is closed. The next window is mid-November 2027 for August 2028."
         },
         "status": {
           "ar": "مقفول",
