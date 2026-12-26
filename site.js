@@ -59,7 +59,11 @@
         if (row) row.classList.toggle('past', state.passed);
       }
       for (const el of badges) {
-        if (!el.dataset.date) continue;
+        const closedNote = el.closest('.detail-head')?.querySelector('[data-closed-note]');
+        if (!el.dataset.date) {
+          if (closedNote) closedNote.hidden = el.dataset.status !== 'closed';
+          continue;
+        }
         const state = deadlineState(el.dataset.date, el.dataset.ends);
         const autoClosed = el.dataset.status === 'open' && state.passed;
         const effective = autoClosed ? 'closed' : el.dataset.status;
@@ -69,6 +73,7 @@
         el.classList.toggle('ineligible', effective === 'ineligible');
         const card = el.closest('[data-school]');
         if (card) card.dataset.status = effective;
+        if (closedNote) closedNote.hidden = effective !== 'closed';
       }
     };
     // What an entry's own published condition says about this reader.
