@@ -17,6 +17,7 @@ already prints the name, and a mark that repeats it would print it twice.
     python3 tools/mark.py            # writes logo-mark.svg + icons
     python3 tools/mark.py --sheet    # also a contact sheet for eyeballing
 """
+import json
 import math
 import pathlib
 
@@ -94,6 +95,41 @@ def draw(size, bg=None, pad=0.0, ink=GREEN_DEEP, **kw):
     return im
 
 
+def tile(size, bg=PAPER, ink=GREEN_DEEP, word=None):
+    """The mark with the name under it, for the app tile and the home screen.
+
+    The door sits above the word, both centred, on a solid ground: a tile is
+    seen at a glance next to other tiles, so it carries the name the site is
+    called. The word is set from the same font as the header, with raqm doing
+    the Arabic shaping, so the shadda sits over the ر the way it does on the
+    page. Sizes too small for the word keep the door alone; see TILE_WORD_MIN.
+    """
+    from PIL import ImageFont
+    word = word or json.loads((ROOT / "data.json").read_text(encoding="utf-8"))["name"]["ar"]
+    im = Image.new("RGB", (size, size), bg)
+    d = ImageDraw.Draw(im)
+
+    door_h = int(round(size * 0.38))
+    door = draw(int(round(door_h * 1.6)), ink=ink)
+    door = door.crop(door.getbbox())
+    door = door.resize((round(door.width * door_h / door.height), door_h), Image.LANCZOS)
+    dx = (size - door.width) // 2
+    dy = int(round(size * 0.13))
+    im.paste(door, (dx, dy), door)
+
+    fsize = max(8, int(round(size * 0.27)))
+    font = ImageFont.truetype(str(ROOT / "fonts" / "Cairo-ExtraBold.ttf"), fsize)
+    while font.getlength(word, direction="rtl") > size * 0.80 and fsize > 8:
+        fsize -= 1
+        font = ImageFont.truetype(str(ROOT / "fonts" / "Cairo-ExtraBold.ttf"), fsize)
+    box = d.textbbox((0, 0), word, font=font, direction="rtl", language="ar")
+    w, h = box[2] - box[0], box[3] - box[1]
+    x = (size - w) // 2 - box[0]
+    y = size - int(round(size * 0.11)) - h - box[1]
+    d.text((x, y), word, font=font, fill=ink, direction="rtl", language="ar")
+    return im
+
+
 def svg(**kw):
     """The same polygons as an inline-able SVG, sized in the 32 grid."""
     polys, holes = shapes(**kw)
@@ -156,5 +192,11 @@ if __name__ == "__main__":
         # the doorway still reads after the drop to 16 pixels.
         draw(16, **SMALL).save(ROOT / "favicon-16.png", "PNG", optimize=True)
         draw(64).save(ROOT / "logo-mark.png", "PNG", optimize=True)
-        draw(180, bg=PAPER, pad=18).save(ROOT / "apple-touch-icon.png", "PNG", optimize=True)
-        print("wrote logo-mark.svg, favicon-32.png, favicon-16.png, logo-mark.png, apple-touch-icon.png")
+        # the tile carries the name: a home-screen icon is read next to other
+        # icons, and the site is known by the word. The favicons stay the door
+        # alone, because at 16 and 32 pixels the word is a smudge.
+        tile(180).save(ROOT / "apple-touch-icon.png", "PNG", optimize=True)
+        tile(192).save(ROOT / "icon-192.png", "PNG", optimize=True)
+        tile(512).save(ROOT / "icon-512.png", "PNG", optimize=True)
+        print("wrote logo-mark.svg, favicon-32.png, favicon-16.png, logo-mark.png, "
+              "apple-touch-icon.png, icon-192.png, icon-512.png")
