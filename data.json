@@ -4,6 +4,14 @@
     "ar": "منح ومدارس برة مصر",
     "en": "Scholarships and schools outside Egypt"
   },
+  "name": {
+    "ar": "برة",
+    "en": "برة"
+  },
+  "descriptor": {
+    "ar": "دليل المنح والمدارس برة مصر",
+    "en": "A guide to scholarships and schools outside Egypt"
+  },
   "tagline": {
     "ar": "دليل للطلبة المصريين. كل رقم فيه متقرا من الموقع الرسمي للجهة يوم 25 ديسمبر 2026.",
     "en": "A guide for Egyptian students. Every figure here was read on the institution's official site on 25 December 2026."
@@ -3946,7 +3954,7 @@
     ]
   },
   "statement": {
-    "ar": "\"برة\" مش معمول عشان تشوف ديدلاينز تقول يخسارة فاتتني. \"برة\" موجودة عشان تعرف أكتر عن منح، وتستكشف أكتر، وتعرف تطوّر من نفسك.",
-    "en": "\"برة\" isn't here so you see a deadline and say \"I missed it\". It's here so you learn about more scholarships, explore more, and find out how to develop yourself."
+    "ar": "برة مش معمولة عشان تشوف ديدلاين وتقول يخسارة فاتتني. برة معمولة عشان تلاقي فرصة تنفعك، وتلاقي في نفسك اللي يخليك تستاهلها.",
+    "en": "برة isn't built so you see a deadline and say \"I missed it\". برة is built so you find an opportunity that fits you, and find in yourself what makes you deserve it."
   }
 }
