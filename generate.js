@@ -8,6 +8,7 @@ const root = __dirname;
 const assetVersion = file => crypto.createHash('sha1').update(fs.readFileSync(path.join(root, file))).digest('hex').slice(0, 8);
 const db = JSON.parse(fs.readFileSync(path.join(root, 'data.json'), 'utf8'));
 const schools = db.institutions;
+const sources = JSON.parse(fs.readFileSync(path.join(root, 'sources.json'), 'utf8'));
 const b = (ar, en) => ({ar, en});
 const esc = x => String(x).replace(/[&<>"']/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[c]));
 const urlRx = /^https?:\/\//;
@@ -272,7 +273,31 @@ save('calendar.html','calendar',sections.calendar,'',desc.calendar,l=>`${titleBl
   const [y,m]=k.split('-');
   return `<section class="month" aria-labelledby="month-${l}-${k}"><h2 id="month-${l}-${k}">${months[l][Number(m)-1]} ${y}</h2><ul class="dates">${rows.map(s=>`<li><div class="day"><time datetime="${s.calendar.date}">${Number(s.calendar.date.slice(-2))}</time></div><div class="date-detail"><h3>${local(schoolHref('',s.slug),`<bdi>${esc(s.calendar.name[l])}</bdi>`)}${s.status==='ineligible'?statusBadge(s.status,badgeLabel(s,l),status.closed[l],s):''}</h3><p>${rich(s.calendar.text[l])}</p></div><div class="date-state">${s.status==='ineligible'?'':statusBadge(s.status,badgeLabel(s,l),status.closed[l],s)}${countdown(s)}</div></li>`).join('')}</ul></section>`;
 }).join('')}${undated.length?`<section class="month" aria-labelledby="month-${l}-none"><h2 id="month-${l}-none">${b('بدون موعد منشور','No published date')[l]}</h2><ul class="dates">${undated.map(s=>`<li><div class="day"><span aria-hidden="true">—</span></div><div class="date-detail"><h3>${local(schoolHref('',s.slug),`<bdi>${esc(s.calendar.name[l])}</bdi>`)}</h3><p>${rich(s.calendar.text[l])}</p></div><div class="date-state">${statusBadge(s.status,badgeLabel(s,l),status.closed[l],s)}</div></li>`).join('')}</ul></section>`:''}${note(l)}`);
-save('about.html','about',sections.about,'',desc.about,l=>`${titleBlock(sections.about[l],b('المقدمة','Introduction')[l])}<article class="readable about">${db.aboutOpening?`<p class="about-byline">${esc(db.aboutOpening[l].split('\n\n')[0])}</p>${db.aboutVoice?`<p class="about-voice">${esc(db.aboutVoice[l])}</p>`:''}${prose(db.aboutOpening[l].split('\n\n').slice(1).join('\n\n'))}`:''}${prose(db.intro[l].split('\n\n').slice(1).join('\n\n'))}<h2>${b('ملاحظة على المصادر','A note on sources')[l]}</h2>${prose(db.sourceNote[l])}${note(l)}${correction(l)}</article>`);
+// Every sentence the eligibility decisions rest on, quoted, on one page she can check
+// from her phone. Linked from the about page, not from the menu.
+const sourcesPage = l => {
+  const rows = schools.map(s => {
+    const q = sources[s.slug] || {};
+    // Each quoted sentence is its own line and its own direction, so a Latin quote
+    // inside an Arabic page never gets its quote marks thrown to the wrong end.
+    const quoteLines = text => {
+      if (!text) return esc(b('مش منشورة','Not published')[l]);
+      const parts = [...text.matchAll(/«([^»]*)»/g)].map(m => m[1]);
+      if (!parts.length) return esc(text);
+      const rest = text.replace(/«[^»]*»/g, ' ').replace(/[\sو]+/g, ' ').trim();
+      const lines = parts.map(q => /[A-Za-z]/.test(q)
+        ? `<span class="quote" dir="ltr" lang="en">«${esc(q)}»</span>`
+        : `<span class="quote">«${esc(q)}»</span>`).join('');
+      return lines + (rest ? `<span class="quote-note">${esc(rest)}</span>` : '');
+    };
+    const row = (label, text) => `<div><dt>${esc(label)}</dt><dd>${quoteLines(text)}</dd></div>`;
+    const changed = q.changed && q.changed[l] ? `<p class="src-changed">${esc(b('اللي اتغير: ','Changed: ')[l])}${esc(q.changed[l])}</p>` : '';
+    return `<article class="src"><h2><a href="${esc(s.url)}" rel="noopener"><bdi>${esc(s.name[l])}</bdi></a></h2><p class="src-url"><a href="${esc(s.url)}" rel="noopener">${esc(s.url)}</a></p><dl>${row(b('السن','Age')[l],q.age)}${row(b('الصفوف','Grades')[l],q.grades)}${row(b('الديدلاين','Deadline')[l],q.deadline)}</dl>${changed}</article>`;
+  }).join('');
+  return `${titleBlock(b('المصادر','Sources')[l],b('كل جملة ومنين جت','Every sentence and where it came from')[l],b('دي الجمل اللي اتاخدت منها قرارات الأهلية على الموقع، مقتبسة زي ما هي من صفحة الجهة نفسها، واتقرت يوم 27 ديسمبر 2026. لو حاجة على الموقع مش مدعومة بجملة هنا، يبقى مش المفروض تبقى على الموقع.','These are the sentences the eligibility decisions on the site rest on, quoted as written on the organisation\u2019s own page and read on 27 December 2026. If something on the site is not backed by a sentence here, it should not be on the site.')[l])}<div class="sources">${rows}</div>`;
+};
+save('sources.html','sources',b('المصادر','Sources'),'',b('الجمل الرسمية اللي قرارات الأهلية على الموقع مبنية عليها، لكل فرصة.','The official sentences the site\u2019s eligibility decisions rest on, for every opportunity.'),sourcesPage);
+save('about.html','about',sections.about,'',desc.about,l=>`${titleBlock(sections.about[l],b('المقدمة','Introduction')[l])}<article class="readable about">${db.aboutOpening?`<p class="about-byline">${esc(db.aboutOpening[l].split('\n\n')[0])}</p>${db.aboutVoice?`<p class="about-voice">${esc(db.aboutVoice[l])}</p>`:''}${prose(db.aboutOpening[l].split('\n\n').slice(1).join('\n\n'))}`:''}${prose(db.intro[l].split('\n\n').slice(1).join('\n\n'))}<h2>${b('ملاحظة على المصادر','A note on sources')[l]}</h2>${prose(db.sourceNote[l])}${note(l)}<p class="sources-link">${b('كل جملة اتاخدت منها قرارات الأهلية، زي ما هي من صفحة الجهة، موجودة في ','Every sentence the eligibility decisions rest on, quoted from the organisation\u2019s own page, is on ')[l]}${local('sources.html',b('صفحة المصادر','the sources page')[l])}.</p>${correction(l)}</article>`);
 
 // Same shape as the guide page: a decision line, at most two short lines, and a
 // two-column list wherever the section compares schools.

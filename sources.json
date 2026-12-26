@@ -1,0 +1,281 @@
+{
+ "camp-rising-sun": {
+  "age": "«You should be at least 15 years old when your camp session starts and you cannot have turned 17 by the end of your camp session.» و«For 2027, this means your birthday must be between August 26th, 2010 and June 26th, 2012.»",
+  "grades": "صفحتهم مش ناشرة شرط صف.",
+  "deadline": "«December 31st is also our deadline for ALL COUNTRIES/REGIONS NOT LISTED HERE.»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "afs-global-stem": {
+  "age": "«Participant age: Must be 15-17.5 years old at the program start date» و«Birthdate: 1 September 2009 through 1 April 2012»",
+  "grades": "صفحتهم مش ناشرة شرط صف.",
+  "deadline": "«Your Global STEM Academies application must be completed no later than January 10, 2027.»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "aiglon": {
+  "age": "«applicants for Year 11 must be at least 15 years old by September 1, while applicants for Year 12 must be at least 16 years and, at most 18 years old, by the same date.»",
+  "grades": "«Students can apply for an Aiglon Scholarship in either Year 11 (US Grade 10) or Year 12 (US Grade 11).»",
+  "deadline": "«complete our online application form by mid-November»",
+  "changed": {
+   "ar": "السن كان مش مسجل خالص على الموقع؛ بقى 15-18.",
+   "en": "The age was missing from the site; it now reads 15-18."
+  }
+ },
+ "andover": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "صفحتهم مش ناشرة نطاق صفوف في الصفحة اللي اتقرت.",
+  "deadline": "«February 1, 2027: Admission Application Deadline - Financial Aid Application Deadline»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "blair": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "صفحة التقديم بتفصل المتقدمين للصف 9 والصف 10، ومفيش جملة ناشرة لنطاق.",
+  "deadline": "«Your teachers should submit their recommendations to Blair by our deadline of January 15.»",
+  "changed": {
+   "ar": "نطاق الصفوف 9-11 اتشال، لأنه مش منشور عندهم.",
+   "en": "The 9-11 grade range was removed; their page publishes none."
+  }
+ },
+ "cate": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "«Cate School accepts applications from 9th-, 10th-, and 11th-grade applicants. We do not offer 12th-grade, post-graduate (PG), or mid-year admission.»",
+  "deadline": "«Required testing must be completed and submitted to the Admission Office by January 15.»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "choate": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "«9th grade applicants: Submit SSAT or ISEE…» و«10th and 11th grade applicants: Submit SSAT, ISEE, PSAT, SAT or ACT…»",
+  "deadline": "«complete the Financial Aid Application by January 15»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "deerfield": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "«Deerfield welcomes applications for students currently in 8th-12th grade who are applying to grades 9th-12th or a postgraduate year for the following academic year.»",
+  "deadline": "«Your Candidate Profile should be submitted well in advance of the January 15 application deadline»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "emma-willard": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "صفحتهم مش ناشرة نطاق صفوف في الصفحات اللي اتقرت.",
+  "deadline": "«The deadline for application to Emma Willard School for international students is January 15.»",
+  "changed": {
+   "ar": "نطاق الصفوف 9-12 اتشال، لأنه مش منشور عندهم.",
+   "en": "The 9-12 grade range was removed; their pages publish none."
+  }
+ },
+ "exeter": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "«For applicants to grade 9…» و«For applicants to grade 10 and grade 11…» و«Grade 12 and Postgraduate applicants…»",
+  "deadline": "«The admission application deadline is January 15.»",
+  "changed": {
+   "ar": "الصف 12 كان ناقص على الموقع؛ اتضاف.",
+   "en": "Grade 12 was missing from the site; it was added."
+  }
+ },
+ "flex-global": {
+  "age": "«Participant must be born between 15/8/2010 and 15/8/2012»",
+  "grades": "«Participant must be enrolled in grade 9, 10, or 11 in school year 2026/2027.»",
+  "deadline": "«DEADLINE TO APPLY 31 OCTOBER 2026 AT 5:00 PM»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "groton": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "صفحة التقديم بتفصل الامتحانات للصفوف 8 و9 و10 و11 (Second to Fifth Form).",
+  "deadline": "«Applications for enrollment in the fall of 2027 are due on January 15, 2027.»",
+  "changed": {
+   "ar": "الصف 12 اتشال، لأن صفحتهم بتتكلم عن الصفوف 8-11 بس.",
+   "en": "Grade 12 was removed; their page stops at Fifth Form."
+  }
+ },
+ "hotchkiss": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "«9th and 10th grade applicants: We accept the SSAT or ISEE.» و«11th grade applicants…» و«12th grade and postgraduate applicants…»",
+  "deadline": "مش منشور في الصفحة اللي اتقرت.",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "kingswood": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "«Kingswood College invites applications for its 2028 scholarships for entry into Grade 8 and Grade 10.»",
+  "deadline": "«Applications close on Friday, 22 January 2027.»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "lawrenceville": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "«Second Form (9th Grade) Candidates…» و«Third Form (10th Grade)…» و«Fourth Form (11th Grade)…»",
+  "deadline": "«The application deadline is January 15 and admission decisions are announced March 10.»",
+  "changed": {
+   "ar": "الصف 12 اتشال، لأن صفحتهم بتتكلم عن الصفوف 9-11 بس.",
+   "en": "Grade 12 was removed; their page stops at Fourth Form."
+  }
+ },
+ "loomis-chaffee": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "«we prefer the SSAT or ISEE for applicants entering grades 9 and 10» و«We prefer the PSAT, SAT, or ACT for those students applying for grades 11–postgraduate»",
+  "deadline": "«January 15, 2027: Application deadline for fall 2027.»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "madeira": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "«Please note that Madeira does not accept applications for Grade 12.» و«9th & 10th Grade Applicants…» و«11th Grade & PG Applicants…»",
+  "deadline": "«The deadline for Financial Aid applications for new families is January 15.»",
+  "changed": {
+   "ar": "الصف 12 كان مسجل على الموقع غلط؛ اتشال.",
+   "en": "Grade 12 was wrongly listed on the site; it was removed."
+  }
+ },
+ "masters": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "«The ISEE or SSAT is required for applicants to grades 9 -11.»",
+  "deadline": "«For those applying to the five- or seven-day boarding program, the application deadline is January 15, 2027.»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "milton": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "«Milton welcomes boarding applications for admission to Grades 9, 10 and 11…» و«The last point of admission is for Grade 11 (Class II).»",
+  "deadline": "«Testing should be completed during the current academic year and before the January 15 deadline.»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "northfield-mount-hermon": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "صفحتهم مش ناشرة نطاق صفوف في الصفحة اللي اتقرت.",
+  "deadline": "«The deadline to apply for the 2027-28 academic year is Jan.» (الجملة مقطوعة على صفحتهم)",
+  "changed": {
+   "ar": "نطاق الصفوف 9-12 اتشال، لأنه مش منشور عندهم.",
+   "en": "The 9-12 grade range was removed; their page publishes none."
+  }
+ },
+ "st-andrews": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "«Andrew’s in 10th or 11th grade is nearly identical to the process for applying for 9th grade admission.»",
+  "deadline": "«Please visit our financial aid page for instructions and to submit your financial aid application by January 15.»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "st-pauls": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "صفحتهم مش ناشرة نطاق صفوف في الصفحة اللي اتقرت.",
+  "deadline": "«Your completed application is due by January 15, and our admissions decisions will be emailed on March 10.»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "storm-king": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "«Grades 8 through 12 plus a postgraduate year, as boarding or day students.»",
+  "deadline": "«Our priority application deadline is January 15 for fall enrollment»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "thacher": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "«We welcome applications for students entering grades 9-11»",
+  "deadline": "مش منشور في الصفحة اللي اتقرت.",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "webb": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "صفحتهم مش ناشرة نطاق صفوف في الصفحة اللي اتقرت.",
+  "deadline": "«applicants who submit the application by the January 15 deadline»",
+  "changed": {
+   "ar": "نطاق الصفوف 9-12 اتشال، لأنه مش منشور عندهم.",
+   "en": "The 9-12 grade range was removed; their page publishes none."
+  }
+ },
+ "westminster": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "«Submit the SSAT (applicants for Third and Fourth Forms - 9th and 10th Grades), PSAT, SAT or ACT (applicants for Fifth and Sixth Forms - 11th and 12th grades)»",
+  "deadline": "مش منشور في الصفحة اللي اتقرت.",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "african-leadership-academy": {
+  "age": "«For admission in 2027, applicants must have been born on or after September 1, 2007.»",
+  "grades": "«no single factor, except age, will be used to exclude any candidate»",
+  "deadline": "مش منشور في الصفحة اللي اتقرت.",
+  "changed": {
+   "ar": "شرط إتمام الصف 10 اتشال، والحالة بقت مفتوح، لأن صفحتهم بتقول إن السن هو العامل الوحيد للاستبعاد.",
+   "en": "The Grade 10 condition was removed and the status opened: their page says age is the only excluding factor."
+  }
+ },
+ "uwc-egypt": {
+  "age": "«Applicants must be born between 1 January 2009 and 31 December 2011.»",
+  "grades": "«Applicants should have completed the Egyptian Third Preparatory School grade or its equivalent, and should not be in their last year of school.»",
+  "deadline": "«Eligibility Form and all eight application tasks: Thursday, November 19, 2026, 11 PM Cairo Time»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "think-global-school": {
+  "age": "صفحتهم مش ناشرة شرط سن.",
+  "grades": "«We are a high school for students in grades 11-12, and students may enter TGS in Grade 11.»",
+  "deadline": "«Applications are for the 2027-28 School Year are now closed.»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "yes-egypt": {
+  "age": "«Applicant’s date of birth must be between January 1, 2009, through January 1, 2012»",
+  "grades": "«Be enrolled in a secondary school at the time of application»",
+  "deadline": "مش منشور في الصفحة اللي اتقرت.",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "techgirls": {
+  "age": "«Are between the ages of 15 and 17 at the start of the exchange on July 11, 2026» و«Born on or between July 12, 2008 and July 11, 2011»",
+  "grades": "صفحتهم مش ناشرة شرط صف.",
+  "deadline": "مش منشور للدورة الجاية.",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ }
+}

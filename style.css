@@ -82,6 +82,23 @@ html[lang="ar"] .kicker{letter-spacing:0;text-transform:none;font-size:.86rem}
 .why-text p{margin:0 0 12px;font-size:clamp(1rem,1.7vw,1.16rem)}
 .why-text p:first-child{font-weight:700;margin-block-end:14px}
 .epigraph-by{margin:12px 0 0;font-size:.84rem;font-weight:400;color:var(--muted);letter-spacing:.01em}
+.sources{display:grid;gap:14px;margin-block-start:18px}
+.src{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
+.src h2{margin:0;font-size:1.02rem;line-height:1.4}
+.src h2 a{color:var(--ink);text-decoration:none}
+.src h2 a:hover{color:var(--green);text-decoration:underline}
+.src-url{margin:2px 0 10px;font-size:.76rem;word-break:break-all}
+.src-url a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.src dl{margin:0;display:grid;gap:8px}
+.src dl>div{display:grid;grid-template-columns:72px minmax(0,1fr);gap:10px;align-items:start}
+.src dt{font-size:.8rem;font-weight:700;color:var(--muted)}
+.src dd{margin:0;font-size:.9rem;line-height:1.6}
+.quote{display:block;margin:0 0 4px;line-height:1.65}
+.quote[dir="ltr"]{text-align:start}
+.quote-note{display:block;color:var(--muted);font-size:.84rem;margin-block-start:4px}
+.src-changed{margin:10px 0 0;font-size:.84rem;color:var(--green-deep);border-inline-start:3px solid var(--line);padding-inline-start:10px}
+.sources-link{margin-block-start:16px;font-size:.9rem;color:var(--muted)}
+@media(max-width:620px){.src dl>div{grid-template-columns:minmax(0,1fr);gap:2px}.src{padding:13px 14px}}
 .unstated-toggle{background:none;border:0;padding:0;margin:0;font:inherit;color:var(--green);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .inside-line{margin:6px 0 0;font-size:.9rem;font-weight:400;color:var(--muted);letter-spacing:.01em;text-wrap:balance}
 .inside-line .inside-link{color:var(--green);text-underline-offset:3px}
