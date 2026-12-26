@@ -214,6 +214,12 @@ html[lang="ar"] .chip-label{letter-spacing:0;font-size:.76rem}
 .deadline-chip{background:var(--wash);border:1px solid var(--green-border);border-radius:999px;padding:4px 12px;color:var(--green-deep);font-size:.84rem;font-weight:700;line-height:1.5}
 .card-cost{margin:0;margin-block-start:auto;padding-block-start:2px}
 .card-cost .chip-label{display:block;margin-block-end:3px}
+.featured{display:grid;gap:14px;justify-items:center;margin-block:20px 10px}
+.featured .school-card{inline-size:100%;max-inline-size:470px}
+.card-cond,.card-source{margin:11px 0 0;padding-block-start:10px;border-block-start:1px solid var(--line);font-size:.85rem;line-height:1.55;color:var(--ink)}
+.card-source{color:var(--muted)}
+.card-cond .chip-label,.card-source .chip-label{display:block;margin-block-end:3px}
+.card-source a{font-size:.82rem;overflow-wrap:anywhere}
 .card-cost p{margin:0;font-size:.88rem;line-height:1.55;color:var(--ink)}
 .card-cost .chip-label{display:block;margin-block-end:3px}
 .detail{max-inline-size:970px;margin-inline:auto}
