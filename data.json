@@ -535,8 +535,8 @@
   "en": "In date order, earliest first. \"Open\" means the cycle is running, \"closed\" means the deadline has passed, and \"conditional\" means the institution published a requirement that not everyone meets; each entry states that requirement so you can judge for yourself."
  },
  "sourceNote": {
-  "ar": "كل رقم في الصفحة دي اتقرا من الموقع الرسمي للجهة يوم 25 ديسمبر 2026. الحاجات اللي الجهات ما نشرتهاش مكتوبة هنا \"مش منشورة\" ومسيبتش فاضية: رسوم Choate وSt. Paul's وSt. Andrew's وNMH وWebb (على موقعها)، وسياسة Loomis وWebb تجاه مساعدات الدوليين، والحد الأدنى لـDuolingo وIELTS عند Hotchkiss، والحد الأدنى للإنجليزي عند Exeter، وقيمة منحة Macmillan عند Kingswood. الحاجات اللي الصفحات نفسها بتتناقض فيها مكتوبة بالتناقض: رسوم Deerfield وإعفاءها، وتاريخ إنترفيو Thacher، ومبلغ طلب مساعدات NMH، وتناقض Blair في شرط SSAT. الديدلاينز بتتغير، فالتاريخ اللي فوق هو تاريخ القراءة، والموقع الرسمي هو الحكم.",
-  "en": "Every figure on this page was read on the institution's official website on 25 December 2026. Things the institutions haven't published are marked \"not published\", not left blank: fees at Choate, St. Paul's, St. Andrew's, NMH and Webb (on its own website); how Loomis and Webb handle aid for international students; the Duolingo and IELTS minimums at Hotchkiss; the English-test minimum at Exeter; and the amount of the Macmillan scholarship at Kingswood. When the pages disagree, I've left both versions in: Deerfield's fees and waivers, Thacher's interview date, NMH's financial aid application fee and Blair's SSAT requirement. Deadlines change. The date above is when I read the pages, and the official website is the final word."
+  "ar": "كل رقم هنا اتقرا من الموقع الرسمي للجهة يوم 25 ديسمبر 2026. التفاصيل والتناقضات لكل مدرسة في صفحة الفرصة نفسها، والموقع الرسمي هو الحكم.",
+  "en": "Every figure was read on the institution’s official site on 25 December 2026. Each opportunity’s page carries its own details and contradictions, and the official site is the final word."
  },
  "credits": {
   "ar": "أسست الموقع وبحثت محتواه وطوّرته مريم فتحي.",
@@ -5710,9 +5710,85 @@
      "ar": "الوثائق",
      "en": "Documents"
     },
-    "body": {
-     "ar": "الوثائق اللي بتتكرر في كل طلب، واللي بيتغير من مدرسة للتانية هو مين بيبعتها وإمتى.\n\n- **الترانسكريبت (تقارير الدرجات).** في معظم المدارس المدرسة هي اللي بتبعته، مش الطالب. Exeter بتقول صريح إنها مش بتقبل ترانسكريبت ولا توصية يبعتهم المتقدم نفسه: {{exeter}} وHotchkiss بتطلب إن المدرسة تبعته والملف أقل من 1 ميجا: {{hotchkiss}}\n- **الترجمة.** Lawrenceville بتطلب من المتقدمين الدوليين ترجمة تقارير الدرجات للإنجليزي: {{lawrenceville}}\n- **نتايج الإمتحانات.** بتتبعت من شركة الإمتحان للمدرسة مباشرة، مش من الطالب: {{exeter}}\n- **التوصيات.** المدرس هو اللي بيبعتها، والتفاصيل في القسم اللي بعده.\n- **الإنترفيو.** مش كل المدارس بتطلبه: NMH بيقول مطلوب {{northfield-mount-hermon}} وWebb كان معاد حجز الإنترفيو فيه 18 ديسمبر وعدّى {{webb}}\n- **رسوم التقديم.** بتختلف من مدرسة للتانية، وبعضها فيه إعفاء، والرسالة الأولى تحت بتسأل عنه.\n\n**لو ورقة ناقصة:** أول حاجة اطلبوا نسخة رسمية من المدرسة نفسها. لو مش موجودة، اسألوا مكتب القبول قبل ما تملوا الفورم، وقولوا له بالظبط إيه الناقص. مفيش قاعدة منشورة بتقول إيه اللي القبول بيقبله بدل الورقة الناقصة، فالرد منهم هو اللي بيحدد. ولو درجات الترم لسه مش نازلة، Choate بتقول لازم يكون فيه سجل لأداء السنة الدراسية دي قبل 1 فبراير: {{choate}}",
-     "en": "The documents that come up in every application. What changes from school to school is who sends each one, and when.\n\n- **Transcripts (grade reports).** At most schools the school sends them, not the applicant. Exeter says plainly that it won't accept a transcript or recommendation sent by the applicant: {{exeter}} Hotchkiss asks the school to send it, under 1 MB: {{hotchkiss}}\n- **Translation.** Lawrenceville asks international applicants to translate their grade reports into English: {{lawrenceville}}\n- **Test scores.** The testing company sends them to the school directly, not the applicant: {{exeter}}\n- **Recommendations.** The teacher sends them. That's the next section.\n- **Interview.** Not every school asks for one: NMH says the interview is required {{northfield-mount-hermon}} and Webb's interview booking deadline was 18 December and has passed {{webb}}\n- **Application fee.** It differs by school, some offer a waiver, and the first message below asks about it.\n\n**When something is missing:** first ask your school for an official copy. If there isn't one, ask the admissions office before you submit the form, and say exactly what is missing. No published rule says what admissions will accept in place of a missing document, so their answer is what settles it. And if this term's grades aren't out yet, Choate says there still has to be a record of this year's performance before 1 February: {{choate}}"
+    "decision": {
+     "ar": "إنت مش اللي بتبعت الترانسكريبت ولا النتايج ولا التوصيات: المدرسة والمدرس وشركة الامتحان هما اللي بيبعتوهم.",
+     "en": "You are not the one who sends the transcript, the scores or the recommendations. The school, the teacher and the testing company do."
+    },
+    "detail": {
+     "ar": [
+      "لو ورقة ناقصة: اطلبوا نسخة رسمية من المدرسة الأول، ولو مش موجودة اسألوا مكتب القبول قبل ما تملوا الفورم وقولوا له إيه الناقص بالظبط. مفيش قاعدة منشورة بتحدد البديل، فالرد منهم هو اللي بيحدد.",
+      "رسوم التقديم بتختلف من مدرسة للتانية، وبعضها فيه إعفاء، وأول رسالة تحت بتسأل عنه."
+     ],
+     "en": [
+      "If something is missing, ask your school for an official copy first, then ask admissions before you submit and say what is missing. No published rule sets a substitute, so their answer settles it.",
+      "The application fee differs by school, some offer a waiver, and the first message below asks about it."
+     ]
+    },
+    "rows": {
+     "ar": [
+      {
+       "name": "Exeter",
+       "value": "مش بتقبل ترانسكريبت ولا توصية يبعتهم المتقدم نفسه",
+       "slug": "exeter"
+      },
+      {
+       "name": "Hotchkiss",
+       "value": "المدرسة هي اللي بتبعت الترانسكريبت، والملف أقل من 1 ميجا",
+       "slug": "hotchkiss"
+      },
+      {
+       "name": "Lawrenceville",
+       "value": "ترجمة تقارير الدرجات للإنجليزي للمتقدمين الدوليين",
+       "slug": "lawrenceville"
+      },
+      {
+       "name": "Choate",
+       "value": "لازم يكون فيه سجل لأداء السنة الدراسية دي قبل 1 فبراير",
+       "slug": "choate"
+      },
+      {
+       "name": "NMH",
+       "value": "الإنترفيو مطلوب",
+       "slug": "northfield-mount-hermon"
+      },
+      {
+       "name": "Webb",
+       "value": "حجز الإنترفيو كان 18 ديسمبر وعدّى",
+       "slug": "webb"
+      }
+     ],
+     "en": [
+      {
+       "name": "Exeter",
+       "value": "will not accept a transcript or a recommendation sent by the applicant",
+       "slug": "exeter"
+      },
+      {
+       "name": "Hotchkiss",
+       "value": "the school sends the transcript, and the file has to be under 1 MB",
+       "slug": "hotchkiss"
+      },
+      {
+       "name": "Lawrenceville",
+       "value": "international applicants translate their grade reports into English",
+       "slug": "lawrenceville"
+      },
+      {
+       "name": "Choate",
+       "value": "there has to be a record of this year’s performance before 1 February",
+       "slug": "choate"
+      },
+      {
+       "name": "NMH",
+       "value": "the interview is required",
+       "slug": "northfield-mount-hermon"
+      },
+      {
+       "name": "Webb",
+       "value": "the interview booking deadline was 18 December and has passed",
+       "slug": "webb"
+      }
+     ]
     }
    },
    {
@@ -5721,9 +5797,75 @@
      "ar": "التوصيات",
      "en": "Recommendations"
     },
-    "body": {
-     "ar": "**مين تسألوا:** المدارس بتحدد المدرسين بنفسها. Choate بتطلب مدرس الإنجليزي والرياضيات الحاليين، والطريقة الوحيدة اللي بتقولها لو مش قادرين هي إيميل على admission@choate.edu. Hotchkiss بتطلب مدرس إنجليزي ومدرس رياضيات، من السنة دي أو اللي فاتت. Andover بتطلب أربع توصيات: المدير أو الكاونسلور، ومدرس الإنجليزي الحالي، ومدرس الرياضيات الحالي، وتوصية شخصية من شخص كبير مش مدرس، وكلهم بيروحوا من Gateway مش منك: {{andover}}\n\n**إزاي بتتبعت:** المدرس بيعمل حساب بنفسه على Gateway من زرار Recommender Registration، أو بيبعت من إيميل المدرسة. Exeter بتقول صريح إنها مش بتقبل توصية يبعتهم المتقدم نفسه: {{exeter}}\n\n**قبل ما تطلبوا:** اسألوا المدرس السؤال المباشر: «ممكن تبعتوها من الإيميل بتاعكم؟» قبل ما تطلبوا منه يكتب حاجة أصلًا.\n\n**إمتى:** بدري. St. Andrew's بتقول التوصيات والترانسكريبت بين 1 ديسمبر و31 يناير: {{st-andrews}} اطلبوا قبل الديدلاين بشهر على الأقل.\n\n**حالة مختلفة:** Camp Rising Sun مش بيطلب توصية بالطريقة دي: بتحطوا اسم الشخص وإيميله في خانة Candidate Reference، والكامب هي اللي بتبعتله الطلب مش إنت. وبيقولوا إن الإرسال ممكن قبل ما التوصية توصل، بس الأفضل تستنوا، لأن المرجع مش بيتغير بعد الإرسال: {{camp-rising-sun}}",
-     "en": "**Who to ask:** the schools name the teachers themselves. Choate asks for your current English and maths teachers, and the only alternative it gives if they can't send it is emailing admission@choate.edu. Hotchkiss asks for an English teacher and a maths teacher, from this year or last year. Andover asks for four: your principal or counsellor, your current English teacher, your current maths teacher, and a personal recommendation from an adult who isn't a teacher, and all of them go through Gateway, not through you: {{andover}}\n\n**How it gets sent:** the teacher creates their own Gateway account from the Recommender Registration button, or sends from a school email address. Exeter says plainly it won't accept a recommendation sent by the applicant: {{exeter}}\n\n**Before you ask:** ask the teacher the direct question, \"Can you send it from your own email?\", before asking them to write anything.\n\n**When:** early. St. Andrew's says recommendations and transcripts are due between 1 December and 31 January: {{st-andrews}} Ask at least a month before the deadline.\n\n**A different case:** Camp Rising Sun doesn't ask for a recommendation this way. You put the person's name and email in the Candidate Reference field, and the camp sends them the request, not you. You can submit before it arrives, but they suggest waiting, because the referee can't be changed after you submit: {{camp-rising-sun}}"
+    "decision": {
+     "ar": "اطلبوا التوصيات بدري، واسألوا كل مدرس: «ممكن تبعتوها من الإيميل بتاعكم؟» قبل ما تطلبوا منه يكتب حاجة أصلًا.",
+     "en": "Ask early, and ask each teacher: “Can you send it from your own email?” before you ask them to write anything."
+    },
+    "detail": {
+     "ar": [
+      "المدرس بيعمل حساب على Gateway من Recommender Registration، أو بيبعت من إيميل المدرسة.",
+      "St. Andrew’s بتقول التوصيات والترانسكريبت بين 1 ديسمبر و31 يناير، فاطلبوا قبل الديدلاين بشهر على الأقل."
+     ],
+     "en": [
+      "The teacher creates their own Gateway account from the Recommender Registration button, or sends from a school email address.",
+      "St. Andrew’s says recommendations and transcripts are due between 1 December and 31 January, so ask at least a month before the deadline."
+     ]
+    },
+    "rows": {
+     "ar": [
+      {
+       "name": "Choate",
+       "value": "مدرس الإنجليزي والرياضيات الحاليين، ولو مش قادرين يبعتوا: إيميل على admission@choate.edu",
+       "slug": "choate"
+      },
+      {
+       "name": "Hotchkiss",
+       "value": "مدرس إنجليزي ومدرس رياضيات، من السنة دي أو اللي فاتت",
+       "slug": "hotchkiss"
+      },
+      {
+       "name": "Andover",
+       "value": "أربع توصيات: المدير أو الكاونسلور، والإنجليزي الحالي، والرياضيات الحالي، وشخص كبير مش مدرس — كلهم من Gateway",
+       "slug": "andover"
+      },
+      {
+       "name": "Exeter",
+       "value": "مش بتقبل توصية يبعتهم المتقدم نفسه",
+       "slug": "exeter"
+      },
+      {
+       "name": "Camp Rising Sun",
+       "value": "مفيش توصية بالطريقة دي: اسم الشخص وإيميله في خانة Candidate Reference، والكامب هي اللي ببعتله الطلب، والمرجع مش بيتغير بعد الإرسال",
+       "slug": "camp-rising-sun"
+      }
+     ],
+     "en": [
+      {
+       "name": "Choate",
+       "value": "your current English and maths teachers; if they cannot send it, email admission@choate.edu",
+       "slug": "choate"
+      },
+      {
+       "name": "Hotchkiss",
+       "value": "an English teacher and a maths teacher, from this year or last year",
+       "slug": "hotchkiss"
+      },
+      {
+       "name": "Andover",
+       "value": "four: your principal or counsellor, your current English teacher, your current maths teacher, and an adult who is not a teacher — all through Gateway",
+       "slug": "andover"
+      },
+      {
+       "name": "Exeter",
+       "value": "will not accept a recommendation sent by the applicant",
+       "slug": "exeter"
+      },
+      {
+       "name": "Camp Rising Sun",
+       "value": "not a recommendation in that form: you put the person’s name and email in the Candidate Reference field, the camp sends them the request, and the referee cannot be changed after you submit",
+       "slug": "camp-rising-sun"
+      }
+     ]
     }
    },
    {
@@ -5732,9 +5874,75 @@
      "ar": "امتحان الإنجليزي",
      "en": "The English test"
     },
-    "body": {
-     "ar": "**الخيارات، وإيه اللي بيتعمل من البيت:**\n\n- **Duolingo English Test:** من البيت، ساعة واحدة، والنتيجة في يومين. https://englishtest.duolingo.com\n- **TOEFL iBT:** مركز امتحان أو Home Edition من البيت. ETS بتقول إن الـHome Edition متاح في كل الدول اللي في قائمتها، ومصر في القائمة. https://www.ets.org/toefl/test-takers/ibt/about/testing-options.html\n- **IELTS:** British Council بتقدمه في 10 أماكن في مصر. https://www.britishcouncil.org.eg/en/exam/ielts\n- **SSAT:** تلات صيغ: ورقي، أو على الكمبيوتر في مركز Prometric، أو SSAT at Home. الـat Home متاح بس للي موجود في أمريكا أو كندا يوم الإمتحان، فمن مصر الطريق مركز. https://www.admission.org/assessments/ssat/home\n- **ISEE:** مراكز امتحان، وفيه كمان ISEE at Home بيتحجز من موقع ERB. https://iseeonline.erblearn.org\n\n**مين بيطلب إيه:** مش كل المدارس بتطلب نفس الحاجة. Milton بتقول مفيش امتحان قياسي مطلوب، وWebb عندها سياسة test-blind للـSSAT والـISEE، وExeter بتطلب SSAT أو ISEE لتاسعة والإنجليزي منصوح بيه مش مطلوب. Hotchkiss بتطلب TOEFL 100 كحد أدنى منشور، وChoate بتقول 100 TOEFL و7 IELTS و130 Duolingo كتوجيه. التفاصيل لكل مدرسة في صفحتها.\n\n**إمتى:** الإمتحان مش حاجة تتحجز في آخر أسبوع. Exeter بتقول لازم يكون متعمل خلال سنة من الديدلاين، وDeerfield بتقول بين يناير 2026 ويناير 2027: {{deerfield}} راجعوا صفحة الفرصة قبل الحجز.",
-     "en": "**The options, and what can be taken from home:**\n\n- **Duolingo English Test:** from home, one hour, results in two days. https://englishtest.duolingo.com\n- **TOEFL iBT:** a test centre or the Home Edition from home. ETS says the Home Edition is available in every country on its list, and Egypt is on the list. https://www.ets.org/toefl/test-takers/ibt/about/testing-options.html\n- **IELTS:** the British Council runs it in 10 locations across Egypt. https://www.britishcouncil.org.eg/en/exam/ielts\n- **SSAT:** three formats, paper, on computer at a Prometric centre, or SSAT at Home. At Home is only for students physically in the US or Canada on test day, so from Egypt the route is a test centre. https://www.admission.org/assessments/ssat/home\n- **ISEE:** test centres, and there is also an ISEE at Home booked through ERB. https://iseeonline.erblearn.org\n\n**Who asks for what:** schools don't ask for the same thing. Milton says no standard admissions test is required, Webb is test-blind for the SSAT and ISEE, and Exeter requires SSAT or ISEE for Grade 9 with English strongly recommended rather than required. Hotchkiss publishes a TOEFL 100 minimum, and Choate gives TOEFL 100, IELTS 7 and Duolingo 130 as guidance. Each school's page has its own details.\n\n**When:** a test is not something to book in the last week. Exeter says it has to be taken within a year of the deadline, and Deerfield says between January 2026 and January 2027: {{deerfield}} Check the opportunity's page before booking."
+    "decision": {
+     "ar": "حددوا الإمتحان اللي المدرسة بتطلبه واحجزوه بدري، مش في آخر أسبوع.",
+     "en": "Find out which test your school asks for and book it early, not in the last week."
+    },
+    "detail": {
+     "ar": [
+      "مش كل المدارس بتطلب نفس الحاجة: Milton مفيش امتحان قياسي مطلوب، وWebb test-blind للـSSAT والـISEE، وExeter بتطلب SSAT أو ISEE لتاسعة والإنجليزي منصوح بيه مش مطلوب.",
+      "Exeter بتقول الإمتحان لازم يكون متعمل خلال سنة من الديدلاين، وDeerfield بتقول بين يناير 2026 ويناير 2027."
+     ],
+     "en": [
+      "Schools do not ask the same thing: Milton requires no standard test, Webb is test-blind for the SSAT and ISEE, and Exeter wants the SSAT or ISEE for Grade 9, with English recommended not required.",
+      "Exeter says the test has to be taken within a year of the deadline, and Deerfield says between January 2026 and January 2027."
+     ]
+    },
+    "rows": {
+     "ar": [
+      {
+       "name": "Duolingo English Test",
+       "value": "من البيت، ساعة واحدة، والنتيجة في يومين",
+       "href": "https://englishtest.duolingo.com"
+      },
+      {
+       "name": "TOEFL iBT",
+       "value": "مركز امتحان أو Home Edition من البيت، ومصر في قائمة الدول اللي الـHome Edition متاح فيها",
+       "href": "https://www.ets.org/toefl/test-takers/ibt/about/testing-options.html"
+      },
+      {
+       "name": "IELTS",
+       "value": "British Council في 10 أماكن في مصر",
+       "href": "https://www.britishcouncil.org.eg/en/exam/ielts"
+      },
+      {
+       "name": "SSAT",
+       "value": "ورقي، أو على الكمبيوتر في مركز Prometric، أو SSAT at Home. الـat Home لأمريكا وكندا بس، فمن مصر الطريق مركز",
+       "href": "https://www.admission.org/assessments/ssat/home"
+      },
+      {
+       "name": "ISEE",
+       "value": "مراكز امتحان، وفيه ISEE at Home بيتحجز من ERB",
+       "href": "https://iseeonline.erblearn.org"
+      }
+     ],
+     "en": [
+      {
+       "name": "Duolingo English Test",
+       "value": "from home, one hour, results in two days",
+       "href": "https://englishtest.duolingo.com"
+      },
+      {
+       "name": "TOEFL iBT",
+       "value": "a test centre or the Home Edition from home, and Egypt is on the list of countries where the Home Edition is available",
+       "href": "https://www.ets.org/toefl/test-takers/ibt/about/testing-options.html"
+      },
+      {
+       "name": "IELTS",
+       "value": "the British Council runs it in 10 locations across Egypt",
+       "href": "https://www.britishcouncil.org.eg/en/exam/ielts"
+      },
+      {
+       "name": "SSAT",
+       "value": "paper, on computer at a Prometric centre, or SSAT at Home. At Home is only for the US and Canada, so from Egypt the route is a test centre",
+       "href": "https://www.admission.org/assessments/ssat/home"
+      },
+      {
+       "name": "ISEE",
+       "value": "test centres, and there is an ISEE at Home booked through ERB",
+       "href": "https://iseeonline.erblearn.org"
+      }
+     ]
     }
    },
    {
@@ -5743,9 +5951,13 @@
      "ar": "الرسائل الجاهزة",
      "en": "Ready-to-send messages"
     },
-    "body": {
-     "ar": "الرسائل تحت بالإنجليزي، لأن دي اللغة اللي بتتبعت بيها. غيّروا اللي بين الأقواس المربعة، وشيلوا أي سطر مش مناسب، وابعتوا من إيميل باسمكم الكامل. الرسائل دي لأكتر الحاجات اللي بتوقف الناس: إعفاء الرسوم، وتوصية من مدرس، وسنة درجات ناقصة، ومتابعة لما المدرسة ما تردش، وشكر بعد الإنترفيو، وإعفاء رسوم SAT أو SSAT، وسؤال عن تصديق الترانسكريبت المترجم.",
-     "en": "The messages below are in English, because that is the language they get sent in. Replace what's in square brackets, delete any line that doesn't fit, and send from an email address with your full name on it. These cover what stops people most often: a fee waiver, a teacher recommendation, a missing year of grades, following up when a school goes quiet, thanking an interviewer, a SAT or SSAT fee waiver, and asking whether a translated transcript needs certification."
+    "decision": {
+     "ar": "الرسائل تحت بالإنجليزي: غيّروا اللي بين الأقواس المربعة، وشيلوا أي سطر مش مناسب، وابعتوا من إيميل باسمكم الكامل.",
+     "en": "The messages below are in English: replace what is in square brackets, delete any line that does not fit, and send from an email address with your full name on it."
+    },
+    "detail": {
+     "ar": [],
+     "en": []
     },
     "templates": [
      {
@@ -5805,9 +6017,77 @@
      "ar": "الديدلاين",
      "en": "Deadlines"
     },
-    "body": {
-     "ar": "**إزاي تقرأوا صفحة الديدلاينز:** كل فرصة ليها تاريخ وحالة وعدّ. الحالة وقت البحث مكتوبة زي ما الجهة نشرتها، والعدّ بيتحسب على جهازكم من التاريخ، فلو التاريخ عدّى الحالة بتتحول لـ«مقفول» لوحدها.\n\n**الساعة ومنطقتها الزمنية بتفرق:** Camp Rising Sun ديدلاينه 31 ديسمبر 11:59 مساءً بتوقيت نيويورك، وده حوالي 7 الصبح 1 يناير في القاهرة. ALA 15 يناير الساعة 5 مساءً على البوابة. UWC كان 19 نوفمبر 11 مساءً بتوقيت القاهرة. ولو الساعة مش منشورة، العدّ بيمشي بأيام التقويم، والساعة الحقيقية على موقع الجهة.\n\n**المساعدات ممكن تكون بعد التقديم:** Milton التقديم 15 يناير والمساعدات 31 يناير، وThacher المساعدات 15 فبراير، وBlair 1 فبراير. متخلطوش بينهم.\n\n**آخر أسبوعين:**\n\n- اختاروا فرصتين أو تلاتة، مش كل اللي في القائمة. الطلب الكامل بياخد وقت.\n- اتأكدوا إن التوصيات اتبعتت فعلًا، مش إنكم طلبتوها بس.\n- لو محتاجين إعفاء رسوم، اطلبوه قبل الديدلاين بيومين، مش في نفس اليوم.\n- اكتبوا إجاباتكم بنفسكم. Camp Rising Sun بتقول إنها مش بتعمل إنترفيو للمتقدمين اللي كتابتهم شكلها مولّدة بالذكاء الاصطناعي.\n- ابعتوا بدري في اليوم، وسيبوا وقت للإنترنت وللدفع.\n- بعد الإرسال، خدوا سكرين شوت للتأكيد، وراجعوا إن كل المستندات ظاهرة في البوابة.",
-     "en": "**How to read the deadlines page:** every opportunity has a date, a status and a countdown. The status as researched is written the way the institution published it, and the countdown is worked out on your device from the date, so a date that has passed turns the status to Closed on its own.\n\n**The time and its time zone matter:** Camp Rising Sun's deadline is 31 December at 11:59 pm New York time, which is about 7 am on 1 January in Cairo. ALA is 15 January at 5 pm on the portal. UWC was 19 November at 11 pm Cairo time. Where no cutoff time is published, the countdown counts calendar days, and the real cutoff is on the institution's own site.\n\n**Aid can be due after the application:** Milton's application is 15 January and its aid is 31 January, Thacher's aid is 15 February, and Blair's is 1 February. Don't mix them up.\n\n**The last two weeks:**\n\n- Pick two or three opportunities, not everything on the list. A complete application takes time.\n- Confirm the recommendations were actually sent, not just requested.\n- If you need a fee waiver, ask two days before the deadline, not on the day.\n- Write your answers yourself. Camp Rising Sun says it won't interview applicants whose writing looks AI-generated.\n- Send early in the day, and leave time for the internet and for the payment.\n- After you submit, take a screenshot of the confirmation and check that every document shows in the portal."
+    "decision": {
+     "ar": "الحالة والعدّ بيتحسبوا من التاريخ على جهازكم، والساعة الحقيقية والمنطقة الزمنية على موقع الجهة.",
+     "en": "The status and the countdown are worked out from the date on your device. The real cutoff time and its time zone are on the institution’s site."
+    },
+    "detail": {
+     "ar": [
+      "ولو ساعة الإغلاق مش منشورة، العدّ بيمشي بأيام التقويم.",
+      "والمساعدات ممكن تكون بعد التقديم: المواعيد لكل مدرسة في صفحتها، ومجمّعة كلها في صفحة الديدلاينز."
+     ],
+     "en": [
+      "Where no cutoff time is published, the countdown counts calendar days.",
+      "Aid can be due after the application: each school’s page has its dates, and the deadlines page collects them all."
+     ]
+    },
+    "rows": {
+     "ar": [
+      {
+       "name": "Camp Rising Sun",
+       "value": "31 ديسمبر 11:59 مساءً بتوقيت نيويورك، يعني حوالي 7 الصبح 1 يناير في القاهرة",
+       "slug": "camp-rising-sun"
+      },
+      {
+       "name": "ALA",
+       "value": "15 يناير، 5 مساءً على البوابة",
+       "slug": "african-leadership-academy"
+      },
+      {
+       "name": "UWC",
+       "value": "19 نوفمبر، 11 مساءً بتوقيت القاهرة",
+       "slug": "uwc-egypt"
+      }
+     ],
+     "en": [
+      {
+       "name": "Camp Rising Sun",
+       "value": "31 December at 11:59 pm New York time, about 7 am on 1 January in Cairo",
+       "slug": "camp-rising-sun"
+      },
+      {
+       "name": "ALA",
+       "value": "15 January at 5 pm on the portal",
+       "slug": "african-leadership-academy"
+      },
+      {
+       "name": "UWC",
+       "value": "19 November at 11 pm Cairo time",
+       "slug": "uwc-egypt"
+      }
+     ]
+    },
+    "list": {
+     "ar": [
+      "اختاروا فرصتين أو تلاتة، مش كل اللي في القائمة.",
+      "اتأكدوا إن التوصيات اتبعتت فعلًا، مش إنكم طلبتوها بس.",
+      "لو محتاجين إعفاء رسوم، اطلبوه قبل الديدلاين بيومين، مش في نفس اليوم.",
+      "اكتبوا إجاباتكم بنفسكم؛ Camp Rising Sun بتقول إنها مش بتعمل إنترفيو للمتقدمين اللي كتابتهم شكلها مولّدة بالذكاء الاصطناعي.",
+      "ابعتوا بدري في اليوم، وسيبوا وقت للإنترنت وللدفع.",
+      "بعد الإرسال، خدوا سكرين شوت للتأكيد، وراجعوا إن كل المستندات ظاهرة في البوابة."
+     ],
+     "en": [
+      "Pick two or three opportunities, not everything on the list.",
+      "Confirm the recommendations were actually sent, not just requested.",
+      "If you need a fee waiver, ask two days before the deadline, not on the day.",
+      "Write your answers yourself; Camp Rising Sun says it will not interview applicants whose writing looks AI-generated.",
+      "Send early in the day, and leave time for the internet and for the payment.",
+      "After you submit, take a screenshot of the confirmation and check that every document shows in the portal."
+     ]
+    },
+    "listLabel": {
+     "ar": "آخر أسبوعين",
+     "en": "The last two weeks"
     }
    },
    {
@@ -5816,9 +6096,41 @@
      "ar": "الخطة بالمقلوب",
      "en": "The plan, backwards"
     },
-    "body": {
-     "ar": "الخطة دي مقترحة من الموقع، مش شرط من أي مدرسة. اللي مكتوب جنبه اسم مدرسة هو كلام منشور منها، والباقي تنظيم وقت مننا. الطريقة إنكم تعدّوا من الديدلاين للورا: لو الديدلاين 15 يناير، يبقى إيه اللي لازم يكون خلص في كل شهر قبله.\n\n- **قبل الديدلاين بـ6 شهور:** تختاروا 3 إلى 5 فرص وتقروا صفحة كل واحدة، وتحددوا امتحان الإنجليزي وتحجزوه، وتبدأوا تسألوا المدرسين عن التوصيات.\n- **قبل الديدلاين بـ4 شهور:** تمتحنوا الإنجليزي، وتحجزوا SSAT أو ISEE لو المدرسة بتطلبه، وتطلبوا الترانسكريبت وتترجموه لو مطلوب.\n- **قبل الديدلاين بـ3 شهور:** تكتبوا المقالات بنفسكم، وتحجزوا الإنترفيو (Cate بتقول الإنترفيو مطلوب لكل المتقدمين)، وتسألوا عن إعفاء الرسوم لو محتاجين.\n- **قبل الديدلاين بشهرين:** تخلصوا طلب المساعدات على Clarity أو SSS، وتتابعوا التوصيات. St. Andrew's بتقول التوصيات والترانسكريبت بين 1 ديسمبر و31 يناير. وMadeira المساعدات عندها نفس يوم التقديم 15 يناير، وEmma Willard وCate المساعدات 1 فبراير.\n- **الشهر الأخير:** تتأكدوا إن كل حاجة وصلت: التوصيات والترانسكريبت والنتايج، وتراجعوا بوابة التقديم كل أسبوع. Exeter بتقول الإمتحان لازم يكون متعمل خلال سنة من الديدلاين.\n- **آخر أسبوعين:** تبعتوا بدري مش آخر يوم. Choate بتقول لو درجات الترم لسه مش نازلة، لازم يكون فيه سجل لأداء السنة الدراسية دي قبل 1 فبراير.\n\n**اللي مش في إيدكم:** المواعيد بتتغير من دورة لدورة، والقرارات بتطلع في مارس في أغلب المدارس اللي في الموقع (10 مارس عند Emma Willard وCate).",
-     "en": "This plan is the site's suggestion, not a rule from any school. Where a school's name appears next to a step, that part is published by the school; the rest is us organising the time. Work backwards from the deadline: if it is 15 January, this is what has to be done in each month before it.\n\n- **Six months before the deadline:** pick three to five opportunities and read each page, choose your English test and book it, and start asking teachers about recommendations.\n- **Four months before:** sit the English test, book the SSAT or ISEE if the school asks for it, and request your transcript and get it translated if needed.\n- **Three months before:** write the essays yourself, book the interview (Cate says an interview is required for all applicants), and ask about a fee waiver if you need one.\n- **Two months before:** finish the financial aid application on Clarity or SSS, and follow up on the recommendations. St. Andrew's says recommendations and transcripts are due between 1 December and 31 January. Madeira's aid is due the same day as the application, 15 January, and Emma Willard's and Cate's aid is due 1 February.\n- **The last month:** confirm everything arrived, the recommendations, the transcript and the scores, and check the application portal every week. Exeter says the test has to be taken within a year of the deadline.\n- **The last two weeks:** send early, not on the last day. Choate says that if this term's grades aren't out, there still has to be a record of this year's performance before 1 February.\n\n**What isn't in your hands:** deadlines change from cycle to cycle, and most schools on the site release decisions in March (10 March at Emma Willard and Cate)."
+    "decision": {
+     "ar": "امشوا من الديدلاين للورا: لو الديدلاين 15 يناير، يبقى إيه اللي لازم يكون خلص في كل شهر قبله.",
+     "en": "Work backwards from the deadline: if it is 15 January, this is what has to be done in each month before it."
+    },
+    "detail": {
+     "ar": [
+      "الخطة دي مقترحة من الموقع، مش شرط من أي مدرسة. اللي مكتوب جنبه اسم مدرسة هو كلام منشور منها، والباقي تنظيم وقت مننا.",
+      "المواعيد بتتغير من دورة لدورة، والقرارات بتطلع في مارس في أغلب المدارس اللي في الموقع (10 مارس عند Emma Willard وCate)."
+     ],
+     "en": [
+      "This plan is the site’s suggestion, not a rule from any school. Where a school’s name appears, that part is published by the school; the rest is us organising the time.",
+      "Deadlines change from cycle to cycle, and most schools on the site release decisions in March (10 March at Emma Willard and Cate)."
+     ]
+    },
+    "list": {
+     "ar": [
+      "قبل الديدلاين بـ6 شهور: تختاروا 3 إلى 5 فرص وتقروا صفحة كل واحدة، وتحددوا امتحان الإنجليزي وتحجزوه، وتبدأوا تسألوا المدرسين عن التوصيات.",
+      "قبل الديدلاين بـ4 شهور: تمتحنوا الإنجليزي، وتحجزوا SSAT أو ISEE لو المدرسة بتطلبه، وتطلبوا الترانسكريبت وتترجموه لو مطلوب.",
+      "قبل الديدلاين بـ3 شهور: تكتبوا المقالات بنفسكم، وتحجزوا الإنترفيو (Cate بتقول الإنترفيو مطلوب لكل المتقدمين)، وتسألوا عن إعفاء الرسوم لو محتاجين.",
+      "قبل الديدلاين بشهرين: تخلصوا طلب المساعدات على Clarity أو SSS، وتتابعوا التوصيات (St. Andrew’s: بين 1 ديسمبر و31 يناير). وMadeira المساعدات عندها 15 يناير، وEmma Willard وCate 1 فبراير.",
+      "الشهر الأخير: تتأكدوا إن كل حاجة وصلت — التوصيات والترانسكريبت والنتايج — وتراجعوا بوابة التقديم كل أسبوع. Exeter بتقول الإمتحان لازم يكون متعمل خلال سنة من الديدلاين.",
+      "آخر أسبوعين: تبعتوا بدري مش آخر يوم. Choate بتقول لو درجات الترم لسه مش نازلة، لازم يكون فيه سجل لأداء السنة الدراسية دي قبل 1 فبراير."
+     ],
+     "en": [
+      "Six months before the deadline: pick three to five opportunities and read each page, choose your English test and book it, and start asking teachers about recommendations.",
+      "Four months before: sit the English test, book the SSAT or ISEE if the school asks for it, and request your transcript and get it translated if needed.",
+      "Three months before: write the essays yourself, book the interview (Cate says an interview is required for all applicants), and ask about a fee waiver if you need one.",
+      "Two months before: finish the aid form on Clarity or SSS and chase the recommendations (St. Andrew’s: 1 December to 31 January). Madeira’s aid is due 15 January, Emma Willard’s and Cate’s 1 February.",
+      "The last month: confirm everything arrived — the recommendations, the transcript and the scores — and check the portal every week. Exeter says the test has to be taken within a year of the deadline.",
+      "The last two weeks: send early, not on the last day. Choate says that if this term’s grades are not out, there still has to be a record of this year’s performance before 1 February."
+     ]
+    },
+    "listLabel": {
+     "ar": "الخطة شهر بشهر",
+     "en": "The plan, month by month"
     }
    }
   ]
