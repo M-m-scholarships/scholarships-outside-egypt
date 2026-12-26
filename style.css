@@ -97,7 +97,7 @@ html[lang="ar"] .button .arrow{transform:scaleX(-1)}
 .button.secondary:hover{background:var(--card);border-color:var(--green)}
 .start{margin-block-start:clamp(30px,4.4vw,52px)}
 .start>p{color:var(--muted);margin-block:6px 16px}
-.start-grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;counter-reset:items}
+.start-grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(232px,1fr));gap:12px;counter-reset:items}
 .start-grid li{text-align:start;counter-increment:items;border:1px solid var(--line);border-radius:14px;padding:18px;min-inline-size:0;background:var(--card);transition:border-color .15s}
 .start-grid li:hover{border-color:var(--green-border)}
 .start-grid li::before{content:counter(items,decimal-leading-zero);display:inline-flex;align-items:center;justify-content:center;inline-size:28px;block-size:28px;border-radius:50%;background:var(--wash);color:var(--green);font:700 .76rem/1 var(--text);margin-block-end:10px}

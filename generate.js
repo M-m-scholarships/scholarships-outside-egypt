@@ -119,13 +119,19 @@ function render(id,title,base,desc,content,relPath) {
 <body data-page="${id}"><button type="button" class="language" id="language" hidden lang="en" dir="ltr">English</button>${views}</body></html>\n`;
 }
 function save(filename, ...args) {fs.writeFileSync(path.join(root, filename),render(...args,filename));}
+const dateOf = n => (schools.find(s=>s.number===n)?.calendar.date)||'';
+const endsOf = n => (schools.find(s=>s.number===n)?.calendar.endsAt)||'';
 function linkSchool(i,l,label) {const s=schools.find(s=>s.number===i); return s?local(schoolHref('',s.slug),`<bdi>${esc(label||s.name[l])}</bdi>`):'';}
 function start(l) {
   const [opening,...choices]=db.start[l].split('\n\n');
   return `<section class="start"><h2>${rich(opening.replace(/[:：]\s*$/,''))}</h2><ol class="start-grid">${choices.map((text,i)=>{
     const links=i===0?linkSchool(1,l,'Camp Rising Sun'):i===1?linkSchool(2,l,'AFS Global STEM Academies'):`${linkSchool(14,l,'Storm King')} <span class="or">${b('أو','or')[l]}</span> ${linkSchool(15,l,'NMH')}`;
     const plain=i<2?text.replace(/^\*\*\d+\. [^*]+?\*\*\s*[—:]?\s*/, ''):text;
-    return `<li><h3>${links}</h3><p>${rich(plain)}</p></li>`;
+    // The list follows the deadline, not the copy: each card carries the date its
+    // entry closes, and the page drops the ones that have already closed.
+    const until=i===0?dateOf(1):i===1?dateOf(2):[dateOf(14),dateOf(15)].filter(Boolean).sort()[0]||'';
+    const ends=i===0?endsOf(1):i===1?endsOf(2):endsOf(14)||endsOf(15);
+    return `<li${until?` data-until="${esc(until)}"`:''}${ends?` data-ends="${esc(ends)}"`:''}><h3>${links}</h3><p>${rich(plain)}</p></li>`;
   }).join('')}</ol></section>`;
 }
 // The start page cites official pages by entry slug, so the URL always comes from data.json.

@@ -75,6 +75,12 @@
         if (card) card.dataset.status = effective;
       }
     };
+    // The "start with these" list follows the calendar: a card whose entry has closed
+    // drops out, and the remaining ones renumber themselves.
+    for (const item of document.querySelectorAll('.start-grid li[data-until]')) {
+      const state = deadlineState(item.dataset.until, item.dataset.ends);
+      if (state.passed) item.hidden = true;
+    }
     // What an entry's own published condition says about this reader.
     // 'no' means a recorded condition rules them out; 'unknown' means the entry has no
     // recorded condition, or the reader hasn't given the detail needed to check it.
