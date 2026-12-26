@@ -136,14 +136,32 @@
     // recorded condition, or the reader hasn't given the detail needed to check it.
     const fitState = (card, grade, birth) => {
       const bf = card.dataset.condBirthFrom, bt = card.dataset.condBirthTo;
+      const aMin = Number(card.dataset.condAgeMin) || 0, aMax = Number(card.dataset.condAgeMax) || 0;
       const minG = Number(card.dataset.condMinGrade) || 0;
       const entryGrades = (card.dataset.condEntryGrades || '').split(' ').filter(Boolean).map(Number);
       let fail = false, missing = false;
+      // An age or a grade the entry's own page does not publish is not a guess we make:
+      // give that detail and the entry drops out instead of standing in for an answer.
+      const ageBasis = Boolean(bf || bt || aMin || aMax);
+      const gradeBasis = Boolean(minG || entryGrades.length || (card.dataset.condCurrentGrades || '').trim());
+      if (birth && !ageBasis) return {state: 'noage', missing: false, recorded: false};
+      if (grade && !gradeBasis) return {state: 'nograde', missing: false, recorded: false};
       if (bf || bt) {
         if (!birth) missing = true;
         else {
           if (bf && birth < new Date(`${bf}T00:00:00`)) fail = true;
           if (bt && birth > new Date(`${bt}T00:00:00`)) fail = true;
+        }
+      }
+      if (aMin || aMax) {
+        if (!birth) missing = true;
+        else {
+          const now = new Date();
+          let age = now.getFullYear() - birth.getFullYear();
+          const md = now.getMonth() - birth.getMonth();
+          if (md < 0 || (md === 0 && now.getDate() < birth.getDate())) age--;
+          if (aMin && age < aMin) fail = true;
+          if (aMax && age > aMax) fail = true;
         }
       }
       if (minG) {
@@ -177,7 +195,7 @@
         const birthDate = birth.value ? new Date(`${birth.value}T00:00:00`) : null;
         const fitOn = Boolean(gradeValue || birthDate);
         const labels = fitLabels(view.lang === 'ar' ? 'ar' : 'en');
-        let n = 0, fits = 0, unclear = 0, ruled = 0;
+        let n = 0, fits = 0, unclear = 0, ruled = 0, unstated = 0;
         for (const card of view.querySelectorAll('[data-school]')) {
           const fit = fitState(card, gradeValue, birthDate);
           card.dataset.fit = fit.state;
@@ -187,10 +205,12 @@
             tag.textContent = fitOn ? (fit.state === 'yes' ? labels.yes : fit.missing ? labels.add : labels.none) : '';
             tag.classList.toggle('yes', fit.state === 'yes');
           }
-          const show = tokens.every(token => card.searchText.includes(token)) && (!status.value || card.dataset.status === status.value) && (!country.value || card.dataset.country.split(' ').includes(country.value)) && (!cost.value || card.dataset.cost.split(' ').includes(cost.value)) && (!award.value || card.dataset.award === award.value) && (!type.value || card.dataset.type === type.value) && (!fitOn || fit.state !== 'no');
+          const fitOut = fit.state === 'no' || fit.state === 'noage' || fit.state === 'nograde';
+          const show = tokens.every(token => card.searchText.includes(token)) && (!status.value || card.dataset.status === status.value) && (!country.value || card.dataset.country.split(' ').includes(country.value)) && (!cost.value || card.dataset.cost.split(' ').includes(cost.value)) && (!award.value || card.dataset.award === award.value) && (!type.value || card.dataset.type === type.value) && (!fitOn || !fitOut);
           card.hidden = !show;
           if (show) { n++; if (fitOn) { if (fit.state === 'yes') fits++; else unclear++; } }
           else if (fitOn && fit.state === 'no') ruled++;
+          else if (fitOn && (fit.state === 'noage' || fit.state === 'nograde')) unstated++;
         }
         const results = view.querySelector('[data-results]');
         results.dataset.count = n;
@@ -198,11 +218,11 @@
         const summary = view.querySelector('[data-fit-summary]');
         if (summary) {
           summary.hidden = !fitOn;
-          summary.textContent = fitOn ? (view.lang === 'ar' ? `${fits} ينفعلك · ${unclear} محتاجة تأكيد · ${ruled} شرطها مش بينطبق عليكم (متخفية)` : `${fits} fit you · ${unclear} need checking · ${ruled} ruled out by a published condition (hidden)`) : '';
+          summary.textContent = fitOn ? (view.lang === 'ar' ? `${fits} ينفعلك · ${unclear} محتاجة تأكيد · ${ruled} شرطها مش بينطبق عليك · ${unstated} صفحتها مش ناشرة الشرط اللي دورت بيه (متخفية)` : `${fits} fit you · ${unclear} need checking · ${ruled} ruled out by a published condition · ${unstated} don't publish the condition you searched by (hidden)`) : '';
         }
         const grid = view.querySelector('.school-grid');
         if (grid && fitOn) {
-          const fitRank = c => c.dataset.fit === 'yes' ? 0 : c.dataset.fit === 'no' ? 2 : 1;
+          const fitRank = c => c.dataset.fit === 'yes' ? 0 : (c.dataset.fit === 'no' || c.dataset.fit === 'noage' || c.dataset.fit === 'nograde') ? 2 : 1;
           const stateRank = c => c.dataset.status === 'open' ? 0 : c.dataset.status === 'ineligible' ? 1 : 2;
           const rank = c => fitRank(c) * 10 + stateRank(c);
           const ordered = [...grid.querySelectorAll('[data-school]')].sort((a,b)=>rank(a)-rank(b));

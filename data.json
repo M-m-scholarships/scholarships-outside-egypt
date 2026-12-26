@@ -3020,13 +3020,14 @@
     "entryGrades": [
      9,
      10,
-     11
+     11,
+     12
     ],
     "basis": "entry",
     "source": "https://exeter.edu/admissions/apply/",
     "note": {
-     "ar": "صفحة التقديم فيها أقسام للمتقدمين للصف 9، وللصفين 10 أو 11.",
-     "en": "The application page has sections for applicants to grade 9 and for applicants to grades 10 and 11."
+     "ar": "صفحة التقديم فيها أقسام للمتقدمين للصف 9، وللصفين 10 أو 11، وللصف 12 والبوستجرادويت.",
+     "en": "The application page has sections for applicants to grade 9, to grades 10 and 11, and to grade 12 and postgraduate."
     }
    },
    "money": {
@@ -4559,14 +4560,13 @@
     "entryGrades": [
      9,
      10,
-     11,
-     12
+     11
     ],
     "basis": "range",
     "source": "https://www.madeira.org/admissions/about-us",
     "note": {
-     "ar": "بيوصفوا المدرسة بأنها للبنات في صفوف 9-12.",
-     "en": "They describe the school as for girls in grades 9-12."
+     "ar": "صفحة التقديم بتقول إن المدرسة مش بتقبل طلبات للصف 12، وبتفصل المتقدمين للصفين 9 و10 والصف 11 والبوستجرادويت.",
+     "en": "The application page says Madeira does not accept applications for Grade 12, and lists applicants for Grades 9 and 10 and for Grade 11 and PG."
     }
    },
    "money": {
@@ -5520,10 +5520,12 @@
     ],
     "source": "https://www.aiglon.ch/admissions/scholarships",
     "note": {
-     "ar": "القبول للدخول في Year 11 أو Year 12، والسن 15 على الأقل.",
-     "en": "Entry is to Year 11 or Year 12, aged at least 15."
+     "ar": "القبول للدخول في Year 11 (يعني الصف 10 الأمريكي) أو Year 12 (الصف 11). والسن: اللي بيدخل Year 11 لازم يكون 15 سنة على الأقل في 1 سبتمبر، واللي بيدخل Year 12 من 16 لـ18 سنة في نفس التاريخ.",
+     "en": "Entry is to Year 11 (US Grade 10) or Year 12 (US Grade 11). Age: Year 11 applicants must be at least 15 by 1 September; Year 12 applicants must be at least 16 and at most 18 by the same date."
     },
-    "basis": "entry"
+    "basis": "entry",
+    "ageMin": 15,
+    "ageMax": 18
    },
    "money": {
     "ar": "منحة كاملة: المصاريف وامتحانات IB والكتب والسكن والأكل والتأمين والزي وبدل شخصي. رسوم التقديم مش منشورة.",
