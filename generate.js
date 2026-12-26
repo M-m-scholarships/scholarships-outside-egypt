@@ -11,7 +11,7 @@ const schools = db.institutions;
 const b = (ar, en) => ({ar, en});
 const esc = x => String(x).replace(/[&<>"']/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[c]));
 const urlRx = /^https?:\/\//;
-const sections = {index:b('الرئيسية','Home'),opportunities:b('الفرص','Opportunities'),guides:b('دليل التقديم','Application guide'),calendar:b('الديدلاينز','Deadlines'),about:b('عن الموقع','About')};
+const sections = {index:b('الرئيسية','Home'),start:b('ابدأ من هنا','Start here'),opportunities:b('الفرص','Opportunities'),guides:b('دليل التقديم','Application guide'),calendar:b('الديدلاينز','Deadlines'),about:b('عن الموقع','About')};
 const status = {open:b('مفتوح','Open'),ineligible:b('بشرط','Conditional'),closed:b('مقفول','Closed')};
 const costs = {free:b('مجاني','Free'),fees:b('فيه رسوم','Fees'), 'paid-test':b('محتاج امتحان مدفوع','Needs a paid test')};
 const grades = [
@@ -47,7 +47,7 @@ const clip = (text, max = 168) => {
 };
 const sPages = new Set();
 for (const s of schools) {
-  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(s.slug) || sPages.has(s.slug) || !urlRx.test(s.url) || !status[s.status] || !s.fields.length || !/^\d{4}-\d{2}-\d{2}$/.test(s.calendar.date) || Number.isNaN(Date.parse(s.calendar.date)) || s.countries.some(x=>!db.countries[x]) || s.costs.some(x=>!costs[x])) throw new Error(`Check institution ${s.slug}`);
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(s.slug) || sPages.has(s.slug) || !urlRx.test(s.url) || !status[s.status] || !s.fields.length || (s.calendar.date !== null && (!/^\d{4}-\d{2}-\d{2}$/.test(s.calendar.date) || Number.isNaN(Date.parse(s.calendar.date)))) || s.countries.some(x=>!db.countries[x]) || s.costs.some(x=>!costs[x])) throw new Error(`Check institution ${s.slug}`);
   sPages.add(s.slug);
   for (const item of [s.name,s.calendar.name,s.calendar.text,s.calendar.status,...s.fields.flatMap(f=>[f.label,f.text])]) if (!item.ar || !item.en) throw new Error(`Both languages are required for ${s.slug}`);
   if (s.calendar.endsAt && Number.isNaN(Date.parse(s.calendar.endsAt))) throw new Error(`endsAt must be a date-time: ${s.slug}`);
@@ -57,6 +57,7 @@ for (const s of schools) {
   for (const key of ['birthFrom','birthTo']) if (el[key] && !/^\d{4}-\d{2}-\d{2}$/.test(el[key])) throw new Error(`eligibility.${key} must be a date: ${s.slug}`);
   if (el.minCompletedGrade && !(el.minCompletedGrade >= 1 && el.minCompletedGrade <= 12)) throw new Error(`eligibility.minCompletedGrade out of range: ${s.slug}`);
   if (el.entryGrades && (!Array.isArray(el.entryGrades) || el.entryGrades.some(g => !(g >= 1 && g <= 12)))) throw new Error(`eligibility.entryGrades must be grades: ${s.slug}`);
+  if (el.currentGrades && (!Array.isArray(el.currentGrades) || el.currentGrades.some(g => !(g >= 1 && g <= 12)))) throw new Error(`eligibility.currentGrades must be grades: ${s.slug}`);
 }
 if(db.contactUrl && !/^(?:https:\/\/|mailto:)/.test(db.contactUrl)) throw new Error('contactUrl must use https or mailto');
 // Only a tiny subset of formatting is needed: bold, plain lists, and links.
@@ -81,8 +82,8 @@ const local = (href, text, cls='') => `<a data-local href="${esc(href)}"${cls?` 
 const badge = (key,text) => `<span class="badge ${key}">${esc(text)}</span>`;
 // A status badge carries its research value and its deadline so the page can close it on its own.
 const badgeLabel = (s,l) => s.statusLabel ? s.statusLabel[l] : status[s.status][l];
-const statusBadge = (key,label,closedLabel,s) => `<span class="badge ${key}" data-status-badge data-status="${esc(key)}" data-date="${esc(s.calendar.date)}"${s.calendar.endsAt?` data-ends="${esc(s.calendar.endsAt)}"`:''} data-label="${esc(label)}" data-closed-label="${esc(closedLabel)}">${esc(label)}</span>`;
-const countdown = s => `<span class="count" data-countdown data-date="${esc(s.calendar.date)}"${s.calendar.endsAt?` data-ends="${esc(s.calendar.endsAt)}"`:''}></span>`;
+const statusBadge = (key,label,closedLabel,s) => `<span class="badge ${key}" data-status-badge data-status="${esc(key)}" data-date="${esc(s.calendar.date||'')}"${s.calendar.endsAt?` data-ends="${esc(s.calendar.endsAt)}"`:''} data-label="${esc(label)}" data-closed-label="${esc(closedLabel)}">${esc(label)}</span>`;
+const countdown = s => s.calendar.date ? `<span class="count" data-countdown data-date="${esc(s.calendar.date)}"${s.calendar.endsAt?` data-ends="${esc(s.calendar.endsAt)}"`:''}></span>` : '';
 const titleBlock = (eyebrow,name,copy='') => `<header class="page-title"><div class="kicker">${esc(eyebrow)}</div><h1>${esc(name)}</h1>${copy?`<p class="lead">${esc(copy)}</p>`:''}</header>`;
 const note = l => `<aside class="research-note"><strong>${esc(b('تاريخ البحث','Research date')[l])}: <time datetime="${db.researchDate}">${dateLabel(db.researchDate,l)}</time></strong><p>${esc(dateNote[l])}</p></aside>`;
 function render(id,title,base,desc,content,relPath) {
@@ -115,14 +116,21 @@ function start(l) {
     return `<li><h3>${links}</h3><p>${rich(plain)}</p></li>`;
   }).join('')}</ol></section>`;
 }
+// The start page cites official pages by entry slug, so the URL always comes from data.json.
+const startRef = t => String(t).replace(/\{\{([a-z0-9-]+)\}\}/g, (m, slug) => {
+  const hit = schools.find(x => x.slug === slug);
+  if (!hit) throw new Error(`startHere cites an unknown entry: {{${slug}}}`);
+  return hit.url;
+});
 const desc = {
   index:b(clip(db.tagline.ar),clip(db.tagline.en)),
   opportunities:b(`دليل التقديم: ${schools.length} فرصة برة مصر، بالديدلاين والرسوم والمتطلبات، ومكتوب جنب كل حاجة لينكها الرسمي.`,`Application guide: ${schools.length} opportunities outside Egypt, with deadlines, fees and requirements, and the official link next to each one.`),
   guides:b(`${db.guide.length} خطوات عملية لتحسين فرص القبول: درجة الإنجليزي، العلاقة بالمدرسين، بروفايل واحد لأكتر من مدرسة، وديدلاين المساعدات.`,`${db.guide.length} practical steps to improve your chances: your English score, your teachers, one profile for several schools, and the aid deadline.`),
   calendar:b(clip(db.calendarIntro.ar),clip(db.calendarIntro.en)),
-  about:b('مين عمل الموقع، ومصدر كل رقم فيه، وطريقة التصحيح.','Who made the site, where every figure comes from, and how to send a correction.')
+  about:b('مين عمل الموقع، ومصدر كل رقم فيه، وطريقة التصحيح.','Who made the site, where every figure comes from, and how to send a correction.'),
+  start:b(clip(db.startHere.intro.ar),clip(db.startHere.intro.en))
 };
-save('index.html','index',db.title,'',desc.index,l=>`<section class="hero"><div class="hero-copy"><p class="kicker">${b(`دليل التقديم · ${schools.length} فرصة`,`Application guide · ${schools.length} opportunities`)[l]}</p><h1>${esc(db.title[l])}</h1><p class="lead">${rich(db.intro[l].split('\n\n')[0])}</p><div class="actions">${local('opportunities.html',b('شوفوا كل الفرص','Explore all opportunities')[l],'button')}${local('calendar.html',b('شوفوا الديدلاينز','View deadlines')[l],'button secondary')}</div></div><aside class="hero-aside"><p class="hero-date">${rich(db.tagline[l])}</p></aside></section>${start(l)}`);
+save('index.html','index',db.title,'',desc.index,l=>`<section class="hero"><div class="hero-copy"><p class="kicker">${b(`دليل التقديم · ${schools.length} فرصة`,`Application guide · ${schools.length} opportunities`)[l]}</p><h1>${esc(db.title[l])}</h1><p class="lead">${rich(db.intro[l].split('\n\n')[0])}</p><div class="actions">${local('start.html',b('ابدأ من هنا','Start here')[l],'button')}${local('opportunities.html',b('شوفوا كل الفرص','Explore all opportunities')[l],'button secondary')}${local('calendar.html',b('شوفوا الديدلاينز','View deadlines')[l],'button secondary')}</div></div><aside class="hero-aside"><p class="hero-date">${rich(db.tagline[l])}</p></aside></section>${start(l)}`);
 function pick(k,label,items,l) {
   return `<label>${esc(label[l])}<select name="${k}"><option value="">${b('الكل','All')[l]}</option>${Object.entries(items).map(([key,v])=>`<option value="${key}">${esc(v[l])}</option>`).join('')}</select></label>`;
 }
@@ -130,7 +138,7 @@ function field(s,label) {const f=s.fields.find(f=>f.label.en===label);return f?f
 function searchCard(s,l) {
   const text=[s.name,...s.fields.map(f=>f.text),...s.fields.map(f=>f.label),...s.countries.map(k=>db.countries[k]),status[s.status],...s.costs.map(k=>costs[k])].flatMap(x=>[x.ar,x.en]).map(strip).join(' ');
   const el = s.eligibility || {};
-  const cond = [el.birthFrom?` data-cond-birth-from="${esc(el.birthFrom)}"`:'', el.birthTo?` data-cond-birth-to="${esc(el.birthTo)}"`:'', el.minCompletedGrade?` data-cond-min-grade="${el.minCompletedGrade}"`:'', el.entryGrades&&el.entryGrades.length?` data-cond-entry-grades="${el.entryGrades.join(' ')}"`:''].join('');
+  const cond = [el.birthFrom?` data-cond-birth-from="${esc(el.birthFrom)}"`:'', el.birthTo?` data-cond-birth-to="${esc(el.birthTo)}"`:'', el.minCompletedGrade?` data-cond-min-grade="${el.minCompletedGrade}"`:'', el.entryGrades&&el.entryGrades.length?` data-cond-entry-grades="${el.entryGrades.join(' ')}"`:'', el.currentGrades&&el.currentGrades.length?` data-cond-current-grades="${el.currentGrades.join(' ')}"`:''].join('');
   return `<article class="school-card" data-school="${s.slug}" data-status="${s.status}" data-country="${s.countries.join(' ')}" data-cost="${s.costs.join(' ')}" data-search="${esc(text)}"${cond}><div class="card-meta"><span class="ordinal">${String(s.number).padStart(2,'0')}</span><span class="fit-tag" data-fit-tag hidden></span>${statusBadge(s.status,badgeLabel(s,l),status.closed[l],s)}</div><h2>${local(schoolHref('',s.slug),`<bdi>${esc(s.name[l])}</bdi>`)}</h2><p class="country">${rich(field(s,'Country')[l])}</p><dl class="card-info"><div><dt>${b('الديدلاين','Deadline')[l]}</dt><dd>${rich(field(s,'Deadline')[l])}</dd></div><div><dt>${b('الفلوس في سطر','Cost at a glance')[l]}</dt><dd>${rich(field(s,'Cost at a glance')[l])}</dd></div></dl><p class="card-count">${countdown(s)}</p></article>`;
 }
 save('opportunities.html','opportunities',sections.opportunities,'',desc.opportunities,l=>`${titleBlock(b('دليل التقديم','Application guide')[l],b('المدارس والمنح','Schools and scholarships')[l],b('دوّروا بالاسم أو البلد أو أي كلمة في التفاصيل. الفلاتر بتشتغل مع بعض.','Search by name, country or anything in the details. You can combine filters.')[l])}
@@ -156,25 +164,28 @@ for (const [i,s] of schools.entries()) {
     const leftover = s.fields.filter(f=>!detailTop.has(f.label.en) && !detailGroups.some(g=>g.labels.includes(f.label.en)));
     grouped[grouped.length-1] = grouped[grouped.length-1].concat(leftover);
     const sections = detailGroups.map((g,i)=>grouped[i].length?`<section class="detail-section"><h2>${esc(g.heading[l])}</h2><dl class="detail-fields">${grouped[i].map(f=>`<div><dt>${esc(f.label[l])}</dt><dd>${rich(f.text[l])}</dd></div>`).join('')}</dl></section>`:'').join('');
-    return `<article class="detail"><div class="backline">${local('../opportunities.html',b('كل الفرص','All opportunities')[l])}<span class="ordinal">${String(s.number).padStart(2,'0')} / ${schools.length}</span></div><header class="detail-head"><div class="detail-head-copy"><div class="detail-status">${statusBadge(s.status,badgeLabel(s,l),status.closed[l],s)}</div><h1><bdi>${esc(s.name[l])}</bdi></h1><p class="lead">${rich(field(s,'Country')[l])}</p><p class="actions"><a class="button" href="${esc(s.url)}">${official[l]}</a></p></div><div class="detail-deadline"><p class="deadline-label">${b('الديدلاين','Deadline')[l]}</p><p class="deadline-text">${rich(field(s,'Deadline')[l])}</p><p class="deadline-count">${countdown(s)}</p><p class="count-note">${esc(countNote[l])}</p><div class="deadline-money"><p class="deadline-label">${b('الفلوس','Money')[l]}</p><p class="money-text">${rich(s.money[l])}</p></div></div></header>${sections}${note(l)}<nav class="neighbors" aria-label="${b('الفرص المجاورة','Adjacent opportunities')[l]}">${neighbor(schools[i-1],b('الفرصة اللي قبلها','Previous opportunity')[l])}${neighbor(schools[i+1],b('الفرصة اللي بعدها','Next opportunity')[l])}</nav></article>`;
+    return `<article class="detail"><div class="backline">${local('../opportunities.html',b('كل الفرص','All opportunities')[l])}<span class="ordinal">${String(s.number).padStart(2,'0')} / ${schools.length}</span></div><header class="detail-head"><div class="detail-head-copy"><div class="detail-status">${statusBadge(s.status,badgeLabel(s,l),status.closed[l],s)}</div><h1><bdi>${esc(s.name[l])}</bdi></h1><p class="lead">${rich(field(s,'Country')[l])}</p><p class="actions"><a class="button" href="${esc(s.url)}">${official[l]}</a></p></div><div class="detail-deadline"><p class="deadline-label">${b('الديدلاين','Deadline')[l]}</p><p class="deadline-text">${rich(field(s,'Deadline')[l])}</p>${s.calendar.date?`<p class="deadline-count">${countdown(s)}</p>`:''}<p class="count-note">${esc(countNote[l])}</p><p class="plan-link">${local('../start.html#plan',b('إزاي تخطط من الديدلاين','Plan backwards from the deadline')[l])}</p><div class="deadline-money"><p class="deadline-label">${b('الفلوس','Money')[l]}</p><p class="money-text">${rich(s.money[l])}</p></div></div></header>${sections}${note(l)}<nav class="neighbors" aria-label="${b('الفرص المجاورة','Adjacent opportunities')[l]}">${neighbor(schools[i-1],b('الفرصة اللي قبلها','Previous opportunity')[l])}${neighbor(schools[i+1],b('الفرصة اللي بعدها','Next opportunity')[l])}</nav></article>`;
   });
 }
 save('guides.html','guides',sections.guides,'',desc.guides,l=>`${titleBlock(sections.guides[l],b('إزاي تزوّدوا فرصكم','How to improve your chances')[l],db.guideIntro[l])}<article class="guide readable">${db.guide.map(g=>{
   const [heading,...rest]=g[l].split('**').slice(1); return `<section><h2>${esc(heading)}</h2>${prose(rest.join('**').trimStart())}</section>`;
 }).join('')}${note(l)}</article>`);
+const undated = schools.filter(s=>!s.calendar.date);
 const groups=new Map();
-for (const s of [...schools].sort((x,y)=>x.calendar.date.localeCompare(y.calendar.date) || x.number-y.number)) {
+for (const s of schools.filter(s=>s.calendar.date).sort((x,y)=>x.calendar.date.localeCompare(y.calendar.date) || x.number-y.number)) {
   const key=s.calendar.date.slice(0,7); if(!groups.has(key)) groups.set(key,[]); groups.get(key).push(s);
 }
 save('calendar.html','calendar',sections.calendar,'',desc.calendar,l=>`${titleBlock(sections.calendar[l],b('جدول الديدلاينز في نظرة واحدة','Deadlines at a glance')[l],db.calendarIntro[l])}<p class="index-note">${b('الحالة وقت البحث في عمود مستقل عن العدّ التنازلي، ولو ديدلاين عدّى الحالة بتتحوّل لـ«مقفول» تلقائيًا على جهاز القارئ. لو ساعة الإغلاق ومنطقتها الزمنية مش واضحين، العدّ بيحسب الأيام حسب تاريخ جهازك. اتأكدوا من الساعة على موقع الجهة.','The status as researched is separate from the countdown, and a deadline that has passed turns the status to Closed automatically on the reader’s device. If the cutoff time and time zone aren’t clear, the countdown uses calendar days on your device. Check the cutoff time on the institution’s site.')[l]}</p>${[...groups].map(([k,rows])=>{
   const [y,m]=k.split('-');
   return `<section class="month" aria-labelledby="month-${l}-${k}"><h2 id="month-${l}-${k}">${months[l][Number(m)-1]} ${y}</h2><ul class="dates">${rows.map(s=>`<li><div class="day"><time datetime="${s.calendar.date}">${Number(s.calendar.date.slice(-2))}</time></div><div class="date-detail"><h3>${local(schoolHref('',s.slug),`<bdi>${esc(s.calendar.name[l])}</bdi>`)}</h3><p>${rich(s.calendar.text[l])}</p></div><div class="date-state">${statusBadge(s.status,s.calendar.status[l],status.closed[l],s)}${countdown(s)}</div></li>`).join('')}</ul></section>`;
-}).join('')}${note(l)}`);
+}).join('')}${undated.length?`<section class="month" aria-labelledby="month-${l}-none"><h2 id="month-${l}-none">${b('بدون موعد منشور','No published date')[l]}</h2><ul class="dates">${undated.map(s=>`<li><div class="day"><span aria-hidden="true">—</span></div><div class="date-detail"><h3>${local(schoolHref('',s.slug),`<bdi>${esc(s.calendar.name[l])}</bdi>`)}</h3><p>${rich(s.calendar.text[l])}</p></div><div class="date-state">${statusBadge(s.status,s.calendar.status[l],status.closed[l],s)}</div></li>`).join('')}</ul></section>`:''}${note(l)}`);
 save('about.html','about',sections.about,'',desc.about,l=>`${titleBlock(sections.about[l],b('المقدمة','Introduction')[l])}<article class="readable about">${prose(db.intro[l])}<p class="credit">${esc(db.credits[l])}</p><h2>${b('ملاحظة على المصادر','A note on sources')[l]}</h2>${prose(db.sourceNote[l])}${note(l)}${db.contactUrl?`<p><a class="button secondary" href="${esc(db.contactUrl)}">${b('ابعثوا تصحيح','Send a correction')[l]}</a></p>`:''}</article>`);
+
+save('start.html','start',sections.start,'',desc.start,l=>`${titleBlock(db.startHere.kicker[l],db.startHere.title[l],db.startHere.intro[l])}<ol class="steps">${db.startHere.sections.map((step,i)=>`<li class="step" id="step-${step.id}-${l}"><h2><span class="step-no" aria-hidden="true">${i+1}</span>${esc(step.heading[l])}</h2><div class="readable">${prose(startRef(step.body[l]))}</div>${step.templates?`<div class="templates">${step.templates.map((t,j)=>`<figure class="template"><figcaption>${esc(t.when[l])}</figcaption><pre dir="ltr" lang="en">${esc(t.body)}</pre><button type="button" class="button secondary copy" data-copy data-label="${esc(b('انسخوا الرسالة','Copy message')[l])}" data-copied="${esc(b('اتنسخت','Copied')[l])}">${b('انسخوا الرسالة','Copy message')[l]}</button></figure>`).join('')}</div>`:''}</li>`).join('')}</ol>${note(l)}`);
 
 // Sitemap and robots. Both use absolute URLs; nothing is blocked.
 const built = new Date().toISOString().slice(0,10);
-const pages = [['index.html','1.0','weekly'],['opportunities.html','0.9','weekly'],['calendar.html','0.9','weekly'],['guides.html','0.7','monthly'],['about.html','0.5','monthly'],...schools.map(s=>[`institutions/${s.slug}.html`,'0.6','monthly'])];
+const pages = [['index.html','1.0','weekly'],['start.html','0.9','monthly'],['opportunities.html','0.9','weekly'],['calendar.html','0.9','weekly'],['guides.html','0.7','monthly'],['about.html','0.5','monthly'],...schools.map(s=>[`institutions/${s.slug}.html`,'0.6','monthly'])];
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${pages.map(([file,priority,changefreq])=>`  <url><loc>${SITE}${file}</loc><lastmod>${built}</lastmod><changefreq>${changefreq}</changefreq><priority>${priority}</priority></url>`).join('\n')}

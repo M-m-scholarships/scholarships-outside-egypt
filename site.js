@@ -50,6 +50,7 @@
     const badges = [...document.querySelectorAll('[data-status-badge]')];
     const paintDeadlines = () => {
       for (const el of counts) {
+        if (!el.dataset.date) continue;
         const lang = el.closest('[data-language]').lang === 'en' ? 'en' : 'ar';
         const state = deadlineState(el.dataset.date, el.dataset.ends);
         el.textContent = countText(state, lang);
@@ -58,6 +59,7 @@
         if (row) row.classList.toggle('past', state.passed);
       }
       for (const el of badges) {
+        if (!el.dataset.date) continue;
         const state = deadlineState(el.dataset.date, el.dataset.ends);
         const autoClosed = el.dataset.status === 'open' && state.passed;
         const effective = autoClosed ? 'closed' : el.dataset.status;
@@ -92,7 +94,12 @@
         if (!grade) missing = true;
         else if (!entryGrades.includes(grade + 1)) fail = true;
       }
-      const recorded = Boolean(bf || bt || minG || entryGrades.length);
+      const currentGrades = (card.dataset.condCurrentGrades || '').split(' ').filter(Boolean).map(Number);
+      if (currentGrades.length) {
+        if (!grade) missing = true;
+        else if (!currentGrades.includes(grade)) fail = true;
+      }
+      const recorded = Boolean(bf || bt || minG || entryGrades.length || currentGrades.length);
       return {state: fail ? 'no' : (missing || !recorded) ? 'unknown' : 'yes', missing, recorded};
     };
     const fitLabels = lang => lang === 'ar'
@@ -192,6 +199,15 @@
         main.focus(); main.scrollIntoView();
       });
     }
+    for (const button of document.querySelectorAll('[data-copy]')) button.addEventListener('click', async () => {
+      const pre = button.closest('.template')?.querySelector('pre');
+      if (!pre) return;
+      try {
+        await navigator.clipboard.writeText(pre.textContent);
+        button.textContent = button.dataset.copied;
+        setTimeout(() => { button.textContent = button.dataset.label; }, 2000);
+      } catch { pre.focus(); }
+    });
     paintDeadlines();
     if (counts.length || badges.length) setInterval(paintDeadlines,60000);
     sync();

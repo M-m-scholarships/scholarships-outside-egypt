@@ -30,8 +30,8 @@
       "en": "**2. Your relationship with your teachers.** You have more control over recommendations than almost anything else, and it starts months before the deadline. Exeter won't accept a recommendation from you. Choate wants your current teachers and says to email admissions if they can't send it. A teacher who doesn't reply to emails is a real problem. Ask each teacher straight up: \"Can you send it from your own email?\" before you ask them to write anything. Hotchkiss accepts a teacher from this year or last year, which gives you room if your current teacher isn't available."
     },
     {
-      "ar": "**3. التقديم على أكتر من مدرسة، من بروفايل واحد.** بروفايل Gateway واحد بيخدم تسع مدارس من الـ24 لوحدها، وسبع مدارس تانية بتقبل Gateway أو SAO، فالبروفايل الواحد بيتستخدم في كلها. الرقم اللي بيتكرر في الملفات هو 15 يناير: 17 مدرسة من الـ24 ديدلاينها 15 يناير بالظبط. يعني مش 24 أبليكيشن من الصفر، ده بروفايل واحد وشغل متكرر.",
-      "en": "**3. Apply to more than one school from one profile.** One Gateway profile works for nine of the 24 schools on its own, and another seven accept Gateway or SAO, so you can reuse the same profile. The date you see everywhere is 15 January: 17 of the 24 schools have a deadline right on 15 January. So it's not 24 applications from scratch. It's one profile and some repeat work."
+      "ar": "**3. التقديم على أكتر من مدرسة، من بروفايل واحد.** بروفايل Gateway واحد بيخدم تسع مدارس من الـ30 لوحدها، وسبع مدارس تانية بتقبل Gateway أو SAO، فالبروفايل الواحد بيتستخدم في كلها. الرقم اللي بيتكرر في الملفات هو 15 يناير: 21 مدرسة من الـ30 ديدلاينها 15 يناير بالظبط. يعني مش 30 أبليكيشن من الصفر، ده بروفايل واحد وشغل متكرر.",
+      "en": "**3. Apply to more than one school from one profile.** One Gateway profile works for nine of the 30 schools on its own, and another seven accept Gateway or SAO, so you can reuse the same profile. The date you see everywhere is 15 January: 21 of the 30 have a deadline right on 15 January. So it's not 30 applications from scratch. It's one profile and some repeat work."
     },
     {
       "ar": "**4. ديدلاين المساعدات مش دايماً نفس ديدلاين الأبليكيشن.** Milton: الأبليكيشن 15 يناير والمساعدات 31 يناير. Loomis: نفس الحالة. Blair: المساعدات 1 فبراير. Thacher: المساعدات 15 فبراير. Deerfield: 15 يناير للدوليين بس. لو ديدلاين المساعدات عدّى، القبول ممكن يوصل ومعاه فاتورة كاملة. حطّوا تنبيهين لكل مدرسة، مش تنبيه واحد.",
@@ -3125,6 +3125,824 @@
           "en": "Closed (and Grade 11 entry only)"
         }
       }
+    },
+    {
+      "number": 25,
+      "slug": "madeira",
+      "name": {
+        "ar": "The Madeira School (بنات)",
+        "en": "The Madeira School (girls)"
+      },
+      "url": "https://www.madeira.org/admissions/how-to-apply",
+      "status": "open",
+      "eligibility": {},
+      "money": {
+        "ar": "منحة على حسب الحاجة: المدرسة بتقول إنها بتغطي 100% من الحاجة ومش بتسيب فرق، والدوليين مؤهلين للمساعدات. البوردينج 77,100 دولار في 2026-27، وفيه رسوم دولية 2,000 دولار زيادة على المصاريف.",
+        "en": "Need-based aid: the school says it meets 100% of demonstrated need and does not gap families, and international students are eligible. Boarding is $77,100 for 2026-27, plus a $2,000 international student fee on top of tuition."
+      },
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "fees",
+        "paid-test"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://www.madeira.org/admissions/how-to-apply",
+            "en": "https://www.madeira.org/admissions/how-to-apply"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "15 يناير 2027 لكل حاجة، والمساعدات نفس اليوم.",
+            "en": "15 January 2027 for everything, with financial aid due the same day."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "البوردينج 77,100 دولار في 2026-27، وفيه رسوم دولية 2,000 دولار زيادة على المصاريف.",
+            "en": "Boarding is $77,100 for 2026-27, plus a $2,000 international student fee on top of tuition."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "من صفحة المساعدات: \"For students being offered admission to Madeira, we are committed to meeting 100% of their family's demonstrated need. We do not gap families\". وعلى سؤال الدوليين: \"Yes, we award financial aid to international students\". المساعدات بتتقدم من خلال Clarity.",
+            "en": "From the aid page: \"For students being offered admission to Madeira, we are committed to meeting 100% of their family's demonstrated need. We do not gap families\". On international students: \"Yes, we award financial aid to international students\". Aid is applied for through Clarity."
+          }
+        },
+        {
+          "label": {
+            "ar": "الرسوم",
+            "en": "Fees"
+          },
+          "text": {
+            "ar": "البوردينج 77,100 دولار في 2026-27. والمدرسة بتقول إنها بتدّي 4.5 مليون دولار مساعدات لـ122 طالبة.",
+            "en": "Boarding is $77,100 for 2026-27. The school says it awards $4.5 million in aid to 122 students."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "امتحان قياسي مطلوب. واللي الإنجليزي مش لغتهم الأولى بيعملوا إنترفيو Vericant كمان.",
+            "en": "A standardized test is required, and non-native English speakers also do a Vericant interview."
+          }
+        },
+        {
+          "label": {
+            "ar": "المطلوب",
+            "en": "What you need"
+          },
+          "text": {
+            "ar": "ولي أمر في أمريكا يقدر يستلم الطالبة في 24 ساعة، وتأمين صحي، وخط تليفون أمريكي، والرسوم الدولية 2,000 دولار.",
+            "en": "A US-based guardian who can collect the student within 24 hours, health insurance, a US phone plan, and the $2,000 international fee."
+          }
+        },
+        {
+          "label": {
+            "ar": "الشروط",
+            "en": "Eligibility"
+          },
+          "text": {
+            "ar": "مدرسة بنات. الصفوف المتاحة مش منشورة على الصفحات اللي اتقرت، فلازم تسألوهم عن دخول الصف 10.",
+            "en": "A girls' school. Which grades it admits isn't stated on the pages read, so grade 10 entry has to be asked."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-15",
+        "name": {
+          "ar": "Madeira",
+          "en": "Madeira"
+        },
+        "text": {
+          "ar": "15 يناير 2027",
+          "en": "15 January 2027"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        }
+      }
+    },
+    {
+      "number": 26,
+      "slug": "emma-willard",
+      "name": {
+        "ar": "Emma Willard School (بنات)",
+        "en": "Emma Willard School (girls)"
+      },
+      "url": "https://www.emmawillard.org/admissions/application-process",
+      "status": "open",
+      "eligibility": {},
+      "money": {
+        "ar": "منح على حسب الحاجة بس، ومفيش منح merit. والدوليين مؤهلين بس لازم يملاوا استمارة المساعدات الدولية مع طلب Clarity.",
+        "en": "Need-based grants only, with no merit awards. International students are eligible but must complete the international student financial aid profile with their Clarity application."
+      },
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "fees",
+        "paid-test"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://www.emmawillard.org/admissions/application-process",
+            "en": "https://www.emmawillard.org/admissions/application-process"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "15 يناير 2027 للمتقدمين الدوليين، والمساعدات 1 فبراير 2027، والقرارات 10 مارس.",
+            "en": "15 January 2027 for international applicants, financial aid 1 February 2027, decisions 10 March."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "منح على حسب الحاجة بس، ومفيش منح merit، ومفيش رسوم تقديم منشورة على الصفحات اللي اتقرت.",
+            "en": "Need-based grants only, no merit awards, and no application fee is published on the pages read."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "من صفحة المساعدات: \"Are international students eligible to receive financial aid? Yes.\" والمدرسة بتقول \"We seek to meet each family's demonstrated need as closely as we can\". وفيه برنامج Davis Scholars للطالبات الدوليات: لحد خمس منح بوردينج على حسب الحاجة، والدعم بيكمل في سنين الكلية لو التحقت بجامعة أمريكية معتمدة مدتها أربع سنين.",
+            "en": "From the aid page: \"Are international students eligible to receive financial aid? Yes.\" The school says \"We seek to meet each family's demonstrated need as closely as we can\". The Davis Scholars program for international students grants up to five need-based boarding scholarships, and support continues through college if the student attends an accredited four-year US institution."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "الامتحان القياسي اختياري لكل المتقدمين، والدوليين لازم إمتحان إنجليزي: TOEFL iBT أو Duolingo.",
+            "en": "The standardized test is optional for all applicants; international applicants need an English test, TOEFL iBT or Duolingo."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإنترفيو",
+            "en": "Interview"
+          },
+          "text": {
+            "ar": "الإنترفيو أونلاين، عن طريق Vericant وZoom.",
+            "en": "Interviews are online, through Vericant and Zoom."
+          }
+        },
+        {
+          "label": {
+            "ar": "الشروط",
+            "en": "Eligibility"
+          },
+          "text": {
+            "ar": "مدرسة بنات. الصفوف المتاحة مش منشورة على الصفحات اللي اتقرت.",
+            "en": "A girls' school. Which grades it admits isn't stated on the pages read."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-15",
+        "name": {
+          "ar": "Emma Willard",
+          "en": "Emma Willard"
+        },
+        "text": {
+          "ar": "15 يناير 2027 للتقديم، 1 فبراير للمساعدات",
+          "en": "15 January 2027 application, 1 February aid"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        }
+      }
+    },
+    {
+      "number": 27,
+      "slug": "cate",
+      "name": {
+        "ar": "Cate School",
+        "en": "Cate School"
+      },
+      "url": "https://www.cate.org/admission/apply/",
+      "status": "open",
+      "eligibility": {
+        "entryGrades": [
+          9,
+          10,
+          11
+        ]
+      },
+      "money": {
+        "ar": "منحة على حسب الحاجة بس، من غير منح merit، والمنحة ممكن توصل 100% من المصاريف اللي شاملة السكن والأكل، بس التمويل المتاح للدوليين محدود.",
+        "en": "Need-based aid only, with no merit scholarships. An award can cover up to 100% of tuition, which includes room and board, but funding for international families is limited."
+      },
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "fees",
+        "paid-test"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://www.cate.org/admission/apply/",
+            "en": "https://www.cate.org/admission/apply/"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "15 يناير 2027 للتقديم، والمساعدات 1 فبراير 2027، والقرارات 10 مارس، والرد 10 أبريل.",
+            "en": "15 January 2027 application, financial aid 1 February 2027, decisions 10 March, reply 10 April."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "مساعدات على حسب الحاجة بس، من غير منح merit، والمنحة ممكن توصل 100% من المصاريف.",
+            "en": "Need-based aid only, no merit scholarships, and an award can cover up to 100% of tuition."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "من صفحة المساعدات: \"Cate School's financial assistance awards can cover up to 100% of tuition, and tuition includes room, board, and meals. Awards are based on each family's demonstrated financial need, regardless of citizenship.\" وفي نفس الصفحة: \"We offer need-based financial assistance for international families and not scholarships. There is limited funding available.\"",
+            "en": "From the aid page: \"Cate School's financial assistance awards can cover up to 100% of tuition, and tuition includes room, board, and meals. Awards are based on each family's demonstrated financial need, regardless of citizenship.\" The same page says: \"We offer need-based financial assistance for international families and not scholarships. There is limited funding available.\""
+          }
+        },
+        {
+          "label": {
+            "ar": "الإمتحانات",
+            "en": "Tests"
+          },
+          "text": {
+            "ar": "SSAT أو ISEE للصفين 9 و10، والإمتحان لازم يكون بين 15 يناير 2026 و15 يناير 2027، والطلبة المنافسين عادةً في الـ80th percentile.",
+            "en": "SSAT or ISEE for grade 9 and grade 10 applicants, taken between 15 January 2026 and 15 January 2027; competitive students usually score around the 80th percentile."
+          }
+        },
+        {
+          "label": {
+            "ar": "الإنترفيو",
+            "en": "Interview"
+          },
+          "text": {
+            "ar": "الإنترفيو مطلوب لكل المتقدمين.",
+            "en": "An admission interview is required for all applicants."
+          }
+        },
+        {
+          "label": {
+            "ar": "المطلوب",
+            "en": "What you need"
+          },
+          "text": {
+            "ar": "المتقدمين الدوليين بيملوا International Student Form مع طلب المساعدات على Clarity.",
+            "en": "International applicants complete an International Student Form along with the Clarity financial aid application."
+          }
+        },
+        {
+          "label": {
+            "ar": "الشروط",
+            "en": "Eligibility"
+          },
+          "text": {
+            "ar": "بتقبل متقدمين للصفوف 9 و10 و11، فدخول الصف 10 متاح.",
+            "en": "It accepts 9th, 10th and 11th grade applicants, so grade 10 entry is open."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2027-01-15",
+        "name": {
+          "ar": "Cate",
+          "en": "Cate"
+        },
+        "text": {
+          "ar": "15 يناير 2027 للتقديم، 1 فبراير للمساعدات",
+          "en": "15 January 2027 application, 1 February aid"
+        },
+        "status": {
+          "ar": "مفتوح",
+          "en": "Open"
+        }
+      }
+    },
+    {
+      "number": 28,
+      "slug": "flex-global",
+      "name": {
+        "ar": "FLEX Global (وزارة الخارجية الأمريكية، عن طريق AFS مصر)",
+        "en": "FLEX Global (US Department of State, through AFS Egypt)"
+      },
+      "url": "https://egypt.afs.org/flexglobal/",
+      "status": "closed",
+      "eligibility": {
+        "birthFrom": "2010-08-15",
+        "birthTo": "2012-08-15",
+        "currentGrades": [
+          9,
+          10,
+          11
+        ]
+      },
+      "money": {
+        "ar": "منحة كاملة: رسوم البرنامج والتحضير والتوجيه والسكن مع أسرة مضيفة والمدرسة والتأمين الصحي ومصروف أثناء البرنامج وتذكرة السفر والفيزا. اللي مش مغطى: جواز السفر والفحوصات الطبية.",
+        "en": "Fully funded: the program fee, preparation, orientations, the host family, school and medical insurance, spending money during the program, the flight and visa fees. Not covered: the passport and medical checks."
+      },
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "free"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://egypt.afs.org/flexglobal/",
+            "en": "https://egypt.afs.org/flexglobal/"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "الدورة اللي فاتت قفلت 31 أكتوبر 2026 الساعة 5 مساءً. الدورة الجاية بتتعلن على صفحة البرنامج وقائمة منح AFS مصر، ومفيش موعد منشور لفتحها.",
+            "en": "The last cycle closed on 31 October 2026 at 5 pm. The next one is announced on the program page and the AFS Egypt scholarship list, and no opening date is published."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "منحة كاملة، مفيش رسوم على الطالب.",
+            "en": "Fully funded. There is no fee for the student."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "قائمة منح AFS مصر بتقول إن البرنامج بيغطي: رسوم البرنامج، ومصاريف التحضير، والتوجيه، والسكن مع أسرة، والمدرسة، والتأمين الصحي، والمصروف أثناء البرنامج، وتذكرة السفر، ورسوم الفيزا.",
+            "en": "The AFS Egypt scholarship list says the program covers: the program fee, preparation expenses, orientations, staying with a host family, attending school, medical insurance, pocket money while on the program, the travelling ticket and visa fees."
+          }
+        },
+        {
+          "label": {
+            "ar": "الشروط",
+            "en": "Eligibility"
+          },
+          "text": {
+            "ar": "جنسية مصرية، والطالب لازم يكون مسجل في صف 9 أو 10 أو 11 في سنة 2026/2027، ومولود بين 15 أغسطس 2010 و15 أغسطس 2012، وجايبه 80% أو أكتر في 2024/2025 و2025/2026، ومفيش تقديم على هجرة للطالب أو أهله.",
+            "en": "Egyptian nationality; enrolled in grade 9, 10 or 11 in 2026/2027; born between 15 August 2010 and 15 August 2012; grades of 80% or higher in 2024/2025 and 2025/2026; and no immigration application by the student or their parents."
+          }
+        },
+        {
+          "label": {
+            "ar": "ملاحظة",
+            "en": "Note"
+          },
+          "text": {
+            "ar": "الدورة اللي الوصف ده بيخصها هي 2027-28، وهي مقفولة. الشرط بيرجع لصفحة البرنامج، والسن بيتحرك مع كل دورة.",
+            "en": "The cycle these rules describe is 2027-28, and it is closed. The conditions come from the program page, and the age window moves with each cycle."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2026-10-31",
+        "name": {
+          "ar": "FLEX Global",
+          "en": "FLEX Global"
+        },
+        "text": {
+          "ar": "31 أكتوبر 2026، 5 مساءً. الدورة مقفولة.",
+          "en": "31 October 2026, 5 pm. This cycle is closed."
+        },
+        "status": {
+          "ar": "مقفول",
+          "en": "Closed"
+        }
+      }
+    },
+    {
+      "number": 29,
+      "slug": "yes-egypt",
+      "name": {
+        "ar": "YES Egypt (Kennedy-Lugar، وزارة الخارجية الأمريكية، عن طريق AFS مصر)",
+        "en": "YES Egypt (Kennedy-Lugar, US Department of State, through AFS Egypt)"
+      },
+      "url": "https://www.yesprograms.org/countries/egypt",
+      "status": "closed",
+      "eligibility": {
+        "birthFrom": "2009-01-01",
+        "birthTo": "2012-01-01",
+        "currentGrades": [
+          10,
+          11,
+          12
+        ]
+      },
+      "money": {
+        "ar": "منحة كاملة: تذاكر الطيران ذهاب وعودة، والتوجيه قبل السفر، والسكن مع أسرة أمريكية، ومصروف شهري بسيط، والتأمين الصحي، وتكاليف أنشطة البرنامج. مش مغطى: جواز السفر والفحوصات والتطعيمات والمصروف الشخصي.",
+        "en": "Fully funded: round-trip airfare, the pre-departure orientation, placement with a US host family, a modest monthly stipend, health insurance, and program activities and materials. Not covered: the passport, medical exams and immunizations, and personal spending money."
+      },
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "free"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://www.yesprograms.org/countries/egypt",
+            "en": "https://www.yesprograms.org/countries/egypt"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "دورة ربيع 2027 قفلت 15 سبتمبر 2026. الدورة الجاية بتتعلن على صفحة YES وقائمة منح AFS مصر، ومفيش موعد منشور لفتحها.",
+            "en": "The spring 2027 round closed on 15 September 2026. The next one is announced on the YES page and the AFS Egypt scholarship list, and no opening date is published."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "منحة كاملة، مفيش رسوم على الطالب.",
+            "en": "Fully funded. There is no fee for the student."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "المساعدات",
+            "en": "Financial aid"
+          },
+          "text": {
+            "ar": "صفحة البرنامج بتقول إنه بيغطي تذاكر الطيران من بلدك للولايات المتحدة والعودة، وتكلفة التوجيه قبل السفر، والسكن مع أسرة أمريكية، ومصروف شهري بسيط، والتأمين الصحي، وتكاليف أنشطة البرنامج.",
+            "en": "The program page says it covers round-trip airfare from your home country to the United States, the pre-departure orientation, placement with a US host family, a modest monthly stipend, health insurance, and the cost of program activities and materials."
+          }
+        },
+        {
+          "label": {
+            "ar": "الشروط",
+            "en": "Eligibility"
+          },
+          "text": {
+            "ar": "لازم تكون مسجل في مدرسة ثانوية وقت التقديم، ومولود بين 1 يناير 2009 و1 يناير 2012، وجايب تقدير B أو أحسن من غير مواد راسبة، وبتوفر شروط فيزا J-1. **الإعدادي مش ثانوي**، فالطالب في إعدادي مش مؤهل للدورة دي، وبيبقى مؤهل لما يدخل أولى ثانوي.",
+            "en": "You have to be enrolled in a secondary school when you apply, born between 1 January 2009 and 1 January 2012, hold the equivalent of a B average with no failing grades, and meet US J-1 visa requirements. **Preparatory school is not secondary school**, so a prep student isn't eligible for this cycle and becomes eligible in first secondary."
+          }
+        },
+        {
+          "label": {
+            "ar": "ملاحظة",
+            "en": "Note"
+          },
+          "text": {
+            "ar": "الدورة اللي الوصف ده بيخصها هي ربيع 2027، وهي مقفولة.",
+            "en": "The cycle these rules describe is spring 2027, and it is closed."
+          }
+        }
+      ],
+      "calendar": {
+        "date": "2026-09-15",
+        "name": {
+          "ar": "YES Egypt",
+          "en": "YES Egypt"
+        },
+        "text": {
+          "ar": "15 سبتمبر 2026. الدورة مقفولة.",
+          "en": "15 September 2026. This cycle is closed."
+        },
+        "status": {
+          "ar": "مقفول",
+          "en": "Closed"
+        }
+      }
+    },
+    {
+      "number": 30,
+      "slug": "techgirls",
+      "name": {
+        "ar": "TechGirls (وزارة الخارجية الأمريكية)",
+        "en": "TechGirls (US Department of State)"
+      },
+      "url": "https://techgirlsglobal.org/apply/eligibility-and-application-2/",
+      "status": "closed",
+      "eligibility": {},
+      "money": {
+        "ar": "برنامج تبادل تابع لوزارة الخارجية الأمريكية. الصفحات اللي اتقرت مش بتفصّل إيه المغطى وإيه لأ، فاسألوهم قبل ما تخططوا لأي تكلفة.",
+        "en": "A US Department of State exchange program. The pages read don't spell out what is covered and what isn't, so ask them before planning for any cost."
+      },
+      "countries": [
+        "us"
+      ],
+      "costs": [
+        "free"
+      ],
+      "fields": [
+        {
+          "label": {
+            "ar": "لينك التقديم",
+            "en": "Application link"
+          },
+          "text": {
+            "ar": "https://techgirlsglobal.org/apply/eligibility-and-application-2/",
+            "en": "https://techgirlsglobal.org/apply/eligibility-and-application-2/"
+          }
+        },
+        {
+          "label": {
+            "ar": "الديدلاين",
+            "en": "Deadline"
+          },
+          "text": {
+            "ar": "دورة 2026 قفلت، ودورة 2027 ما كانتش فتحت وقت البحث، ومفيش موعد منشور للدورة الجاية. الصفحة اللي بتتعلن عليها هي نفس صفحة الشروط والتقديم.",
+            "en": "The 2026 application closed, the 2027 cycle had not opened when this was read, and no date is published for the next one. It is announced on the same eligibility and application page."
+          }
+        },
+        {
+          "label": {
+            "ar": "الفلوس في سطر",
+            "en": "Cost at a glance"
+          },
+          "text": {
+            "ar": "مفيش رسوم تقديم منشورة. والبرنامج مش ناشر قائمة بالتغطية على الصفحات اللي اتقرت.",
+            "en": "No application fee is published, and the program doesn't publish a list of what it covers on the pages read."
+          }
+        },
+        {
+          "label": {
+            "ar": "البلد",
+            "en": "Country"
+          },
+          "text": {
+            "ar": "أمريكا.",
+            "en": "United States."
+          }
+        },
+        {
+          "label": {
+            "ar": "الشروط",
+            "en": "Eligibility"
+          },
+          "text": {
+            "ar": "الدورة اللي قفلت (2026) كانت بتطلب: السن بين 15 و17 في بداية التبادل، والميلاد بين 12 يوليو 2008 و11 يوليو 2011، ومهارة متقدمة واهتمام جدي بالعلوم والتكنولوجيا والهندسة والرياضيات، وإنجليزي متوسط متقدم على الأقل، والالتزام بترم دراسي إضافي واحد على الأقل في الثانوي بعد الرجوع، ومشروع مجتمعي. السن بيتحرك كل دورة، فالميلاد لازم يتأكد على صفحة دورة 2027 لما تفتح.",
+            "en": "The cycle that closed (2026) asked for: aged 15 to 17 at the start of the exchange, born between 12 July 2008 and 11 July 2011, demonstrated advanced skills and a serious interest in STEM, at least advanced intermediate English, a commitment to at least one more semester of secondary school after returning, and a community project. The age window moves every cycle, so check it on the 2027 page when it opens."
+          }
+        },
+        {
+          "label": {
+            "ar": "ملاحظة",
+            "en": "Note"
+          },
+          "text": {
+            "ar": "الأسئلة المقالية لازم تكون من كتابة المتقدم نفسه: الصفحة بتقول إن كل الإجابات لازم تكون شغل أصلي من غير مساعدة ذكاء اصطناعي.",
+            "en": "The essays have to be the applicant's own work: the page says every answer must be original, without AI help."
+          }
+        }
+      ],
+      "calendar": {
+        "date": null,
+        "name": {
+          "ar": "TechGirls",
+          "en": "TechGirls"
+        },
+        "text": {
+          "ar": "دورة 2026 قفلت. مفيش موعد منشور للدورة الجاية.",
+          "en": "The 2026 cycle is closed. No date is published for the next one."
+        },
+        "status": {
+          "ar": "مقفول",
+          "en": "Closed"
+        }
+      }
     }
-  ]
+  ],
+  "startHere": {
+    "title": {
+      "ar": "ابدأ من هنا",
+      "en": "Start here"
+    },
+    "kicker": {
+      "ar": "من الصفر للتقديم",
+      "en": "Zero to submitted"
+    },
+    "intro": {
+      "ar": "الصفحة دي مسار مرتب: اللي تجمعوه، اللي تطلبوه، اللي تمتحنوه، اللي تبعته، وإزاي تقرأوا الديدلاين. كل معلومة مربوطة بمصدرها الرسمي زي باقي الموقع، والبحث بتاريخ 25 ديسمبر 2026.",
+      "en": "This page is the path in order: what to collect, what to ask for, what to sit, what to send, and how to read a deadline. Every claim is tied to its official source the way the rest of the site is, and the research is dated 25 December 2026."
+    },
+    "sections": [
+      {
+        "id": "documents",
+        "heading": {
+          "ar": "الوثائق",
+          "en": "Documents"
+        },
+        "body": {
+          "ar": "الوثائق اللي بتتكرر في كل طلب، واللي بيتغير من مدرسة للتانية هو مين بيبعتها وإمتى.\n\n- **الترانسكريبت (تقارير الدرجات).** في معظم المدارس المدرسة هي اللي بتبعته، مش الطالب. Exeter بتقول صريح إنها مش بتقبل ترانسكريبت ولا توصية يبعتهم المتقدم نفسه: {{exeter}} وHotchkiss بتطلب إن المدرسة تبعته والملف أقل من 1 ميجا: {{hotchkiss}}\n- **الترجمة.** Lawrenceville بتطلب من المتقدمين الدوليين ترجمة تقارير الدرجات للإنجليزي: {{lawrenceville}}\n- **نتايج الإمتحانات.** بتتبعت من شركة الإمتحان للمدرسة مباشرة، مش من الطالب: {{exeter}}\n- **التوصيات.** المدرس هو اللي بيبعتها، والتفاصيل في القسم اللي بعده.\n- **الإنترفيو.** مش كل المدارس بتطلبه: NMH بيقول مطلوب {{northfield-mount-hermon}} وWebb كان معاد حجز الإنترفيو فيه 18 ديسمبر وعدّى {{webb}}\n- **رسوم التقديم.** بتختلف من مدرسة للتانية، وبعضها فيه إعفاء، والرسالة الأولى تحت بتسأل عنه.\n\n**لو ورقة ناقصة:** أول حاجة اطلبوا نسخة رسمية من المدرسة نفسها. لو مش موجودة، اسألوا مكتب القبول قبل ما تملوا الفورم، وقولوا له بالظبط إيه الناقص. مفيش قاعدة منشورة بتقول إيه اللي القبول بيقبله بدل الورقة الناقصة، فالرد منهم هو اللي بيحدد. ولو درجات الترم لسه مش نازلة، Choate بتقول لازم يكون فيه سجل لأداء السنة الدراسية دي قبل 1 فبراير: {{choate}}",
+          "en": "The documents that come up in every application. What changes from school to school is who sends each one, and when.\n\n- **Transcripts (grade reports).** At most schools the school sends them, not the applicant. Exeter says plainly that it won't accept a transcript or recommendation sent by the applicant: {{exeter}} Hotchkiss asks the school to send it, under 1 MB: {{hotchkiss}}\n- **Translation.** Lawrenceville asks international applicants to translate their grade reports into English: {{lawrenceville}}\n- **Test scores.** The testing company sends them to the school directly, not the applicant: {{exeter}}\n- **Recommendations.** The teacher sends them. That's the next section.\n- **Interview.** Not every school asks for one: NMH says the interview is required {{northfield-mount-hermon}} and Webb's interview booking deadline was 18 December and has passed {{webb}}\n- **Application fee.** It differs by school, some offer a waiver, and the first message below asks about it.\n\n**When something is missing:** first ask your school for an official copy. If there isn't one, ask the admissions office before you submit the form, and say exactly what is missing. No published rule says what admissions will accept in place of a missing document, so their answer is what settles it. And if this term's grades aren't out yet, Choate says there still has to be a record of this year's performance before 1 February: {{choate}}"
+        }
+      },
+      {
+        "id": "recommendations",
+        "heading": {
+          "ar": "التوصيات",
+          "en": "Recommendations"
+        },
+        "body": {
+          "ar": "**مين تسألوا:** المدارس بتحدد المدرسين بنفسها. Choate بتطلب مدرس الإنجليزي والرياضيات الحاليين، والطريقة الوحيدة اللي بتقولها لو مش قادرين هي إيميل على admission@choate.edu. Hotchkiss بتطلب مدرس إنجليزي ومدرس رياضيات، من السنة دي أو اللي فاتت. Andover بتطلب أربع توصيات: المدير أو الكاونسلور، ومدرس الإنجليزي الحالي، ومدرس الرياضيات الحالي، وتوصية شخصية من شخص كبير مش مدرس، وكلهم بيروحوا من Gateway مش منك: {{andover}}\n\n**إزاي بتتبعت:** المدرس بيعمل حساب بنفسه على Gateway من زرار Recommender Registration، أو بيبعت من إيميل المدرسة. Exeter بتقول صريح إنها مش بتقبل توصية يبعتهم المتقدم نفسه: {{exeter}}\n\n**قبل ما تطلبوا:** اسألوا المدرس السؤال المباشر: «ممكن تبعتوها من الإيميل بتاعكم؟» قبل ما تطلبوا منه يكتب حاجة أصلًا.\n\n**إمتى:** بدري. St. Andrew's بتقول التوصيات والترانسكريبت بين 1 ديسمبر و31 يناير: {{st-andrews}} اطلبوا قبل الديدلاين بشهر على الأقل.\n\n**حالة مختلفة:** Camp Rising Sun مش بيطلب توصية بالطريقة دي: بتحطوا اسم الشخص وإيميله في خانة Candidate Reference، والكامب هي اللي بتبعتله الطلب مش إنت. وبيقولوا إن الإرسال ممكن قبل ما التوصية توصل، بس الأفضل تستنوا، لأن المرجع مش بيتغير بعد الإرسال: {{camp-rising-sun}}",
+          "en": "**Who to ask:** the schools name the teachers themselves. Choate asks for your current English and maths teachers, and the only alternative it gives if they can't send it is emailing admission@choate.edu. Hotchkiss asks for an English teacher and a maths teacher, from this year or last year. Andover asks for four: your principal or counsellor, your current English teacher, your current maths teacher, and a personal recommendation from an adult who isn't a teacher, and all of them go through Gateway, not through you: {{andover}}\n\n**How it gets sent:** the teacher creates their own Gateway account from the Recommender Registration button, or sends from a school email address. Exeter says plainly it won't accept a recommendation sent by the applicant: {{exeter}}\n\n**Before you ask:** ask the teacher the direct question, \"Can you send it from your own email?\", before asking them to write anything.\n\n**When:** early. St. Andrew's says recommendations and transcripts are due between 1 December and 31 January: {{st-andrews}} Ask at least a month before the deadline.\n\n**A different case:** Camp Rising Sun doesn't ask for a recommendation this way. You put the person's name and email in the Candidate Reference field, and the camp sends them the request, not you. You can submit before it arrives, but they suggest waiting, because the referee can't be changed after you submit: {{camp-rising-sun}}"
+        }
+      },
+      {
+        "id": "english",
+        "heading": {
+          "ar": "امتحان الإنجليزي",
+          "en": "The English test"
+        },
+        "body": {
+          "ar": "**الخيارات، وإيه اللي بيتعمل من البيت:**\n\n- **Duolingo English Test:** من البيت، ساعة واحدة، والنتيجة في يومين. https://englishtest.duolingo.com\n- **TOEFL iBT:** مركز امتحان أو Home Edition من البيت. ETS بتقول إن الـHome Edition متاح في كل الدول اللي في قائمتها، ومصر في القائمة. https://www.ets.org/toefl/test-takers/ibt/about/testing-options.html\n- **IELTS:** British Council بتقدمه في 10 أماكن في مصر. https://www.britishcouncil.org.eg/en/exam/ielts\n- **SSAT:** تلات صيغ: ورقي، أو على الكمبيوتر في مركز Prometric، أو SSAT at Home. الـat Home متاح بس للي موجود في أمريكا أو كندا يوم الإمتحان، فمن مصر الطريق مركز. https://www.admission.org/assessments/ssat/home\n- **ISEE:** مراكز امتحان، وفيه كمان ISEE at Home بيتحجز من موقع ERB. https://iseeonline.erblearn.org\n\n**مين بيطلب إيه:** مش كل المدارس بتطلب نفس الحاجة. Milton بتقول مفيش امتحان قياسي مطلوب، وWebb عندها سياسة test-blind للـSSAT والـISEE، وExeter بتطلب SSAT أو ISEE لتاسعة والإنجليزي منصوح بيه مش مطلوب. Hotchkiss بتطلب TOEFL 100 كحد أدنى منشور، وChoate بتقول 100 TOEFL و7 IELTS و130 Duolingo كتوجيه. التفاصيل لكل مدرسة في صفحتها.\n\n**إمتى:** الإمتحان مش حاجة تتحجز في آخر أسبوع. Exeter بتقول لازم يكون متعمل خلال سنة من الديدلاين، وDeerfield بتقول بين يناير 2026 ويناير 2027: {{deerfield}} راجعوا صفحة الفرصة قبل الحجز.",
+          "en": "**The options, and what can be taken from home:**\n\n- **Duolingo English Test:** from home, one hour, results in two days. https://englishtest.duolingo.com\n- **TOEFL iBT:** a test centre or the Home Edition from home. ETS says the Home Edition is available in every country on its list, and Egypt is on the list. https://www.ets.org/toefl/test-takers/ibt/about/testing-options.html\n- **IELTS:** the British Council runs it in 10 locations across Egypt. https://www.britishcouncil.org.eg/en/exam/ielts\n- **SSAT:** three formats, paper, on computer at a Prometric centre, or SSAT at Home. At Home is only for students physically in the US or Canada on test day, so from Egypt the route is a test centre. https://www.admission.org/assessments/ssat/home\n- **ISEE:** test centres, and there is also an ISEE at Home booked through ERB. https://iseeonline.erblearn.org\n\n**Who asks for what:** schools don't ask for the same thing. Milton says no standard admissions test is required, Webb is test-blind for the SSAT and ISEE, and Exeter requires SSAT or ISEE for Grade 9 with English strongly recommended rather than required. Hotchkiss publishes a TOEFL 100 minimum, and Choate gives TOEFL 100, IELTS 7 and Duolingo 130 as guidance. Each school's page has its own details.\n\n**When:** a test is not something to book in the last week. Exeter says it has to be taken within a year of the deadline, and Deerfield says between January 2026 and January 2027: {{deerfield}} Check the opportunity's page before booking."
+        }
+      },
+      {
+        "id": "messages",
+        "heading": {
+          "ar": "الرسائل الجاهزة",
+          "en": "Ready-to-send messages"
+        },
+        "body": {
+          "ar": "الرسائل تحت بالإنجليزي، لأن دي اللغة اللي بتتبعت بيها. غيّروا اللي بين الأقواس المربعة، وشيلوا أي سطر مش مناسب، وابعتوا من إيميل باسمكم الكامل. الثلاث رسائل دول لأكتر تلات حاجات بتوقف الناس: إعفاء الرسوم، وتوصية من مدرس، وسنة درجات ناقصة.",
+          "en": "The messages below are in English, because that is the language they get sent in. Replace what's in square brackets, delete any line that doesn't fit, and send from an email address with your full name on it. These three cover what stops people most often: a fee waiver, a teacher recommendation, and a missing year of grades."
+        },
+        "templates": [
+          {
+            "when": {
+              "ar": "لما رسوم التقديم تكون مشكلة، أو المدرسة ناشرة إن فيه إعفاء بس مش شارحة الخطوات.",
+              "en": "When the application fee is a problem, or the school says a waiver exists but doesn't explain the steps."
+            },
+            "body": "Subject: Application fee waiver request — [Full name]\n\nDear Admissions Office,\n\nMy name is [Full name] and I am applying to [School] for [grade] entry in [year]. I am a student at [school] in [city], Egypt.\n\nI would like to ask about an application fee waiver. The fee for international applicants is [amount]. I am also applying for financial aid, and paying this fee in US dollars from Egypt is difficult for my family.\n\nCould you tell me whether a waiver is available to international applicants, and what I should send in order to request one?\n\nThank you for your time.\n\nSincerely,\n[Full name]\n[Email address]"
+          },
+          {
+            "when": {
+              "ar": "قبل ما تطلبوا من المدرس يكتب حاجة، عشان تعرفوا هو موافق يبعتها بنفسه ولا لأ.",
+              "en": "Before asking a teacher to write anything, so you know whether they can send it themselves."
+            },
+            "body": "Subject: Request for a teacher recommendation — [Full name]\n\nDear [Teacher's name],\n\nI hope you are well. I am applying to [school name] for entry in [year], and the application asks for a recommendation from my [subject] teacher.\n\nWould you be willing to write one for me? The school emails you the form once I add your name to my application, and you submit it yourself. I never see it.\n\nIf it helps, here are two things from your class I keep coming back to: [one or two specific things, a project, a competition, or how your work changed during the year].\n\nThe recommendation is due on [date]. If you are not able to do it, please tell me in time so I can ask someone else.\n\nThank you,\n[Full name]"
+          },
+          {
+            "when": {
+              "ar": "لما سنة من سنين الإعدادي مش موجودة، أو المدرسة مش بتطلع تقارير رسمية لسنة قديمة.",
+              "en": "When a preparatory year's records are missing, or the school doesn't issue official reports for an old year."
+            },
+            "body": "Subject: Missing school records — [Full name], applying for [grade] entry\n\nDear Admissions Office,\n\nMy name is [Full name] and I am applying to [School] for [grade] entry in [year].\n\nMy school records for [year] are incomplete: [say exactly what is missing, for example, my school does not keep reports from that year, or the file was lost when I changed schools]. What I can send is [what you do have, for example, a letter from the school, a report card, or an exam result].\n\nCould you tell me how you would like me to handle this, and whether there is anything I should send in place of the missing report?\n\nThank you,\n[Full name]\n[Email address]"
+          }
+        ]
+      },
+      {
+        "id": "deadlines",
+        "heading": {
+          "ar": "الديدلاين",
+          "en": "Deadlines"
+        },
+        "body": {
+          "ar": "**إزاي تقرأوا صفحة الديدلاينز:** كل فرصة ليها تاريخ وحالة وعدّ. الحالة وقت البحث مكتوبة زي ما الجهة نشرتها، والعدّ بيتحسب على جهازكم من التاريخ، فلو التاريخ عدّى الحالة بتتحول لـ«مقفول» لوحدها.\n\n**الساعة ومنطقتها الزمنية بتفرق:** Camp Rising Sun ديدلاينه 31 ديسمبر 11:59 مساءً بتوقيت نيويورك، وده حوالي 7 الصبح 1 يناير في القاهرة. ALA 15 يناير الساعة 5 مساءً على البوابة. UWC كان 19 نوفمبر 11 مساءً بتوقيت القاهرة. ولو الساعة مش منشورة، العدّ بيمشي بأيام التقويم، والساعة الحقيقية على موقع الجهة.\n\n**المساعدات ممكن تكون بعد التقديم:** Milton التقديم 15 يناير والمساعدات 31 يناير، وThacher المساعدات 15 فبراير، وBlair 1 فبراير. متخلطوش بينهم.\n\n**آخر أسبوعين:**\n\n- اختاروا فرصتين أو تلاتة، مش كل اللي في القائمة. الطلب الكامل بياخد وقت.\n- اتأكدوا إن التوصيات اتبعتت فعلًا، مش إنكم طلبتوها بس.\n- لو محتاجين إعفاء رسوم، اطلبوه قبل الديدلاين بيومين، مش في نفس اليوم.\n- اكتبوا إجاباتكم بنفسكم. Camp Rising Sun بتقول إنها مش بتعمل إنترفيو للمتقدمين اللي كتابتهم شكلها مولّدة بالذكاء الاصطناعي.\n- ابعتوا بدري في اليوم، وسيبوا وقت للإنترنت وللدفع.\n- بعد الإرسال، خدوا سكرين شوت للتأكيد، وراجعوا إن كل المستندات ظاهرة في البوابة.",
+          "en": "**How to read the deadlines page:** every opportunity has a date, a status and a countdown. The status as researched is written the way the institution published it, and the countdown is worked out on your device from the date, so a date that has passed turns the status to Closed on its own.\n\n**The time and its time zone matter:** Camp Rising Sun's deadline is 31 December at 11:59 pm New York time, which is about 7 am on 1 January in Cairo. ALA is 15 January at 5 pm on the portal. UWC was 19 November at 11 pm Cairo time. Where no cutoff time is published, the countdown counts calendar days, and the real cutoff is on the institution's own site.\n\n**Aid can be due after the application:** Milton's application is 15 January and its aid is 31 January, Thacher's aid is 15 February, and Blair's is 1 February. Don't mix them up.\n\n**The last two weeks:**\n\n- Pick two or three opportunities, not everything on the list. A complete application takes time.\n- Confirm the recommendations were actually sent, not just requested.\n- If you need a fee waiver, ask two days before the deadline, not on the day.\n- Write your answers yourself. Camp Rising Sun says it won't interview applicants whose writing looks AI-generated.\n- Send early in the day, and leave time for the internet and for the payment.\n- After you submit, take a screenshot of the confirmation and check that every document shows in the portal."
+        }
+      },
+      {
+        "id": "plan",
+        "heading": {
+          "ar": "الخطة بالمقلوب",
+          "en": "The plan, backwards"
+        },
+        "body": {
+          "ar": "الخطة دي مقترحة من الموقع، مش شرط من أي مدرسة. اللي مكتوب جنبه اسم مدرسة هو كلام منشور منها، والباقي تنظيم وقت مننا. الطريقة إنكم تعدّوا من الديدلاين للورا: لو الديدلاين 15 يناير، يبقى إيه اللي لازم يكون خلص في كل شهر قبله.\n\n- **قبل الديدلاين بـ6 شهور:** تختاروا 3 إلى 5 فرص وتقروا صفحة كل واحدة، وتحددوا امتحان الإنجليزي وتحجزوه، وتبدأوا تسألوا المدرسين عن التوصيات.\n- **قبل الديدلاين بـ4 شهور:** تمتحنوا الإنجليزي، وتحجزوا SSAT أو ISEE لو المدرسة بتطلبه، وتطلبوا الترانسكريبت وتترجموه لو مطلوب.\n- **قبل الديدلاين بـ3 شهور:** تكتبوا المقالات بنفسكم، وتحجزوا الإنترفيو (Cate بتقول الإنترفيو مطلوب لكل المتقدمين)، وتسألوا عن إعفاء الرسوم لو محتاجين.\n- **قبل الديدلاين بشهرين:** تخلصوا طلب المساعدات على Clarity أو SSS، وتتابعوا التوصيات. St. Andrew's بتقول التوصيات والترانسكريبت بين 1 ديسمبر و31 يناير. وMadeira المساعدات عندها نفس يوم التقديم 15 يناير، وEmma Willard وCate المساعدات 1 فبراير.\n- **الشهر الأخير:** تتأكدوا إن كل حاجة وصلت: التوصيات والترانسكريبت والنتايج، وتراجعوا بوابة التقديم كل أسبوع. Exeter بتقول الإمتحان لازم يكون متعمل خلال سنة من الديدلاين.\n- **آخر أسبوعين:** تبعتوا بدري مش آخر يوم. Choate بتقول لو درجات الترم لسه مش نازلة، لازم يكون فيه سجل لأداء السنة الدراسية دي قبل 1 فبراير.\n\n**اللي مش في إيدكم:** المواعيد بتتغير من دورة لدورة، والقرارات بتطلع في مارس في أغلب المدارس اللي في الموقع (10 مارس عند Emma Willard وCate).",
+          "en": "This plan is the site's suggestion, not a rule from any school. Where a school's name appears next to a step, that part is published by the school; the rest is us organising the time. Work backwards from the deadline: if it is 15 January, this is what has to be done in each month before it.\n\n- **Six months before the deadline:** pick three to five opportunities and read each page, choose your English test and book it, and start asking teachers about recommendations.\n- **Four months before:** sit the English test, book the SSAT or ISEE if the school asks for it, and request your transcript and get it translated if needed.\n- **Three months before:** write the essays yourself, book the interview (Cate says an interview is required for all applicants), and ask about a fee waiver if you need one.\n- **Two months before:** finish the financial aid application on Clarity or SSS, and follow up on the recommendations. St. Andrew's says recommendations and transcripts are due between 1 December and 31 January. Madeira's aid is due the same day as the application, 15 January, and Emma Willard's and Cate's aid is due 1 February.\n- **The last month:** confirm everything arrived, the recommendations, the transcript and the scores, and check the application portal every week. Exeter says the test has to be taken within a year of the deadline.\n- **The last two weeks:** send early, not on the last day. Choate says that if this term's grades aren't out, there still has to be a record of this year's performance before 1 February.\n\n**What isn't in your hands:** deadlines change from cycle to cycle, and most schools on the site release decisions in March (10 March at Emma Willard and Cate)."
+        }
+      }
+    ]
+  }
 }
