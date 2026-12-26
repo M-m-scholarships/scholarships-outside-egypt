@@ -104,6 +104,7 @@
   "institutions": [
     {
       "number": 1,
+      "award": "full",
       "slug": "camp-rising-sun",
       "name": {
         "ar": "Camp Rising Sun (LAJF)",
@@ -266,6 +267,7 @@
     },
     {
       "number": 2,
+      "award": "full",
       "slug": "afs-global-stem",
       "name": {
         "ar": "AFS Global STEM Academies",
@@ -408,6 +410,7 @@
     },
     {
       "number": 3,
+      "award": "full",
       "slug": "groton",
       "name": {
         "ar": "Groton School",
@@ -527,6 +530,7 @@
     },
     {
       "number": 4,
+      "award": "full",
       "slug": "deerfield",
       "name": {
         "ar": "Deerfield Academy",
@@ -646,6 +650,7 @@
     },
     {
       "number": 5,
+      "award": "full",
       "slug": "milton",
       "name": {
         "ar": "Milton Academy",
@@ -765,6 +770,7 @@
     },
     {
       "number": 6,
+      "award": "full",
       "slug": "loomis-chaffee",
       "name": {
         "ar": "Loomis Chaffee",
@@ -884,6 +890,7 @@
     },
     {
       "number": 7,
+      "award": "partial",
       "slug": "st-pauls",
       "name": {
         "ar": "St. Paul's School",
@@ -1002,6 +1009,7 @@
     },
     {
       "number": 8,
+      "award": "partial",
       "slug": "st-andrews",
       "name": {
         "ar": "St. Andrew's School (Delaware)",
@@ -1120,6 +1128,7 @@
     },
     {
       "number": 9,
+      "award": "full",
       "slug": "blair",
       "name": {
         "ar": "Blair Academy",
@@ -1239,6 +1248,7 @@
     },
     {
       "number": 10,
+      "award": "partial",
       "slug": "masters",
       "name": {
         "ar": "The Masters School",
@@ -1358,6 +1368,7 @@
     },
     {
       "number": 11,
+      "award": "partial",
       "slug": "thacher",
       "name": {
         "ar": "The Thacher School",
@@ -1477,6 +1488,7 @@
     },
     {
       "number": 12,
+      "award": "partial",
       "slug": "webb",
       "name": {
         "ar": "The Webb Schools",
@@ -1596,6 +1608,7 @@
     },
     {
       "number": 13,
+      "award": "full",
       "slug": "westminster",
       "name": {
         "ar": "Westminster School (CT)",
@@ -1715,6 +1728,7 @@
     },
     {
       "number": 14,
+      "award": "partial",
       "slug": "storm-king",
       "name": {
         "ar": "Storm King School",
@@ -1833,6 +1847,7 @@
     },
     {
       "number": 15,
+      "award": "partial",
       "slug": "northfield-mount-hermon",
       "name": {
         "ar": "Northfield Mount Hermon (NMH)",
@@ -1951,6 +1966,7 @@
     },
     {
       "number": 16,
+      "award": "full",
       "slug": "exeter",
       "name": {
         "ar": "Phillips Exeter Academy",
@@ -2080,6 +2096,7 @@
     },
     {
       "number": 17,
+      "award": "full",
       "slug": "choate",
       "name": {
         "ar": "Choate Rosemary Hall",
@@ -2206,6 +2223,7 @@
     },
     {
       "number": 18,
+      "award": "partial",
       "slug": "hotchkiss",
       "name": {
         "ar": "The Hotchkiss School",
@@ -2335,6 +2353,7 @@
     },
     {
       "number": 19,
+      "award": "partial",
       "slug": "lawrenceville",
       "name": {
         "ar": "The Lawrenceville School",
@@ -2474,6 +2493,7 @@
     },
     {
       "number": 20,
+      "award": "full",
       "slug": "andover",
       "name": {
         "ar": "Phillips Academy (Andover)",
@@ -2603,6 +2623,7 @@
     },
     {
       "number": 21,
+      "award": "partial",
       "slug": "african-leadership-academy",
       "name": {
         "ar": "African Leadership Academy (ALA)",
@@ -2736,6 +2757,7 @@
     },
     {
       "number": 22,
+      "award": "unpublished",
       "slug": "kingswood",
       "name": {
         "ar": "Kingswood College — منحة Macmillan",
@@ -2871,6 +2893,7 @@
     },
     {
       "number": 23,
+      "award": "full",
       "slug": "uwc-egypt",
       "name": {
         "ar": "UWC Egypt",
@@ -3012,6 +3035,7 @@
     },
     {
       "number": 24,
+      "award": "full",
       "slug": "think-global-school",
       "name": {
         "ar": "THINK Global School (TGS)",
@@ -3140,6 +3164,7 @@
     },
     {
       "number": 25,
+      "award": "full",
       "slug": "madeira",
       "name": {
         "ar": "The Madeira School (بنات)",
@@ -3269,6 +3294,7 @@
     },
     {
       "number": 26,
+      "award": "partial",
       "slug": "emma-willard",
       "name": {
         "ar": "Emma Willard School (بنات)",
@@ -3388,6 +3414,7 @@
     },
     {
       "number": 27,
+      "award": "full",
       "slug": "cate",
       "name": {
         "ar": "Cate School",
@@ -3523,6 +3550,7 @@
     },
     {
       "number": 28,
+      "award": "full",
       "slug": "flex-global",
       "name": {
         "ar": "FLEX Global (وزارة الخارجية الأمريكية، عن طريق AFS مصر)",
@@ -3639,6 +3667,7 @@
     },
     {
       "number": 29,
+      "award": "full",
       "slug": "yes-egypt",
       "name": {
         "ar": "YES Egypt (Kennedy-Lugar، وزارة الخارجية الأمريكية، عن طريق AFS مصر)",
@@ -3755,6 +3784,7 @@
     },
     {
       "number": 30,
+      "award": "unpublished",
       "slug": "techgirls",
       "name": {
         "ar": "TechGirls (وزارة الخارجية الأمريكية)",
@@ -3853,6 +3883,7 @@
     },
     {
       "number": 31,
+      "award": "full",
       "slug": "aiglon",
       "name": {
         "ar": "Aiglon College (سويسرا)",

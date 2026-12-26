@@ -43,7 +43,7 @@
   document.addEventListener('DOMContentLoaded', () => {
     const control = document.getElementById('language');
     const views = [...document.querySelectorAll('[data-language]')];
-    const filters = ['q','status','country','cost','grade','birth'];
+    const filters = ['q','status','country','cost','award','grade','birth'];
     const clean = x => x.normalize('NFKD').toLowerCase().replace(/\p{M}|\u0640/gu,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/[’‘]/g,"'").trim();
     for (const card of document.querySelectorAll('[data-school]')) card.searchText = clean(card.dataset.search);
     const counts = [...document.querySelectorAll('[data-countdown]')];
@@ -115,7 +115,7 @@
         const form = view.querySelector('[data-filters]');
         if (!form) continue;
         for (const key of filters) form.elements[key].value = params.get(key) || '';
-        const {q,status,country,cost,grade,birth} = form.elements;
+        const {q,status,country,cost,award,grade,birth} = form.elements;
         const tokens = clean(q.value).split(/\s+/).filter(Boolean);
         const gradeValue = Number(grade.value) || 0;
         const birthDate = birth.value ? new Date(`${birth.value}T00:00:00`) : null;
@@ -131,7 +131,7 @@
             tag.textContent = fitOn ? (fit.state === 'yes' ? labels.yes : fit.missing ? labels.add : labels.none) : '';
             tag.classList.toggle('yes', fit.state === 'yes');
           }
-          const show = tokens.every(token => card.searchText.includes(token)) && (!status.value || card.dataset.status === status.value) && (!country.value || card.dataset.country.split(' ').includes(country.value)) && (!cost.value || card.dataset.cost.split(' ').includes(cost.value)) && (!fitOn || fit.state !== 'no');
+          const show = tokens.every(token => card.searchText.includes(token)) && (!status.value || card.dataset.status === status.value) && (!country.value || card.dataset.country.split(' ').includes(country.value)) && (!cost.value || card.dataset.cost.split(' ').includes(cost.value)) && (!award.value || card.dataset.award === award.value) && (!fitOn || fit.state !== 'no');
           card.hidden = !show;
           if (show) { n++; if (fitOn) { if (fit.state === 'yes') fits++; else unclear++; } }
         }

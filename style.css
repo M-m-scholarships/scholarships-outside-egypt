@@ -135,6 +135,9 @@ html[lang="ar"] .button .arrow{transform:scaleX(-1)}
 .school-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .school-card{border:1px solid var(--line);border-radius:14px;padding:18px;min-inline-size:0;display:flex;flex-direction:column;background:var(--card)}
 .school-card:hover{border-color:var(--green-border)}
+.card-award{margin-block-start:9px;font-size:.86rem;color:var(--muted);display:flex;gap:6px;align-items:baseline}
+.card-award b{color:var(--green-deep);font-weight:750}
+.card-award.unpublished b{color:var(--muted);font-weight:650}
 .card-meta,.backline{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .ordinal{font:700 .8rem/1.25 var(--text);color:var(--muted);min-width:max-content;direction:ltr;unicode-bidi:isolate}
 .badge{border-radius:40px;padding:4px 10px;font-size:.76rem;font-weight:700;line-height:1.35;display:inline-block;width:fit-content;max-width:100%;background:var(--sand);color:var(--muted)}
