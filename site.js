@@ -144,7 +144,9 @@
       // give that detail and the entry drops out instead of standing in for an answer.
       const ageBasis = Boolean(bf || bt || aMin || aMax);
       const gradeBasis = Boolean(minG || entryGrades.length || (card.dataset.condCurrentGrades || '').trim());
-      if (birth && !ageBasis) return {state: 'noage', missing: false, recorded: false};
+      // A birth date on its own never pulls in an entry that publishes no age.
+      // Give a grade as well and the entry is judged on the condition it does publish.
+      if (birth && !ageBasis && !grade) return {state: 'noage', missing: false, recorded: false};
       if (grade && !gradeBasis) return {state: 'nograde', missing: false, recorded: false};
       if (bf || bt) {
         if (!birth) missing = true;
