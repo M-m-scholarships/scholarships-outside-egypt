@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """Build the برة mark: an open door, the one that gets you outside.
 
+The mark is a doorway seen head on: a frame, the leaf swung open inside it so a
+wedge of light shows between leaf and jamb, a handle, and a threshold line under
+the whole thing. The threshold and the frame are what keep it from reading as a
+bare vertical stroke (the Arabic letter alef) when it sits beside the word.
+
 One geometry, three outputs: the SVG used in the header, the PNG icons, and the
 sprite the cover pastes in. Coordinates live in a 32x32 grid, the size the mark
 has to survive, and everything is drawn supersampled then reduced so the small
@@ -34,55 +39,54 @@ def rect(x0, y0, x1, y1):
     return [(x0, y0), (x1, y0), (x1, y1), (x0, y1)]
 
 
-def shapes(post=2.6, leaf_out=5.4, knob=True, lift=0.0, inward=False, ink=GREEN_DEEP):
+def disc(cx, cy, r, n=20):
+    return [(cx + r * math.cos(2 * math.pi * i / n), cy + r * math.sin(2 * math.pi * i / n))
+            for i in range(n)]
+
+
+def shapes(post=2.6, leaf=8.8, top=3.4, floor=27.4, thr=2.1, knob=True,
+           x0=8.0, x1=24.0, reach=2.6):
     """Every polygon of the mark, in draw order, in the 32 grid.
 
-    post      thickness of the door frame
-    leaf_out  how far the open leaf reaches past the frame
-    knob      the handle, a cream dot on the leaf
-    lift      nudges the whole mark up so it sits optically centred
-    inward    swings the leaf inside the opening instead of out of it
+    post   thickness of the frame
+    leaf   how far the leaf reaches from the hinged jamb into the opening
+    thr    thickness of the threshold line under the door
+    reach  how much shorter the leaf's free edge is than its hinged edge,
+           which is what gives the open leaf its perspective
+    knob   the handle, punched out of the leaf so the page shows through
     """
-    y0, y1 = 3.4 - lift, 29.0 - lift      # frame top and floor
-    x_left = 13.4                          # outer face of the hinged post
-    x_right = 24.8                         # outer face of the far post
-    out = [
-        (rect(x_left, y0, x_right, y0 + post), ink),            # lintel
-        (rect(x_left, y0, x_left + post, y1), ink),             # hinged post
-        (rect(x_right - post, y0, x_right, y1), ink),           # far post
+    polys = [rect(x0 - 5.2, floor, x1 + 5.2, floor + thr)]  # threshold
+    polys += [
+        rect(x0, top, x1, top + post),                                     # lintel
+        rect(x0, top, x0 + post, floor),                                   # hinged jamb
+        rect(x1 - post, top, x1, floor),                                   # far jamb
     ]
-    # The leaf is swung toward the reader, hinged on the left post: its free edge
-    # is taller than its hinged edge, which is what makes it read as open rather
-    # than as a rectangle beside a rectangle.
-    hx = x_left + post * 0.5
-    hinge_top, hinge_bottom = y0 + post, y1
-    if inward:
-        fx = hx + (x_right - x_left) * 0.42
-        free_top, free_bottom = hinge_top + 1.6, hinge_bottom - 1.4
-    else:
-        fx = hx - leaf_out
-        free_top, free_bottom = hinge_top - 1.0, hinge_bottom + 0.6
-    out.append(([(hx, hinge_top), (fx, free_top), (fx, free_bottom), (hx, hinge_bottom)],
-                ink))
+    hinge = x0 + post
+    free = min(hinge + leaf, x1 - post - 1.4)
+    polys.append([(hinge, top + post), (hinge, floor),
+                  (free, floor - reach), (free, top + post + reach)])
+    holes = []
     if knob:
-        knob_colour = CREAM if ink == GREEN_DEEP else GREEN_DEEP
-        kx = fx + (2.0 if not inward else -2.0)
-        ky = (free_top + free_bottom) / 2
-        r = 0.8
-        out.append(([(kx + r * math.cos(a * math.pi / 8), ky + r * math.sin(a * math.pi / 8))
-                     for a in range(16)], knob_colour))
-    return out
+        holes.append(disc(free - 1.9, (top + floor) / 2 + 0.6, 0.85))
+    return polys, holes
 
 
-def draw(size, bg=None, pad=0.0, **kw):
+def draw(size, bg=None, pad=0.0, ink=GREEN_DEEP, **kw):
+    """A PNG of the mark. The interior of the doorway stays transparent, so the
+    mark sits on cream, on white or on the cover's green without a light patch."""
     inner = int(round(size - 2 * pad))
     px = int(round(inner * SS))
     scale = px / GRID
-    im = Image.new("RGBA", (px, px), (0, 0, 0, 0) if bg is None else bg + (255,))
-    d = ImageDraw.Draw(im)
-    for poly, colour in shapes(**kw):
-        d.polygon([(x * scale, y * scale) for x, y in poly], fill=colour + (255,))
-    im = im.resize((inner, inner), Image.LANCZOS)
+    mask = Image.new("L", (px, px), 0)
+    d = ImageDraw.Draw(mask)
+    polys, holes = shapes(**kw)
+    for poly in polys:
+        d.polygon([(x * scale, y * scale) for x, y in poly], fill=255)
+    for hole in holes:
+        d.polygon([(x * scale, y * scale) for x, y in hole], fill=0)
+    mask = mask.resize((inner, inner), Image.LANCZOS)
+    im = Image.new("RGBA", (inner, inner), ink + (0,))
+    im.putalpha(mask)
     if pad or bg is not None:
         canvas = Image.new("RGBA", (size, size), (0, 0, 0, 0) if bg is None else bg + (255,))
         canvas.paste(im, (int(round(pad)), int(round(pad))), im)
@@ -92,18 +96,27 @@ def draw(size, bg=None, pad=0.0, **kw):
 
 def svg(**kw):
     """The same polygons as an inline-able SVG, sized in the 32 grid."""
-    body = []
-    for poly, colour in shapes(**kw):
-        pts = " ".join(f"{x:.2f},{y:.2f}" for x, y in poly)
-        body.append(f'<polygon points="{pts}" fill="{hexc(colour)}"/>')
+    polys, holes = shapes(**kw)
+    body = "".join('<polygon points="%s"/>' % " ".join(f"{x:.2f},{y:.2f}" for x, y in p)
+                   for p in polys)
+    mask = ""
+    attr = ""
+    if holes:
+        mask = ('<mask id="b-knob" maskUnits="userSpaceOnUse" x="0" y="0" width="32" height="32">'
+                '<rect width="32" height="32" fill="#fff"/>'
+                + "".join('<polygon points="%s" fill="#000"/>' % " ".join(f"{x:.2f},{y:.2f}" for x, y in h)
+                          for h in holes)
+                + "</mask>")
+        attr = ' mask="url(#b-knob)"'
     return (
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" '
-        'aria-hidden="true" focusable="false">' + "".join(body) + "</svg>"
+        'aria-hidden="true" focusable="false"><defs>' + mask + "</defs>"
+        f'<g fill="{hexc(GREEN_DEEP)}"{attr}>' + body + "</g></svg>"
     )
 
 
 def sheet(path, variants):
-    """A contact sheet: each variant at 128, 32, 24 and 16 px on cream."""
+    """A contact sheet: each variant at 128 and at 32/24/16 on cream."""
     cell = 168
     im = Image.new("RGB", (cell * len(variants), cell * 2), CREAM)
     d = ImageDraw.Draw(im)
@@ -121,15 +134,17 @@ def sheet(path, variants):
     return path
 
 
+SMALL = dict(post=3.4, leaf=7.2, knob=False, reach=1.8)
+
 if __name__ == "__main__":
     import sys
 
     if "--sheet" in sys.argv:
         variants = [
-            ("A out 6.0", dict()),
-            ("B out 7.2", dict(leaf_out=7.2)),
-            ("C inward", dict(inward=True)),
-            ("D out 6.0 thin", dict(post=2.3, leaf_out=6.0)),
+            ("A standard", dict()),
+            ("B thin frame", dict(post=2.2, leaf=9.6)),
+            ("C wide open", dict(post=2.6, leaf=10.4, reach=3.2)),
+            ("D 16px cut", SMALL),
         ]
         print(sheet("/downloads/mark-sheet.png", variants))
         for name, kw in variants:
@@ -137,9 +152,9 @@ if __name__ == "__main__":
     else:
         (ROOT / "logo-mark.svg").write_text(svg(), encoding="utf-8")
         draw(32).save(ROOT / "favicon-32.png", "PNG", optimize=True)
-        # 16px gets its own drawing: a thicker frame, a shorter leaf, no knob, so
-        # the door still reads as a door after the drop to 16 pixels.
-        draw(16, post=3.4, leaf_out=4.6, knob=False).save(ROOT / "favicon-16.png", "PNG", optimize=True)
+        # 16px gets its own drawing: heavier frame, shorter leaf, no handle, so
+        # the doorway still reads after the drop to 16 pixels.
+        draw(16, **SMALL).save(ROOT / "favicon-16.png", "PNG", optimize=True)
         draw(64).save(ROOT / "logo-mark.png", "PNG", optimize=True)
         draw(180, bg=PAPER, pad=18).save(ROOT / "apple-touch-icon.png", "PNG", optimize=True)
         print("wrote logo-mark.svg, favicon-32.png, favicon-16.png, logo-mark.png, apple-touch-icon.png")

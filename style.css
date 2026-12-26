@@ -83,6 +83,7 @@ blockquote.statement{margin:0 0 24px;padding-inline-start:16px;border-inline-sta
 .hero-date{margin:0;max-inline-size:none;font-size:.83rem;line-height:1.8}
 }
 .actions{display:flex;flex-wrap:wrap;gap:10px;margin-block-start:18px}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1fr) minmax(186px,212px);align-items:center;gap:clamp(20px,3vw,40px)}.hero-actions{display:grid;gap:10px;margin:0;justify-items:stretch}.hero-actions .button{width:100%;justify-content:center}}
 .button{display:inline-flex;align-items:center;justify-content:center;min-block-size:44px;padding:8px 16px;border:1px solid var(--orange);border-radius:6px;background:var(--orange);color:#241505;text-decoration:none;font-weight:700;font-size:.89rem;text-align:center;cursor:pointer}
 .button:hover{background:var(--orange-deep);border-color:var(--orange-deep);color:#fff;text-decoration:none}
 .button .arrow{inline-size:1.02em;block-size:1.02em;margin-inline-start:.5em;flex:0 0 auto;vertical-align:-.14em}
