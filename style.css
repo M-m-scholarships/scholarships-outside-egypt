@@ -266,3 +266,9 @@ html[lang="ar"] .chip-label{letter-spacing:0;font-size:.76rem}
 .admit-line{margin:12px 0 0;padding-block-start:11px;border-block-start:1px solid var(--line);font-size:.86rem;line-height:1.6;color:var(--muted)}
 .admit-label{display:block;font-size:.78rem;font-weight:700;color:var(--green-deep);margin-block-end:3px}
 html[lang="ar"] .admit-label{font-size:.82rem}
+
+.state-legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;list-style:none;margin:0 0 18px;padding:0}
+.state-legend li{display:flex;align-items:center;gap:8px;min-inline-size:0}
+.state-legend .badge{flex:0 0 auto}
+.legend-gloss{font-size:.85rem;color:var(--muted);line-height:1.4}
+@media(max-width:620px){.state-legend{gap:5px 14px;margin-block-end:14px}.legend-gloss{font-size:.8rem}}
