@@ -110,10 +110,10 @@ function render(id,title,base,desc,content,relPath) {
   const viewTitle = l => id==='index' ? `${NAME[l]} | ${DESCRIPTOR[l]}` : `${title[l]} | ${NAME[l]}`;
   const absolute=`${SITE}${relPath}`;
   const views=['ar','en'].map(l=>{
-    const nav=Object.entries(sections).map(([k,v])=>`<a data-local href="${route(base,k)}"${k===current?' aria-current="page"':''}>${esc(v[l])}</a>`).join('');
+    const nav=Object.entries(sections).map(([k,v])=>`<li><a data-local href="${route(base,k)}"${k===current?' aria-current="page"':''}>${esc(v[l])}</a></li>`).join('');
     return `<div class="lang-view" data-language="${l}" lang="${l}" dir="${l==='ar'?'rtl':'ltr'}" data-title="${esc(viewTitle(l))}">
 <a class="skip" href="#main-${l}">${b('الانتقال للمحتوى','Skip to content')[l]}</a>
-<header class="masthead"><div class="shell masthead-inner"><div class="brand-line">${local(route(base,'index'),`<span class="brand-mark">${MARK_SVG}</span><span class="brand-text"><span class="brand-name">${esc(NAME[l])}</span><span class="brand-descriptor">${esc(DESCRIPTOR[l])}</span></span>`,'brand')}</div><nav aria-label="${b('القائمة الرئيسية','Main menu')[l]}">${nav}</nav></div></header>
+<header class="masthead"><div class="shell masthead-inner"><div class="brand-line">${local(route(base,'index'),`<span class="brand-mark">${MARK_SVG}</span><span class="brand-text"><span class="brand-name">${esc(NAME[l])}</span><span class="brand-descriptor">${esc(DESCRIPTOR[l])}</span></span>`,'brand')}</div><div class="menu" data-menu><button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="menu-${l}" aria-label="${b('قائمة','Menu')[l]}"><span class="menu-bars" aria-hidden="true"></span><span class="menu-label">${b('قائمة','Menu')[l]}</span></button><nav class="menu-panel" id="menu-${l}" aria-label="${b('القائمة الرئيسية','Main menu')[l]}" hidden><ul>${nav}</ul></nav></div></div></header>
 <main id="main-${l}" class="shell" tabindex="-1">${content(l)}</main>
 <footer class="footer"><div class="shell footer-inner"><p>${esc(db.credits[l])}</p><p>${local(route(base,'about'),esc(`${b('تاريخ البحث','Research date')[l]}: ${dateLabel(db.researchDate,l)}`))}</p></div></footer>
 </div>`;

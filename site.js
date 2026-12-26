@@ -43,6 +43,42 @@
   document.addEventListener('DOMContentLoaded', () => {
     const control = document.getElementById('language');
     const views = [...document.querySelectorAll('[data-language]')];
+    // The header menu. One button per language view; the same list at every width.
+    // Opens on click, closes on the second click, an outside click, Escape, or a
+    // chosen link, and keeps Tab inside the panel while it is open.
+    const menus = [...document.querySelectorAll('[data-menu]')].map(wrap => ({
+      wrap, toggle: wrap.querySelector('[data-menu-toggle]'), panel: wrap.querySelector('.menu-panel')
+    }));
+    const setMenu = (m, open) => {
+      m.toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      m.panel.hidden = !open;
+    };
+    const menuOpen = m => m.toggle.getAttribute('aria-expanded') === 'true';
+    const closeMenus = except => { for (const m of menus) if (m !== except && menuOpen(m)) setMenu(m, false); };
+    for (const m of menus) {
+      m.toggle.addEventListener('click', () => {
+        const open = !menuOpen(m);
+        closeMenus(m);
+        setMenu(m, open);
+        if (open) m.panel.querySelector('a')?.focus();
+        else if (m.panel.contains(document.activeElement)) m.toggle.focus();
+      });
+      m.panel.addEventListener('click', event => { if (event.target.closest('a')) setMenu(m, false); });
+      m.panel.addEventListener('keydown', event => {
+        if (event.key === 'Escape') { event.stopPropagation(); setMenu(m, false); m.toggle.focus(); return; }
+        if (event.key !== 'Tab') return;
+        const items = [...m.panel.querySelectorAll('a')];
+        if (!items.length) return;
+        const first = items[0], last = items[items.length - 1];
+        if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+        else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+      });
+    }
+    document.addEventListener('click', event => { if (!event.target.closest('[data-menu]')) closeMenus(); });
+    document.addEventListener('keydown', event => {
+      if (event.key !== 'Escape') return;
+      for (const m of menus) if (menuOpen(m)) { setMenu(m, false); m.toggle.focus(); }
+    });
     const filters = ['q','status','country','cost','award','type','grade','birth'];
     const clean = x => x.normalize('NFKD').toLowerCase().replace(/\p{M}|\u0640/gu,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/[’‘]/g,"'").trim();
     for (const card of document.querySelectorAll('[data-school]')) card.searchText = clean(card.dataset.search);
@@ -216,10 +252,11 @@
       const params = state();
       params.set('lang',lang);
       writeState(params);
+      closeMenus();
       updateLanguage(lang);
       updateIndex();
     });
-    const sync = () => { updateLanguage(chosen()); updateIndex(); };
+    const sync = () => { closeMenus(); updateLanguage(chosen()); updateIndex(); };
     window.addEventListener('popstate',sync);
     if (disk) {
       window.addEventListener('hashchange',sync);
