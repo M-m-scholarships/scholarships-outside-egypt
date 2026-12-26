@@ -194,8 +194,12 @@
         const gradeValue = Number(grade.value) || 0;
         const birthDate = birth.value ? new Date(`${birth.value}T00:00:00`) : null;
         const fitOn = Boolean(gradeValue || birthDate);
+        const gridEl = view.querySelector('.school-grid');
+        // Entries whose own page publishes no age or no grade are never counted as
+        // matches; they can still be revealed, labelled, on request.
+        const showUnstated = Boolean(gridEl && gridEl.dataset.unstated === '1');
         const labels = fitLabels(view.lang === 'ar' ? 'ar' : 'en');
-        let n = 0, fits = 0, unclear = 0, ruled = 0, unstated = 0;
+        let n = 0, fits = 0, unclear = 0, ruled = 0, unstated = 0, unstatedTotal = 0;
         for (const card of view.querySelectorAll('[data-school]')) {
           const fit = fitState(card, gradeValue, birthDate);
           card.dataset.fit = fit.state;
@@ -206,11 +210,12 @@
             tag.classList.toggle('yes', fit.state === 'yes');
           }
           const fitOut = fit.state === 'no' || fit.state === 'noage' || fit.state === 'nograde';
-          const show = tokens.every(token => card.searchText.includes(token)) && (!status.value || card.dataset.status === status.value) && (!country.value || card.dataset.country.split(' ').includes(country.value)) && (!cost.value || card.dataset.cost.split(' ').includes(cost.value)) && (!award.value || card.dataset.award === award.value) && (!type.value || card.dataset.type === type.value) && (!fitOn || !fitOut);
+          const show = tokens.every(token => card.searchText.includes(token)) && (!status.value || card.dataset.status === status.value) && (!country.value || card.dataset.country.split(' ').includes(country.value)) && (!cost.value || card.dataset.cost.split(' ').includes(cost.value)) && (!award.value || card.dataset.award === award.value) && (!type.value || card.dataset.type === type.value) && (!fitOn || !fitOut || (showUnstated && (fit.state === 'noage' || fit.state === 'nograde')));
           card.hidden = !show;
           if (show) { n++; if (fitOn) { if (fit.state === 'yes') fits++; else unclear++; } }
           else if (fitOn && fit.state === 'no') ruled++;
           else if (fitOn && (fit.state === 'noage' || fit.state === 'nograde')) unstated++;
+          if (fitOn && (fit.state === 'noage' || fit.state === 'nograde')) unstatedTotal++;
         }
         const results = view.querySelector('[data-results]');
         results.dataset.count = n;
@@ -218,7 +223,31 @@
         const summary = view.querySelector('[data-fit-summary]');
         if (summary) {
           summary.hidden = !fitOn;
-          summary.textContent = fitOn ? (view.lang === 'ar' ? `${fits} ينفعلك · ${unclear} محتاجة تأكيد · ${ruled} شرطها مش بينطبق عليك · ${unstated} صفحتها مش ناشرة الشرط اللي دورت بيه (متخفية)` : `${fits} fit you · ${unclear} need checking · ${ruled} ruled out by a published condition · ${unstated} don't publish the condition you searched by (hidden)`) : '';
+          summary.textContent = '';
+          if (fitOn) {
+            const ar = view.lang === 'ar';
+            summary.append(document.createTextNode(ar
+              ? `${fits} ينفعلك · ${unclear} محتاجة تأكيد · ${ruled} شرطها مش بينطبق عليك`
+              : `${fits} fit you · ${unclear} need checking · ${ruled} ruled out by a published condition`));
+            if (unstatedTotal) {
+              const btn = document.createElement('button');
+              btn.type = 'button';
+              btn.className = 'unstated-toggle';
+              btn.dataset.showUnstated = '1';
+              btn.textContent = ar
+                ? (showUnstated ? ` · اخفي الـ${unstatedTotal} اللي مش ناشرة الشرط` : ` · ${unstatedTotal} صفحتها مش ناشرة الشرط اللي دورت بيه — شوفهم`)
+                : (showUnstated ? ` · hide the ${unstatedTotal} with no published condition` : ` · ${unstatedTotal} don't publish the condition you searched by — show them`);
+              summary.append(btn);
+            }
+          }
+        }
+        if (summary) {
+          summary.onclick = event => {
+            const btn = event.target.closest('[data-show-unstated]');
+            if (!btn || !gridEl) return;
+            gridEl.dataset.unstated = gridEl.dataset.unstated === '1' ? '0' : '1';
+            updateIndex();
+          };
         }
         const grid = view.querySelector('.school-grid');
         if (grid && fitOn) {
