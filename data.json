@@ -4248,8 +4248,8 @@
     "en": "Mariam Fathy — founder of برة.\n\nبرة isn't a site where you find scholarships and that's it. It's a place where what people know about more scholarships comes together, and where you learn what makes you deserve them.\n\nI'm one of you, a student applying too. I wasted a lot of time looking for information I could trust."
   },
   "correction": {
-    "enabled": false,
-    "endpoint": "",
-    "key": ""
+    "enabled": true,
+    "endpoint": "https://api.web3forms.com/submit",
+    "key": "625c68a9-e565-46e8-8275-d720cc58a7e0"
   }
 }
