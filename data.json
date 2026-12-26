@@ -3862,8 +3862,8 @@
     "en": "Help is decided after admission from family income; 97% of students get aid, and it costs $30,900 a year including housing and meals. The application fee isn't published."
    },
    "statusLabel": {
-    "ar": "بشرط الصف 10",
-    "en": "Grade 10 required"
+    "ar": "من صف 10 وفوق",
+    "en": "Grade 10 and above"
    },
    "eligibility": {
     "birthFrom": "2007-09-01",
@@ -4032,8 +4032,8 @@
     "en": "The Macmillan award amount isn't published; need-based aid is limited and needs full financial disclosure. Boarding is R387,060 a year, and international students pay a full term as a deposit. The application fee isn't published."
    },
    "statusLabel": {
-    "ar": "دخول الصف 8 أو 10 بس",
-    "en": "Grade 8 or 10 entry only"
+    "ar": "دخول صفوف 5 و6 و8 و10",
+    "en": "Entering Grades 5, 6, 8, 10"
    },
    "eligibility": {
     "entryGrades": [
