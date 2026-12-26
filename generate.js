@@ -27,7 +27,7 @@ const dateLabel = (iso,l) => {const [y,m,d]=iso.split('-').map(Number); return `
 const official = b('صفحة التقديم الرسمية','Open the official application page');
 const dateNote = b('المعلومات من المواقع الرسمية في تاريخ البحث، وممكن تتغير. الموقع الرسمي للجهة هو المرجع قبل التقديم.','Information comes from the official sites as of the research date and may change. Check the institution’s site before applying.');
 // Absolute base: link previews, the sitemap and robots.txt need full URLs, not paths.
-const SITE = 'https://m-m-scholarships.github.io/scholarships-outside-egypt/';
+const SITE = 'https://barra-egypt.vercel.app/';
 const OG_IMAGE = `${SITE}bareh-cover.png`;
 const NAME = db.name;
 const DESCRIPTOR = db.descriptor;

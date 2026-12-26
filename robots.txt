@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://m-m-scholarships.github.io/scholarships-outside-egypt/sitemap.xml
+Sitemap: https://barra-egypt.vercel.app/sitemap.xml
