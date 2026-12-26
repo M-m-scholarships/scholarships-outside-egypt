@@ -55,10 +55,10 @@ html[lang="ar"] .kicker{letter-spacing:0;text-transform:none;font-size:.86rem}
 .hero h1{max-inline-size:20ch}
 .hero .brand-h1{font-size:clamp(2.3rem,4.4vw,3.35rem);line-height:1.04;letter-spacing:-.012em}
 .hero .lead{max-inline-size:63ch}
-.hero{grid-template-columns:minmax(0,1fr) auto;align-items:center}
-.hero-mark{inline-size:clamp(84px,10vw,118px);block-size:auto;display:block;order:2;background:var(--paper);border:1px solid var(--green-border);border-radius:22px;padding:16px;box-shadow:0 1px 0 rgba(16,69,54,.04)}
+.hero-head{display:flex;align-items:center;gap:12px}
+.hero-mark{inline-size:clamp(42px,4.4vw,54px);block-size:clamp(42px,4.4vw,54px);flex:0 0 auto;display:grid;place-items:center;background:var(--paper);border:1px solid var(--green-border);border-radius:13px;padding:8px;box-shadow:0 1px 0 rgba(16,69,54,.04)}
 .hero-mark svg{display:block;inline-size:100%;block-size:auto}
-@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero-mark{display:none}}
+
 .hero-lead{margin:12px 0 0;font-size:clamp(.98rem,1.4vw,1.1rem);line-height:1.65;color:var(--muted);max-inline-size:58ch}
 .epigraph{margin-block:clamp(22px,3.2vw,38px) 0;padding-inline-start:clamp(14px,2vw,20px);border-inline-start:3px solid var(--green-border)}
 .epigraph .statement{margin:0;max-inline-size:64ch}

@@ -28,7 +28,7 @@ const official = b('صفحة التقديم الرسمية','Open the official a
 const dateNote = b('المعلومات من المواقع الرسمية في تاريخ البحث، وممكن تتغير. الموقع الرسمي للجهة هو المرجع قبل التقديم.','Information comes from the official sites as of the research date and may change. Check the institution’s site before applying.');
 // Absolute base: link previews, the sitemap and robots.txt need full URLs, not paths.
 const SITE = 'https://m-m-scholarships.github.io/scholarships-outside-egypt/';
-const OG_IMAGE = `${SITE}og-cover.png`;
+const OG_IMAGE = `${SITE}bareh-cover.png`;
 const NAME = db.name;
 const DESCRIPTOR = db.descriptor;
 // The mark is drawn once, in tools/mark.py, and inlined here from its SVG so the
@@ -149,7 +149,7 @@ const desc = {
   about:b('مين عمل الموقع، ومصدر كل رقم فيه، وطريقة التصحيح.','Who made the site, where every figure comes from, and how to send a correction.'),
   start:b(clip(db.startHere.intro.ar),clip(db.startHere.intro.en))
 };
-save('index.html','index',db.title,'',desc.index,l=>`<section class="hero"><div class="hero-copy"><p class="kicker">${b(`دليل التقديم · ${schools.length} فرصة`,`Application guide · ${schools.length} opportunities`)[l]}</p><h1 class="brand-h1">${esc(NAME[l])}</h1><p class="hero-lead">${rich(db.tagline[l])}</p><div class="actions">${local('start.html',`${b('ابدأ من هنا','Start here')[l]}${ARROW}`,'button cta')}${local('opportunities.html',b('شوفوا كل الفرص','Explore all opportunities')[l],'button secondary')}${local('calendar.html',b('شوفوا الديدلاينز','View deadlines')[l],'button secondary')}</div></div><span class="hero-mark" aria-hidden="true">${MARK_SVG}</span></section>${factsStrip(l)}<section class="epigraph"><p class="statement">${esc(db.statement[l])}</p></section><section class="why">${db.aboutOpening?`<div class="why-text">${prose(db.aboutOpening[l])}</div>`:''}<p class="inside-line">${b('جوه كمان: الفلوس، والشروط، والخطة، والرسايل.','Also inside: the money, the requirements, the plan, and the ready-to-send emails.')[l]}</p></section>${start(l)}`);
+save('index.html','index',db.title,'',desc.index,l=>`<section class="hero"><div class="hero-copy"><div class="hero-head"><span class="hero-mark" aria-hidden="true">${MARK_SVG}</span><p class="kicker">${b(`دليل التقديم · ${schools.length} فرصة`,`Application guide · ${schools.length} opportunities`)[l]}</p></div><h1 class="brand-h1">${esc(NAME[l])}</h1><p class="hero-lead">${rich(db.tagline[l])}</p><div class="actions">${local('start.html',`${b('ابدأ من هنا','Start here')[l]}${ARROW}`,'button cta')}${local('opportunities.html',b('شوفوا كل الفرص','Explore all opportunities')[l],'button secondary')}${local('calendar.html',b('شوفوا الديدلاينز','View deadlines')[l],'button secondary')}</div></div></section>${factsStrip(l)}<section class="epigraph"><p class="statement">${esc(db.statement[l])}</p></section><section class="why">${db.aboutOpening?`<div class="why-text">${prose(db.aboutOpening[l])}</div>`:''}<p class="inside-line">${b('جوه كمان: الفلوس، والشروط، والخطة، والرسايل.','Also inside: the money, the requirements, the plan, and the ready-to-send emails.')[l]}</p></section>${start(l)}`);
 function pick(k,label,items,l) {
   return `<label>${esc(label[l])}<select name="${k}"><option value="">${b('الكل','All')[l]}</option>${Object.entries(items).map(([key,v])=>`<option value="${key}">${esc(v[l])}</option>`).join('')}</select></label>`;
 }

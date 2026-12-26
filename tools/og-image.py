@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build og-image.png (1200x630), the link preview image for every page.
+"""Build bareh-cover.png (1200x630), the link preview image for every page.
 
 The subject is a plane taking off from an open book: the picture says
 "study abroad" before any text is read. Palette and type come from the site
@@ -10,7 +10,8 @@ The subject is a plane taking off from an open book: the picture says
 Needs Pillow built with Raqm (for Arabic shaping and bidi). The IBM Plex Sans
 Arabic files in fonts/ are the same OFL family the pages load. The cover carries
 no numbers on purpose: a count of opportunities would go stale the moment an
-entry is added, and a link preview can sit in a chat cache for months.
+entry is added, and a link preview can sit in a chat cache for months. It
+carries no domain either, since the host can change.
 """
 import json
 import pathlib
@@ -18,7 +19,7 @@ import pathlib
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-OUT = ROOT / "og-cover.png"
+OUT = ROOT / "bareh-cover.png"
 FONTS = ROOT / "fonts"
 
 # The site's palette, from style.css.
@@ -116,7 +117,7 @@ def paste_rotated(base, sprite, centre, angle):
     return (x, y, rot.width, rot.height)
 
 
-# --- background: deep green, a slow vertical gradient, a soft light low-left
+# --- background: deep green, a slow vertical gradient, one soft pool of light
 base = Image.new("RGB", (W, H), GREEN_DEEP)
 d = ImageDraw.Draw(base)
 for y in range(H):
@@ -124,16 +125,17 @@ for y in range(H):
 base = base.convert("RGBA")
 
 glow, gd = layer()
-gd.ellipse([-160, 210, 760, 700], fill=WHITE + (14,))
-base = Image.alpha_composite(base, glow.filter(ImageFilter.GaussianBlur(120)))
+gd.ellipse([-140, 90, 720, 620], fill=WHITE + (13,))
+base = Image.alpha_composite(base, glow.filter(ImageFilter.GaussianBlur(130)))
 
-# --- the subject: book below, plane climbing out of it
-book = draw_book()
-paste_rotated(base, book, (330, 476), 3)
-plane = draw_plane(1.12)
-px, py, pw, ph = paste_rotated(base, plane, (470, 214), -26)
+# --- the mark: the plane lifts out of the open book, and the two are placed as
+# one group so the picture reads as a single object beside the name
+book = draw_book().resize((round(460 * 1.10), round(180 * 1.10)), Image.LANCZOS)
+paste_rotated(base, book, (330, 410), 2)
+plane = draw_plane(0.92)
+paste_rotated(base, plane, (378, 246), 22)
 
-# --- the type block, right aligned
+# --- the type block, right aligned and set level with the mark
 d = ImageDraw.Draw(base)
 
 
@@ -144,29 +146,20 @@ def line(text, font, ink_top, fill, anchor="ra", x=RIGHT, **kw):
     return box[3] - box[1]
 
 
-title_font = fit(BOLD, NAME, 150, RIGHT - 640)
-desc_font = fit(SEMI, DESCRIPTOR, 36, RIGHT - 640)
+title_font = fit(BOLD, NAME, 158, RIGHT - 660)
+desc_font = fit(SEMI, DESCRIPTOR, 36, RIGHT - 660)
 
-# Two lines only, centred in the space above the footer band: nothing here can
-# go out of date.
+
 def ink_height(text, font):
     box = d.textbbox((RIGHT, 0), text, font=font, anchor="ra", **AR)
     return box[3] - box[1]
 
-GAP = 16
+
+GAP = 18
 block = ink_height(NAME, title_font) + GAP + ink_height(DESCRIPTOR, desc_font)
-cursor = max(90, (H - BAND - block) // 2)
+cursor = (H - block) // 2 + 22
 cursor += line(NAME, title_font, cursor, WHITE + (255,)) + GAP
 line(DESCRIPTOR, desc_font, cursor, SAND + (255,))
-
-# --- footer: the domain, nothing else
-band, bd = layer()
-bd.rectangle([0, H - BAND, W, H], fill=(11, 44, 35, 235))
-bd.rectangle([0, H - BAND, W, H - BAND + 2], fill=BORDER + (50,))
-base = Image.alpha_composite(base, band)
-d = ImageDraw.Draw(base)
-d.text((MARGIN, H - BAND / 2), "m-m-scholarships.github.io", font=ImageFont.truetype(str(REGULAR), 22),
-       fill=BORDER + (230,), anchor="lm", direction="ltr")
 
 base.convert("RGB").save(OUT, "PNG", optimize=True)
 print(f"wrote {OUT} ({OUT.stat().st_size} bytes) title={title_font.size}px")
