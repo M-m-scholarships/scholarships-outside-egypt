@@ -39,6 +39,8 @@ REGULAR = FONTS / "Cairo-Regular.ttf"
 
 db = json.loads((ROOT / "data.json").read_text(encoding="utf-8"))
 count = len(db["institutions"])
+NAME = db["name"]["ar"]
+DESCRIPTOR = db["descriptor"]["ar"]
 
 AR = dict(direction="rtl", language="ar")
 
@@ -142,16 +144,15 @@ def line(text, font, ink_top, fill, anchor="ra", x=RIGHT, **kw):
     return box[3] - box[1]
 
 
-title_font = fit(EXTRA, "منح ومدارس", 92, RIGHT - 640)
+title_font = fit(EXTRA, NAME, 150, RIGHT - 640)
+desc_font = fit(SEMI, DESCRIPTOR, 36, RIGHT - 640)
 count_font = ImageFont.truetype(str(EXTRA), 52)
-label_font = ImageFont.truetype(str(SEMI), 30)
 
-cursor = 126
-for i, text in enumerate(["منح ومدارس", "برة مصر"]):
-    h = line(text, title_font, cursor, WHITE + (255,))
-    cursor += h + (4 if i == 0 else 0)
+cursor = 132
+cursor += line(NAME, title_font, cursor, WHITE + (255,)) + 10
+cursor += line(DESCRIPTOR, desc_font, cursor, SAND + (255,))
 
-cursor += 40
+cursor += 46
 d.rectangle([RIGHT - 150, cursor, RIGHT, cursor + 3], fill=BORDER + (150,))
 cursor += 30
 

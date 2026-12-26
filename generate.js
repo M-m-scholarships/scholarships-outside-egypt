@@ -29,9 +29,16 @@ const dateNote = b('المعلومات من المواقع الرسمية في �
 // Absolute base: link previews, the sitemap and robots.txt need full URLs, not paths.
 const SITE = 'https://m-m-scholarships.github.io/scholarships-outside-egypt/';
 const OG_IMAGE = `${SITE}og-image.png`;
+const NAME = db.name;
+const DESCRIPTOR = db.descriptor;
+// The mark is drawn once, in tools/mark.py, and inlined here from its SVG so the
+// header, the favicon and the OG image can never drift apart.
+const MARK_SVG = fs.readFileSync(path.join(root, 'logo-mark.svg'), 'utf8').replace(/\s+/g, ' ').trim();
 const CSS_V = assetVersion('style.css');
 const JS_V = assetVersion('site.js');
-const ogAlt = b(`${db.title.ar} — دليل التقديم · ${schools.length} فرصة`,`${db.title.en} — application guide · ${schools.length} opportunities`);
+const ogAlt = b(`${NAME.ar} — ${DESCRIPTOR.ar} · ${schools.length} فرصة`,`${NAME.ar} — ${DESCRIPTOR.en} · ${schools.length} opportunities`);
+// Descriptions carry the name; clip() still caps them at 168 characters.
+const pageDesc = (d,l) => clip(`${NAME[l]} · ${d[l]}`);
 // One line that keeps the honest research date next to the live bits.
 const liveNote = b(
   `الحالة والعدّ بيتحسبوا على جهاز القارئ من تاريخ الديدلاين وتاريخ النهاردة: لو الديدلاين عدّى، الحالة بتتحوّل لـ«مقفول» تلقائيًا، ولو مفيش ساعة إغلاق ومنطقة زمنية معلنة، العدّ بيمشي بأيام التقويم على الجهاز. ده مش تعديل في البحث: البحث بتاريخ ${dateLabel(db.researchDate,'ar')}، والموقع الرسمي للجهة هو المرجع.`,
@@ -88,22 +95,23 @@ const titleBlock = (eyebrow,name,copy='') => `<header class="page-title"><div cl
 const note = l => `<aside class="research-note"><strong>${esc(b('تاريخ البحث','Research date')[l])}: <time datetime="${db.researchDate}">${dateLabel(db.researchDate,l)}</time></strong><p>${esc(dateNote[l])}</p></aside>`;
 function render(id,title,base,desc,content,relPath) {
   const current=id==='institution'?'opportunities':id;
-  const pageTitle=`${title.ar}${id==='index'?'':` | ${db.title.ar}`}`;
+  const pageTitle = id==='index' ? `${NAME.ar} ✈️ | ${DESCRIPTOR.ar}` : `${title.ar} | ${NAME.ar}`;
+  const viewTitle = l => id==='index' ? `${NAME[l]} ✈️ | ${DESCRIPTOR[l]}` : `${title[l]} | ${NAME[l]}`;
   const absolute=`${SITE}${relPath}`;
   const views=['ar','en'].map(l=>{
     const nav=Object.entries(sections).map(([k,v])=>`<a data-local href="${route(base,k)}"${k===current?' aria-current="page"':''}>${esc(v[l])}</a>`).join('');
-    return `<div class="lang-view" data-language="${l}" lang="${l}" dir="${l==='ar'?'rtl':'ltr'}" data-title="${esc(`${title[l]}${id==='index'?'':` | ${db.title[l]}`}`)}">
+    return `<div class="lang-view" data-language="${l}" lang="${l}" dir="${l==='ar'?'rtl':'ltr'}" data-title="${esc(viewTitle(l))}">
 <a class="skip" href="#main-${l}">${b('الانتقال للمحتوى','Skip to content')[l]}</a>
-<header class="masthead"><div class="shell masthead-inner"><div class="brand-line">${local(route(base,'index'),esc(db.title[l]),'brand')}</div><nav aria-label="${b('القائمة الرئيسية','Main menu')[l]}">${nav}</nav></div></header>
+<header class="masthead"><div class="shell masthead-inner"><div class="brand-line">${local(route(base,'index'),`<span class="brand-mark">${MARK_SVG}</span><span class="brand-text"><span class="brand-name">${esc(NAME[l])}</span><span class="brand-descriptor">${esc(DESCRIPTOR[l])}</span></span>`,'brand')}</div><nav aria-label="${b('القائمة الرئيسية','Main menu')[l]}">${nav}</nav></div></header>
 <main id="main-${l}" class="shell" tabindex="-1">${content(l)}</main>
 <footer class="footer"><div class="shell footer-inner"><p>${esc(db.credits[l])}</p><p>${local(route(base,'about'),esc(`${b('تاريخ البحث','Research date')[l]}: ${dateLabel(db.researchDate,l)}`))}</p></div></footer>
 </div>`;
   }).join('\n');
   return `<!doctype html>
-<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>${esc(pageTitle)}</title><meta name="description" content="${esc(desc.ar)}"><link rel="canonical" href="${esc(absolute)}">
-<meta property="og:type" content="website"><meta property="og:site_name" content="${esc(db.title.ar)}"><meta property="og:locale" content="ar_EG"><meta property="og:locale:alternate" content="en_US"><meta property="og:title" content="${esc(pageTitle)}"><meta property="og:description" content="${esc(desc.ar)}"><meta property="og:url" content="${esc(absolute)}"><meta property="og:image" content="${esc(OG_IMAGE)}"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(ogAlt.ar)}">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(pageTitle)}"><meta name="twitter:description" content="${esc(desc.ar)}"><meta name="twitter:image" content="${esc(OG_IMAGE)}"><meta name="twitter:image:alt" content="${esc(ogAlt.ar)}">
-<link rel="icon" href="data:,"><link rel="stylesheet" href="${base}style.css?v=${CSS_V}"><script src="${base}site.js?v=${JS_V}"></script></head>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>${esc(pageTitle)}</title><meta name="description" content="${esc(pageDesc(desc,'ar'))}"><link rel="canonical" href="${esc(absolute)}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="${esc(NAME.ar)}"><meta property="og:locale" content="ar_EG"><meta property="og:locale:alternate" content="en_US"><meta property="og:title" content="${esc(pageTitle)}"><meta property="og:description" content="${esc(pageDesc(desc,'ar'))}"><meta property="og:url" content="${esc(absolute)}"><meta property="og:image" content="${esc(OG_IMAGE)}"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(ogAlt.ar)}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(pageTitle)}"><meta name="twitter:description" content="${esc(pageDesc(desc,'ar'))}"><meta name="twitter:image" content="${esc(OG_IMAGE)}"><meta name="twitter:image:alt" content="${esc(ogAlt.ar)}">
+<link rel="icon" href="${base}favicon-32.png" sizes="32x32" type="image/png"><link rel="icon" href="${base}favicon-16.png" sizes="16x16" type="image/png"><link rel="apple-touch-icon" href="${base}apple-touch-icon.png"><link rel="manifest" href="${base}manifest.webmanifest"><meta name="theme-color" content="#104536"><link rel="stylesheet" href="${base}style.css?v=${CSS_V}"><script src="${base}site.js?v=${JS_V}"></script></head>
 <body data-page="${id}"><button type="button" class="language" id="language" hidden lang="en" dir="ltr">English</button>${views}</body></html>\n`;
 }
 function save(filename, ...args) {fs.writeFileSync(path.join(root, filename),render(...args,filename));}
@@ -130,7 +138,7 @@ const desc = {
   about:b('مين عمل الموقع، ومصدر كل رقم فيه، وطريقة التصحيح.','Who made the site, where every figure comes from, and how to send a correction.'),
   start:b(clip(db.startHere.intro.ar),clip(db.startHere.intro.en))
 };
-save('index.html','index',db.title,'',desc.index,l=>`<section class="hero"><div class="hero-copy"><p class="kicker">${b(`دليل التقديم · ${schools.length} فرصة`,`Application guide · ${schools.length} opportunities`)[l]}</p><h1>${esc(db.title[l])}</h1><p class="statement">${esc(db.statement[l])}</p><div class="actions">${local('start.html',b('ابدأ من هنا','Start here')[l],'button')}${local('opportunities.html',b('شوفوا كل الفرص','Explore all opportunities')[l],'button secondary')}${local('calendar.html',b('شوفوا الديدلاينز','View deadlines')[l],'button secondary')}</div></div><aside class="hero-aside"><p class="hero-date">${rich(db.tagline[l])}</p></aside></section><section class="why"><p class="lead">${rich(db.intro[l].split('\n\n')[0])}</p></section>${start(l)}`);
+save('index.html','index',db.title,'',desc.index,l=>`<section class="hero"><div class="hero-copy"><p class="kicker">${b(`دليل التقديم · ${schools.length} فرصة`,`Application guide · ${schools.length} opportunities`)[l]}</p><h1 class="brand-h1">${esc(NAME[l])}</h1><p class="statement">${esc(db.statement[l])}</p><div class="actions">${local('start.html',b('ابدأ من هنا','Start here')[l],'button')}${local('opportunities.html',b('شوفوا كل الفرص','Explore all opportunities')[l],'button secondary')}${local('calendar.html',b('شوفوا الديدلاينز','View deadlines')[l],'button secondary')}</div></div><aside class="hero-aside"><p class="hero-date">${rich(db.tagline[l])}</p></aside></section><section class="why"><p class="lead">${rich(db.intro[l].split('\n\n')[0])}</p></section>${start(l)}`);
 function pick(k,label,items,l) {
   return `<label>${esc(label[l])}<select name="${k}"><option value="">${b('الكل','All')[l]}</option>${Object.entries(items).map(([key,v])=>`<option value="${key}">${esc(v[l])}</option>`).join('')}</select></label>`;
 }
@@ -192,6 +200,25 @@ ${pages.map(([file,priority,changefreq])=>`  <url><loc>${SITE}${file}</loc><last
 </urlset>
 `;
 fs.writeFileSync(path.join(root,'sitemap.xml'),sitemap);
+const manifest = {
+  name: `${NAME.ar} — ${DESCRIPTOR.ar}`,
+  short_name: NAME.ar,
+  description: DESCRIPTOR.ar,
+  lang: 'ar',
+  dir: 'rtl',
+  start_url: './',
+  scope: './',
+  display: 'standalone',
+  background_color: '#ffffff',
+  theme_color: '#104536',
+  icons: [
+    {src:'favicon-16.png',sizes:'16x16',type:'image/png'},
+    {src:'favicon-32.png',sizes:'32x32',type:'image/png'},
+    {src:'logo-mark.png',sizes:'64x64',type:'image/png'},
+    {src:'apple-touch-icon.png',sizes:'180x180',type:'image/png',purpose:'any'}
+  ]
+};
+fs.writeFileSync(path.join(root,'manifest.webmanifest'), JSON.stringify(manifest,null,2)+'\n');
 fs.writeFileSync(path.join(root,'robots.txt'),`User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
 fs.writeFileSync(path.join(root,'.nojekyll'),'');
 const unmapped=[...new Set(schools.flatMap(s=>s.fields.map(f=>f.label.en)).filter(x=>!detailTop.has(x)&&!detailGroups.some(g=>g.labels.includes(x))))];
