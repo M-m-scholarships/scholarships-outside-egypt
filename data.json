@@ -651,6 +651,7 @@
     {
       "number": 5,
       "award": "full",
+      "awardNote": {"ar": "ومتوسط المنحة بيغطي حوالي 77% من المصاريف.", "en": "The average grant covers about 77% of costs."},
       "slug": "milton",
       "name": {
         "ar": "Milton Academy",
@@ -771,6 +772,7 @@
     {
       "number": 6,
       "award": "full",
+      "awardNote": {"ar": "والموقع مش بيقول إذا كان الدوليين يقدروا يقدموا على مساعدة.", "en": "The site doesn't say whether international students can apply for aid."},
       "slug": "loomis-chaffee",
       "name": {
         "ar": "Loomis Chaffee",
@@ -2894,6 +2896,7 @@
     {
       "number": 23,
       "award": "full",
+      "awardNote": {"ar": "وممكن تكون كاملة أو جزئية على حسب الحاجة.", "en": "It may be full or partial depending on assessed need."},
       "slug": "uwc-egypt",
       "name": {
         "ar": "UWC Egypt",
@@ -3036,6 +3039,7 @@
     {
       "number": 24,
       "award": "full",
+      "awardNote": {"ar": "والتمويل للأسر اللي مش قادرة تدفع إلا قليل محدود جدًا.", "en": "Funding for families who can pay very little is very limited."},
       "slug": "think-global-school",
       "name": {
         "ar": "THINK Global School (TGS)",
@@ -3415,6 +3419,7 @@
     {
       "number": 27,
       "award": "full",
+      "awardNote": {"ar": "والتمويل المتاح للدوليين محدود.", "en": "Funding available to international families is limited."},
       "slug": "cate",
       "name": {
         "ar": "Cate School",
