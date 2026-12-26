@@ -194,7 +194,7 @@ html[lang="ar"] .timeline-rows dt{letter-spacing:0;font-size:.83rem}
 .card-award.unpublished b{color:var(--muted);font-weight:400}
 .card-meta,.backline{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .ordinal{font:700 .8rem/1.25 var(--text);color:var(--muted);min-width:max-content;direction:ltr;unicode-bidi:isolate}
-.badge{border-radius:var(--r);padding:4px 10px;font-size:.76rem;font-weight:700;line-height:1.35;display:inline-flex;align-items:center;gap:.45em;width:fit-content;max-width:100%;background:var(--sand);color:var(--muted);border:1px solid transparent}
+.badge{border-radius:var(--r);padding:4px 10px;font-size:.76rem;font-weight:700;line-height:1.35;display:inline-flex;align-items:center;gap:.45em;width:fit-content;max-width:100%;white-space:nowrap;background:var(--sand);color:var(--muted);border:1px solid transparent}
 .badge::before{content:"";inline-size:6px;block-size:6px;border-radius:50%;background:currentColor;flex:none}
 .badge.open{color:var(--green);background:var(--wash)}
 .badge.ineligible{color:var(--amber);background:var(--amber-wash);border-color:var(--amber-line)}
