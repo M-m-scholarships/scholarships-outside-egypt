@@ -76,7 +76,9 @@ function rich(x) {
   return x.split(/(\*\*[^*]+\*\*|https?:\/\/[^\s)]+)/g).map(y=>{
     if(y.startsWith('**')&&y.endsWith('**')) return `<strong>${esc(y.slice(2,-2))}</strong>`;
     if(urlRx.test(y)) return `<a class="url" dir="ltr" href="${esc(y)}">${esc(y)}</a>`;
-    return esc(y);
+    // A clock time keeps its own bidi isolate, so the comma after a year can never
+    // slide between the hour and the minutes.
+    return esc(y).replace(/(\d{1,2}:\d{2})/g,'<bdi>$1</bdi>');
   }).join('');
 }
 function prose(t) {
@@ -177,7 +179,7 @@ save('index.html','index',db.title,'',desc.index,l=>`<section class="hero"><div 
 // so a first-time reader meets the tool before the prose. It is a plain GET form:
 // the choices land in the list page's own URL and its filters pick them up.
 function homeFilters(l) {
-  return `<form class="filters home-filters" action="${route('','opportunities')}" method="get" role="search"><input type="hidden" name="lang" value="${l}"><label>${b('الصف','Grade')[l]}<select name="grade"><option value="">${b('كل الصفوف','Any grade')[l]}</option>${grades.map(g=>`<option value="${g.v}">${esc(g[l])}</option>`).join('')}</select></label>${pick('status',b('الحالة','Status'),status,l)}${pick('country',b('البلد','Country'),db.countries,l)}${pick('cost',b('التكلفة','Cost'),costs,l)}${pick('award',b('المنحة','Award'),awards,l)}${pick('type',b('النوع','Type'),types,l)}<button type="submit" class="button">${b('شوفوا الفرص','See the opportunities')[l]}</button></form>`;
+  return `<form class="filters home-filters" action="${route('','opportunities')}" method="get" role="search"><input type="hidden" name="lang" value="${l}"><label>${b('الصف','Grade')[l]}<select name="grade"><option value="">${b('كل الصفوف','Any grade')[l]}</option>${grades.map(g=>`<option value="${g.v}">${esc(g[l])}</option>`).join('')}</select></label>${pick('status',b('الحالة','Status'),status,l)}${pick('country',b('البلد','Country'),db.countries,l)}${pick('cost',b('التكلفة','Cost'),costs,l)}${pick('award',b('المنحة','Award'),awards,l)}${pick('type',b('النوع','Type'),types,l)}<button type="submit" class="button">${b('شوف الفرص','See the opportunities')[l]}</button></form>`;
 }
 function pick(k,label,items,l) {
   return `<label>${esc(label[l])}<select name="${k}"><option value="">${b('الكل','All')[l]}</option>${Object.entries(items).map(([key,v])=>`<option value="${key}">${esc(v[l])}</option>`).join('')}</select></label>`;
