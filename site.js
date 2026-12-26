@@ -89,7 +89,12 @@
         if (!el.dataset.date) continue;
         const lang = el.closest('[data-language]').lang === 'en' ? 'en' : 'ar';
         const state = deadlineState(el.dataset.date, el.dataset.ends);
-        el.textContent = countText(state, lang);
+        // A passed deadline already reads closed in its badge, so the countdown line goes
+        // quiet rather than repeating the state in the same row.
+        const wrap = el.closest('.card-count, .deadline-count');
+        el.hidden = state.passed;
+        if (wrap) wrap.hidden = state.passed;
+        el.textContent = state.passed ? '' : countText(state, lang);
         el.classList.toggle('passed', state.passed);
         const soon = !state.passed && state.days <= 7;
         el.classList.toggle('soon', soon);
