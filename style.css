@@ -145,6 +145,7 @@ blockquote.statement{margin:0 0 24px;padding-inline-start:16px;border-inline-sta
 .guide section h2,.about h2{margin-block-end:8px}
 .guide ul{padding-inline-start:1.5em;list-style:disc}
 .credit{font-weight:750;margin-block:17px 24px}
+.about-byline{font-weight:750;margin-block:6px 24px}
 .month{margin-block:20px 0}
 .month h2{font-size:1.22rem;margin-block-end:7px}
 .dates{list-style:none;padding:0;border:1px solid var(--line);border-radius:9px;overflow:hidden}

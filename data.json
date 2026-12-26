@@ -3902,8 +3902,8 @@
           "en": "Ready-to-send messages"
         },
         "body": {
-          "ar": "الرسائل تحت بالإنجليزي، لأن دي اللغة اللي بتتبعت بيها. غيّروا اللي بين الأقواس المربعة، وشيلوا أي سطر مش مناسب، وابعتوا من إيميل باسمكم الكامل. الثلاث رسائل دول لأكتر تلات حاجات بتوقف الناس: إعفاء الرسوم، وتوصية من مدرس، وسنة درجات ناقصة.",
-          "en": "The messages below are in English, because that is the language they get sent in. Replace what's in square brackets, delete any line that doesn't fit, and send from an email address with your full name on it. These three cover what stops people most often: a fee waiver, a teacher recommendation, and a missing year of grades."
+          "ar": "الرسائل تحت بالإنجليزي، لأن دي اللغة اللي بتتبعت بيها. غيّروا اللي بين الأقواس المربعة، وشيلوا أي سطر مش مناسب، وابعتوا من إيميل باسمكم الكامل. الرسائل دي لأكتر الحاجات اللي بتوقف الناس: إعفاء الرسوم، وتوصية من مدرس، وسنة درجات ناقصة، ومتابعة لما المدرسة ما تردش، وشكر بعد الإنترفيو، وإعفاء رسوم SAT أو SSAT، وسؤال عن تصديق الترانسكريبت المترجم.",
+          "en": "The messages below are in English, because that is the language they get sent in. Replace what's in square brackets, delete any line that doesn't fit, and send from an email address with your full name on it. These cover what stops people most often: a fee waiver, a teacher recommendation, a missing year of grades, following up when a school goes quiet, thanking an interviewer, a SAT or SSAT fee waiver, and asking whether a translated transcript needs certification."
         },
         "templates": [
           {
@@ -3926,6 +3926,34 @@
               "en": "When a preparatory year's records are missing, or the school doesn't issue official reports for an old year."
             },
             "body": "Subject: Missing school records — [Full name], applying for [grade] entry\n\nDear Admissions Office,\n\nMy name is [Full name] and I am applying to [School] for [grade] entry in [year].\n\nMy school records for [year] are incomplete: [say exactly what is missing, for example, my school does not keep reports from that year, or the file was lost when I changed schools]. What I can send is [what you do have, for example, a letter from the school, a report card, or an exam result].\n\nCould you tell me how you would like me to handle this, and whether there is anything I should send in place of the missing report?\n\nThank you,\n[Full name]\n[Email address]"
+          },
+          {
+            "when": {
+              "ar": "لما تعدي أسبوعين من غير رد، والديدلاين لسه بعيد. رسالة واحدة قصيرة، وبعدها ما تكرروهاش.",
+              "en": "Two weeks after you applied with no reply, while the deadline is still some way off. One short message, then leave it."
+            },
+            "body": "Subject: Following up on my application — [Full name], [grade] entry\n\nDear Admissions Office,\n\nMy name is [Full name] and I applied to [School] on [date] for [grade] entry in [year].\n\nI have not heard back yet, and I wanted to check that my application is complete. Could you tell me whether anything is still missing from my file? I can send it the same day.\n\nThank you for your time.\n\nSincerely,\n[Full name]\n[Email address]"
+          },
+          {
+            "when": {
+              "ar": "في نفس يوم الإنترفيو أو اليوم اللي بعده. رسالة قصيرة بتفضل في الذاكرة.",
+              "en": "The same day as the interview, or the day after. A short message that stays in the memory."
+            },
+            "body": "Subject: Thank you — [Full name], interview on [date]\n\nDear [Interviewer's name],\n\nThank you for taking the time to talk with me on [date]. I enjoyed hearing about [something specific from the conversation], and it made me more sure that [School] is where I want to study.\n\nIf there is anything else you need from me before the decision, please let me know.\n\nWith thanks,\n[Full name]\n[Email address]"
+          },
+          {
+            "when": {
+              "ar": "لما رسوم SAT أو SSAT تكون مشكلة. الإعفاء بيتطلب من الجهة اللي بتنظم الإمتحان، مش من المدرسة، فاسألوا الأول إذا كان متاح لمصر.",
+              "en": "When the SAT or SSAT fee is the problem. The waiver comes from the body that runs the test, not the school, so ask first whether it is available in Egypt."
+            },
+            "body": "Subject: Fee waiver request — [SAT / SSAT], [test date]\n\nDear [College Board / SSAT office],\n\nMy name is [Full name], and I am a student in [city], Egypt, applying to schools outside Egypt.\n\nI would like to register for the [SAT / SSAT] on [test date]. The fee is more than my family can pay. Could you tell me whether I am eligible for a fee waiver, and how I apply for one? If the waiver is arranged through my school rather than directly, please tell me which office at the school should send the request.\n\nThank you for your help.\n\nSincerely,\n[Full name]\n[School name and grade]\n[Email address]"
+          },
+          {
+            "when": {
+              "ar": "قبل ما تبعتوا الترانسكريبت المترجم، عشان تعرفوا إذا كان محتاج تصديق ومين اللي بيعمله.",
+              "en": "Before you send a translated transcript, so you know whether it needs certification and who does it."
+            },
+            "body": "Subject: Question about certified translation — [Full name], applying for [grade] entry\n\nDear Admissions Office,\n\nMy name is [Full name] and I am applying to [School] for [grade] entry in [year].\n\nMy school records are in Arabic, and I am having them translated into English. Could you confirm whether the translation needs to be certified, and if so, who is allowed to certify it — a licensed translator, a notary, or the Ministry of Education? If you accept a translation certified by a particular body, please tell me which one, so I send the version you need the first time.\n\nThank you for your time.\n\nSincerely,\n[Full name]\n[Email address]"
           }
         ]
       },
@@ -3956,5 +3984,9 @@
   "statement": {
     "ar": "\"برة\" مش معمولة عشان تشوف ديدلاين وتقول يخسارة فاتتني. \"برة\" معمولة عشان تلاقي فرصة تنفعك، وتلاقي في نفسك اللي يخليك تستاهلها.",
     "en": "\"برة\" isn't built so you see a deadline and say \"I missed it\". \"برة\" is built so you find an opportunity that fits you, and find in yourself what makes you deserve it."
+  },
+  "aboutOpening": {
+    "ar": "مريم فتحي — مؤسسة موقع برة.\n\nبرة مش موقع تلاقي فيه منح وخلاص. هي مكان تجمع فيه معرفة عن منح أكتر، وتعرف إيه اللي يخليك تستاهلها.\n\nوأنا زيكم، طالبة بتقدم. ضيعت وقت كبير أدور على معلومات صحيحة.",
+    "en": "Mariam Fathy — founder of برة.\n\nبرة isn't a site where you find scholarships and that's it. It's a place where what people know about more scholarships comes together, and where you learn what makes you deserve them.\n\nI'm one of you, a student applying too. I wasted a lot of time looking for information I could trust."
   }
 }
