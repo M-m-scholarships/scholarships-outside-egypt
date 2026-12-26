@@ -114,7 +114,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "deadlineFrom": "2026-12-25"
  },
  "kingswood": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -150,7 +151,8 @@
   "changed": {
    "ar": "الصف 12 كان مسجل على الموقع غلط؛ اتشال.",
    "en": "Grade 12 was wrongly listed on the site; it was removed."
-  }
+  },
+  "deadlineFrom": "2026-12-25"
  },
  "masters": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -177,7 +179,8 @@
   "changed": {
    "ar": "نطاق الصفوف 9-12 اتشال، لأنه مش منشور عندهم.",
    "en": "The 9-12 grade range was removed; their page publishes none."
-  }
+  },
+  "deadlineFrom": "2026-12-25"
  },
  "st-andrews": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -186,7 +189,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "deadlineFrom": "2026-12-25"
  },
  "st-pauls": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -213,7 +217,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "deadlineFrom": "2026-12-25"
  },
  "webb": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -231,7 +236,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "deadlineFrom": "2026-12-25"
  },
  "african-leadership-academy": {
   "age": "«For admission in 2027, applicants must have been born on or after September 1, 2007.»",
@@ -240,7 +246,8 @@
   "changed": {
    "ar": "شرط إتمام الصف 10 اتشال، والحالة بقت مفتوح، لأن صفحتهم بتقول إن السن هو العامل الوحيد للاستبعاد.",
    "en": "The Grade 10 condition was removed and the status opened: their page says age is the only excluding factor."
-  }
+  },
+  "deadlineFrom": "2026-12-25"
  },
  "uwc-egypt": {
   "age": "«Applicants must be born between 1 January 2009 and 31 December 2011.»",
@@ -267,7 +274,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "deadlineFrom": "2026-12-25"
  },
  "techgirls": {
   "age": "«Are between the ages of 15 and 17 at the start of the exchange on July 11, 2026» و«Born on or between July 12, 2008 and July 11, 2011»",
@@ -276,6 +284,7 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "deadlineFrom": "2026-12-25"
  }
 }

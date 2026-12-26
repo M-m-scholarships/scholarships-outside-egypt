@@ -1,5 +1,5 @@
 {
- "researchDate": "2026-12-25",
+ "researchDate": "2026-12-27",
  "title": {
   "ar": "منح ومدارس برّة مصر",
   "en": "Scholarships and schools outside Egypt"
@@ -13,8 +13,8 @@
   "en": "A guide to scholarships and schools outside Egypt"
  },
  "tagline": {
-  "ar": "دليل للطلبة المصريين. كل رقم فيه متقرا من الموقع الرسمي للجهة يوم 25 ديسمبر 2026.",
-  "en": "A guide for Egyptian students. Every figure here was read on the institution's official site on 25 December 2026."
+  "ar": "دليل للطلبة المصريين. آخر مراجعة كاملة: 27 ديسمبر 2026. تسع فرص ديدلاينها لسه من مراجعة 25 ديسمبر، ومعلّمة في صفحة المصادر.",
+  "en": "A guide for Egyptian students. Last full review: 27 December 2026. Nine opportunities still carry a deadline from the 25 December review, and are marked on the sources page."
  },
  "intro": {
   "ar": "أنا طالبة مصرية، وبدور على منحة برّة مصر. عملت الصفحة دي لأني ضعت شهر كامل وأنا بدور على حاجات مفروض تكون في مكان واحد: مين بياخد إمتحان إنجليزي، مين بيطلب توصية من المدرس، فين الديدلاين، والرسوم كام. الصفحة دي للطلبة المصريين في أي صف إعدادي أو ثانوي.\n\nأنا مش مؤسسة ومش مستشارة. الصفحة دي فيها اللي وصلتله من مواقع الجهات نفسها، ومكتوب جنب كل حاجة اللينك اللي جبتها منه، عشان أي حد يرجع للمصدر بنفسه قبل ما يبعت أي حاجة. كل ما هو مكتوب \"مش منشور\" معناه إن الجهة ما نشرتش المعلومة، مش إنها مش موجودة.",
@@ -535,8 +535,8 @@
   "en": "In date order, earliest first. \"Open\" means the cycle is running, \"closed\" means the deadline has passed, and \"conditional\" means the institution published a requirement that not everyone meets; each entry states that requirement so you can judge for yourself."
  },
  "sourceNote": {
-  "ar": "كل رقم هنا اتقرا من الموقع الرسمي للجهة يوم 25 ديسمبر 2026. التفاصيل والتناقضات لكل مدرسة في صفحة الفرصة نفسها، والموقع الرسمي هو الحكم.",
-  "en": "Every figure was read on the institution’s official site on 25 December 2026. Each opportunity’s page carries its own details and contradictions, and the official site is the final word."
+  "ar": "كل رقم هنا اتقرا من الموقع الرسمي للجهة. آخر مراجعة كاملة: 27 ديسمبر 2026. تسع فرص ديدلاينها لسه من مراجعة 25 ديسمبر، ومعلّمة في صفحة المصادر. التفاصيل والتناقضات لكل مدرسة في صفحة الفرصة نفسها، والموقع الرسمي هو الحكم.",
+  "en": "Every figure was read on the institution’s official site. Last full review: 27 December 2026. Nine opportunities still carry a deadline from the 25 December review, and are marked on the sources page. Each opportunity’s page carries its own details and contradictions, and the official site is the final word."
  },
  "credits": {
   "ar": "أسست الموقع وبحثت محتواه وطوّرته مريم فتحي.",
@@ -5678,8 +5678,8 @@
    "en": "Zero to submitted"
   },
   "intro": {
-   "ar": "الصفحة دي مسار مرتب: اللي تجمعوه، اللي تطلبوه، اللي تمتحنوه، اللي تبعته، وإزاي تقرأوا الديدلاين. كل معلومة مربوطة بمصدرها الرسمي زي باقي الموقع، والبحث بتاريخ 25 ديسمبر 2026.",
-   "en": "This page is the path in order: what to collect, what to ask for, what to sit, what to send, and how to read a deadline. Every claim is tied to its official source the way the rest of the site is, and the research is dated 25 December 2026."
+   "ar": "الصفحة دي مسار مرتب: اللي تجمعوه، اللي تطلبوه، اللي تمتحنوه، اللي تبعته، وإزاي تقرأوا الديدلاين. كل معلومة مربوطة بمصدرها الرسمي زي باقي الموقع. آخر مراجعة كاملة: 27 ديسمبر 2026.",
+   "en": "This page is the path in order: what to collect, what to ask for, what to sit, what to send, and how to read a deadline. Every claim is tied to its official source the way the rest of the site is. Last full review: 27 December 2026."
   },
   "sections": [
    {
