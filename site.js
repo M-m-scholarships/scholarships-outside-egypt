@@ -55,6 +55,10 @@
         const state = deadlineState(el.dataset.date, el.dataset.ends);
         el.textContent = countText(state, lang);
         el.classList.toggle('passed', state.passed);
+        const soon = !state.passed && state.days <= 7;
+        el.classList.toggle('soon', soon);
+        const block = el.closest('.card-deadline, .detail-deadline');
+        if (block) block.classList.toggle('soon', soon);
         const row = el.closest('li');
         if (row) row.classList.toggle('past', state.passed);
       }
