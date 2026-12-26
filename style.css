@@ -86,8 +86,6 @@ html[lang="ar"] :is(h1,h2,h3){line-height:1.36;letter-spacing:normal}
 .template pre{margin:0;padding:13px;border:1px solid var(--line);border-radius:8px;background:var(--paper);overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;font:450 .86rem/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--ink)}
 .template .copy{margin-block-start:10px;font-size:.85rem;padding:8px 14px}
 .plan-link{margin-block-start:10px;font-size:.82rem;line-height:1.5}
-.closed-note{margin-block-start:10px;padding:9px 11px;border-radius:8px;background:var(--sand);border:1px solid var(--line);color:var(--muted);font-size:.82rem;line-height:1.6}
-.closed-note.standing{margin-block:0 14px;background:var(--wash);border-color:var(--green-border);color:var(--green);font-size:.88rem}
 .plan-link a{color:var(--green)}
 .index-note,.results{color:var(--muted);font-size:.88rem}
 .index-note{margin-block:11px 14px}
