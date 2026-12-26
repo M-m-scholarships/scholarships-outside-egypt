@@ -958,14 +958,13 @@
      8,
      9,
      10,
-     11,
-     12
+     11
     ],
     "basis": "range",
     "source": "https://www.groton.org/",
     "note": {
-     "ar": "الموقع بيوصف المدرسة بأنها مدرسة صفوف 8-12.",
-     "en": "The site describes the school as grades 8-12."
+     "ar": "صفحة التقديم بتفصل الامتحانات للصفوف 8 و9 و10 و11 (Second to Fifth Form)؛ الصف 12 مش مذكور.",
+     "en": "The application page addresses testing for Forms II to V (grades 8-11); grade 12 is not mentioned."
     }
    },
    "money": {
@@ -1907,16 +1906,12 @@
    "url": "https://www.blair.edu/admission/application-process",
    "status": "open",
    "eligibility": {
-    "entryGrades": [
-     9,
-     10,
-     11
-    ],
+    "entryGrades": [],
     "basis": "entry",
     "source": "https://www.blair.edu/admission/application-process/faqs-about-blair-admission",
     "note": {
-     "ar": "بيتكلموا عن متقدمين للصفوف 9 أو 10 أو 11 في شروط الامتحانات.",
-     "en": "Their test requirements speak of applicants for 9th, 10th and 11th grades."
+     "ar": "صفحة التقديم بتفصل المتقدمين للصف 9 والصف 10، ومفيش جملة ناشرة لنطاق الصفوف اللي بيقبلوها.",
+     "en": "The application page addresses Grade 9 and Grade 10 applicants; it does not publish a grade range."
     }
    },
    "money": {
@@ -2381,17 +2376,12 @@
    "url": "https://www.webb.org/admission/how-to-apply",
    "status": "open",
    "eligibility": {
-    "entryGrades": [
-     9,
-     10,
-     11,
-     12
-    ],
+    "entryGrades": [],
     "basis": "range",
     "source": "https://www.webb.org/about",
     "note": {
-     "ar": "بيوصفوا المدرسة بأن طلبتها في صفوف 9-12.",
-     "en": "They describe the school as having students in grades 9-12."
+     "ar": "صفحتهم مش ناشرة نطاق الصفوف اللي بيقبلوها في الصفحة اللي اتقرت.",
+     "en": "Their page does not publish a grade range."
     }
    },
    "money": {
@@ -2858,17 +2848,12 @@
    "url": "https://www.nmhschool.org/admission/how-to-apply",
    "status": "open",
    "eligibility": {
-    "entryGrades": [
-     9,
-     10,
-     11,
-     12
-    ],
+    "entryGrades": [],
     "basis": "range",
     "source": "https://www.nmhschool.org/",
     "note": {
-     "ar": "بيوصفوا المدرسة بأنها لصفوف 9-12 وسنة ما بعد التخرج.",
-     "en": "They describe the school as serving grades 9 through 12 plus a postgraduate year."
+     "ar": "صفحتهم مش ناشرة نطاق الصفوف اللي بيقبلوها في الصفحة اللي اتقرت.",
+     "en": "Their page does not publish a grade range."
     }
    },
    "money": {
@@ -3526,14 +3511,13 @@
     "entryGrades": [
      9,
      10,
-     11,
-     12
+     11
     ],
     "basis": "range",
     "source": "https://www.lawrenceville.org/admission",
     "note": {
-     "ar": "بيوصفوا المدرسة بأنها لصفوف 9-12.",
-     "en": "They describe the school as for grades 9-12."
+     "ar": "صفحة التقديم بتفصل الامتحانات للصفوف 9 و10 و11 (Second to Fourth Form)؛ الصف 12 مش مذكور.",
+     "en": "The application page addresses testing for Forms II to IV (grades 9-11); grade 12 is not mentioned."
     }
    },
    "money": {
@@ -3857,22 +3841,21 @@
     "en": "African Leadership Academy (ALA)"
    },
    "url": "https://www.africanleadershipacademy.org/apply/",
-   "status": "ineligible",
+   "status": "open",
    "money": {
     "ar": "مساعدة على حسب دخل الأسرة بتتحدد بعد القبول، و97% من الطلبة بياخدوا مساعدة، والمصاريف 30,900 دولار في السنة شاملة السكن والأكل. رسوم التقديم مش منشورة.",
     "en": "Help is decided after admission from family income; 97% of students get aid, and it costs $30,900 a year including housing and meals. The application fee isn't published."
    },
    "statusLabel": {
-    "ar": "من صف 10 وفوق",
-    "en": "Grade 10 and above"
+    "ar": "مفتوح",
+    "en": "Open"
    },
    "eligibility": {
     "birthFrom": "2007-09-01",
-    "minCompletedGrade": 10,
     "source": "https://www.africanleadershipacademy.org/apply/",
     "note": {
-     "ar": "المولودون في 1 سبتمبر 2007 أو بعده، وبعد إتمام الصف العاشر.",
-     "en": "Born on or after 1 September 2007, with grade 10 completed."
+     "ar": "المولودون في 1 سبتمبر 2007 أو بعده. وصفحتهم بتقول إن السن هو العامل الوحيد اللي ممكن يستبعد حد: «no single factor, except age, will be used to exclude any candidate». مفيش شرط صف منشور.",
+     "en": "Born on or after 1 September 2007. Their page says age is the only factor that can exclude a candidate: “no single factor, except age, will be used to exclude any candidate”. No grade condition is published."
     },
     "basis": "entry"
    },
@@ -4726,17 +4709,12 @@
    "url": "https://www.emmawillard.org/admissions/application-process",
    "status": "open",
    "eligibility": {
-    "entryGrades": [
-     9,
-     10,
-     11,
-     12
-    ],
+    "entryGrades": [],
     "basis": "range",
     "source": "https://www.emmawillard.org/admissions",
     "note": {
-     "ar": "بيوصفوا المدرسة بأنها للبنات في صفوف 9-12.",
-     "en": "They describe the school as a girls' school, grades 9 to 12."
+     "ar": "صفحتهم مش ناشرة نطاق الصفوف اللي بيقبلوها في الصفحات اللي اتقرت.",
+     "en": "Their pages do not publish a grade range."
     }
    },
    "money": {
