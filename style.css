@@ -272,6 +272,8 @@ html[lang="ar"] .guide-decision{font-family:var(--arabic);font-weight:700;font-s
 .about-byline{font-weight:700;margin-block:6px 24px}
 .month{margin-block:20px 0}
 .month h2{font-size:var(--fs-h3);margin-block-end:7px}
+.date-detail h3{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px}
+.date-detail h3 .badge{font-size:.7rem;padding:2px 9px}
 .dates{list-style:none;padding:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
 .dates li{padding:10px 13px;display:grid;grid-template-columns:40px minmax(0,1fr) minmax(0,240px);align-items:center;gap:10px;border-block-end:1px solid var(--line)}
 .dates li:last-child{border:0}

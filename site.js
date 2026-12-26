@@ -106,7 +106,7 @@
       for (const el of badges) {
         // A badge and a countdown in the same block are one deadline. The badge reads the
         // countdown's own date, so the two can never show different states.
-        const scope = el.closest('.detail-head') || el.closest('.school-card') || el.closest('.date-state') || el.parentElement;
+        const scope = el.closest('.detail-head') || el.closest('.school-card') || el.closest('.date-state') || el.closest('.date-detail') || el.parentElement;
         const ref = scope ? scope.querySelector('[data-countdown]') : null;
         const date = (ref && ref.dataset.date) || el.dataset.date;
         const ends = ref ? ref.dataset.ends : el.dataset.ends;
