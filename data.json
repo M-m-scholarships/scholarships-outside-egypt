@@ -4032,21 +4032,19 @@
     "en": "The Macmillan award amount isn't published; need-based aid is limited and needs full financial disclosure. Boarding is R387,060 a year, and international students pay a full term as a deposit. The application fee isn't published."
    },
    "statusLabel": {
-    "ar": "صفوف 5 / 6 / 8 / 10",
-    "en": "Entering Grades 5, 6, 8, 10"
+    "ar": "دخول الصفين 8 و 10",
+    "en": "Entry to Grades 8 and 10"
    },
    "eligibility": {
     "entryGrades": [
-     5,
-     6,
      8,
      10
     ],
     "basis": "entry",
     "source": "https://kingswoodcollege.com/admissions/scholarships/",
     "note": {
-     "ar": "المنح متاحة للداخلين في الصفوف 5 و6 و8 و10.",
-     "en": "Scholarships are offered to pupils entering Grades 5, 6, 8 or 10."
+     "ar": "منح 2028 للدخول في الصف 8 أو الصف 10، والتقديم بيقفل الجمعة 22 يناير 2027.",
+     "en": "The 2028 scholarships are for entry into Grade 8 or Grade 10, and applications close on Friday, 22 January 2027."
     }
    },
    "countries": [
@@ -4080,8 +4078,8 @@
       "en": "Cost at a glance"
      },
      "text": {
-      "ar": "مفيش امتحان مذكور. بس المنحة لدخول صف 10 في 2028.",
-      "en": "No test mentioned. But the scholarship is for entry to Grade 10 in 2028."
+      "ar": "مفيش امتحان مذكور. بس المنح للدخول في الصف 8 أو الصف 10 في 2028.",
+      "en": "No test mentioned. But the scholarships are for entry to Grade 8 or Grade 10 in 2028."
      }
     },
     {
