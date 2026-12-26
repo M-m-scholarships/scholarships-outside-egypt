@@ -1,15 +1,15 @@
 {
   "researchDate": "2026-12-25",
   "title": {
-    "ar": "منح ومدارس برة مصر",
+    "ar": "منح ومدارس برّة مصر",
     "en": "Scholarships and schools outside Egypt"
   },
   "name": {
-    "ar": "برة",
-    "en": "برة"
+    "ar": "برّة",
+    "en": "برّة"
   },
   "descriptor": {
-    "ar": "دليل المنح والمدارس برة مصر",
+    "ar": "دليل المنح والمدارس برّة مصر",
     "en": "A guide to scholarships and schools outside Egypt"
   },
   "tagline": {
@@ -17,7 +17,7 @@
     "en": "A guide for Egyptian students. Every figure here was read on the institution's official site on 25 December 2026."
   },
   "intro": {
-    "ar": "أنا طالبة مصرية، وبدور على منحة برة مصر. عملت الصفحة دي لأني ضعت شهر كامل وأنا بدور على حاجات مفروض تكون في مكان واحد: مين بياخد إمتحان إنجليزي، مين بيطلب توصية من المدرس، فين الديدلاين، والرسوم كام. الصفحة دي للطلبة المصريين في أي صف إعدادي أو ثانوي.\n\nأنا مش مؤسسة ومش مستشارة. الصفحة دي فيها اللي وصلتله من مواقع الجهات نفسها، ومكتوب جنب كل حاجة اللينك اللي جبتها منه، عشان أي حد يرجع للمصدر بنفسه قبل ما يبعت أي حاجة. كل ما هو مكتوب \"مش منشور\" معناه إن الجهة ما نشرتش المعلومة، مش إنها مش موجودة.",
+    "ar": "أنا طالبة مصرية، وبدور على منحة برّة مصر. عملت الصفحة دي لأني ضعت شهر كامل وأنا بدور على حاجات مفروض تكون في مكان واحد: مين بياخد إمتحان إنجليزي، مين بيطلب توصية من المدرس، فين الديدلاين، والرسوم كام. الصفحة دي للطلبة المصريين في أي صف إعدادي أو ثانوي.\n\nأنا مش مؤسسة ومش مستشارة. الصفحة دي فيها اللي وصلتله من مواقع الجهات نفسها، ومكتوب جنب كل حاجة اللينك اللي جبتها منه، عشان أي حد يرجع للمصدر بنفسه قبل ما يبعت أي حاجة. كل ما هو مكتوب \"مش منشور\" معناه إن الجهة ما نشرتش المعلومة، مش إنها مش موجودة.",
     "en": "I'm an Egyptian student looking for a scholarship outside Egypt. I made this page because I lost a whole month looking for things that should've been in one place: who asks for an English test, who needs a teacher recommendation, when the deadline is and how much it costs. The page is for Egyptian students, whatever year of preparatory or secondary school they're in.\n\nI'm not an organization or an adviser. This page has what I found on the institutions' own websites, with the link next to each entry so you can check it yourself before you send anything. If I say \"not published\", it means the institution hasn't posted the information, not that it doesn't exist."
   },
   "start": {
@@ -263,6 +263,21 @@
           "en": "Open"
         },
         "endsAt": "2026-12-31T23:59:00-05:00"
+      },
+      "fit": {
+        "suits": {
+          "ar": "مولود بين 26 أغسطس 2010 و26 يونيو 2012، وعندك إنجليزي شغال من غير درجة، وتقدر تسافر أربع أسابيع لنيويورك.",
+          "en": "You were born between 26 August 2010 and 26 June 2012, you can work in English with no score needed, and you can travel to New York for four weeks."
+        },
+        "weighs": {
+          "ar": "الموقع بيقول إنهم بيدوروا على تنوّع الاهتمامات والشغف، وعلى خلفيات ثقافية واقتصادية مختلفة، وعلى دافع حقيقي إنك تعمل فرق في الدنيا، كبير أو صغير.",
+          "en": "The site says they look for a range of qualities, passions and interests, for different cultural and economic backgrounds, and for a real drive to make a difference, big or small."
+        },
+        "weighsSource": "https://www.lajf.org/faq-crs",
+        "step": {
+          "ar": "اختار شخص كبير مش من عيلتك، مدرّس أو مدرب، وكلّمه النهارده وخد موافقته إن اسمه يتحط في خانة Candidate Reference.",
+          "en": "Pick an adult outside your family, a teacher or a coach, ask them today, and get their yes before their name goes in the Candidate Reference field."
+        }
       }
     },
     {
@@ -405,6 +420,21 @@
         "status": {
           "ar": "مفتوح",
           "en": "Open"
+        }
+      },
+      "fit": {
+        "suits": {
+          "ar": "مصري أو مقيم في مصر، مولود بين 1 سبتمبر 2009 و1 أبريل 2012، عندك 15 لـ17.5 سنة وقت بداية البرنامج، وتقدر تدرس كله بالإنجليزي.",
+          "en": "Egyptian or resident in Egypt, born between 1 September 2009 and 1 April 2012, 15 to 17.5 when the program starts, and able to study entirely in English."
+        },
+        "weighs": {
+          "ar": "الموقع بيقول إن أقوى المتقدمين عندهم اهتمام بالاستدامة وSTEM والسفر، وفضول إنهم يتعلموا عن ثقافات تانية ويتعاملوا معاها. واللي بيعدّي بيتعمله إنترفيو أونلاين.",
+          "en": "The site says the strongest candidates show interest in sustainability, STEM and travel, and curiosity about other cultures. Applicants who get through are interviewed online."
+        },
+        "weighsSource": "https://afs.org/global-stem/academies/",
+        "step": {
+          "ar": "اكتب صفحة واحدة عن مشكلة حقيقية في مدرستك أو في شارعك، وإيه اللي ممكن يتعمل فيها، بكلماتك ومن غير أي أداة ذكاء اصطناعي.",
+          "en": "Write one page about a real problem in your school or street and what could be done about it, in your own words and without an AI tool."
         }
       }
     },
@@ -607,7 +637,7 @@
             "en": "Fees"
           },
           "text": {
-            "ar": "60 دولار لأمريكا وكندا، 125 دولار لبرة. وفي تناقض على موقعهم: فورم إعفاء موجود، ومكتوب في مكان إن مفيش إعفاء بعد 31 يناير، وفي مكان تاني إن مفيش إعفاء خالص دلوقتي.",
+            "ar": "60 دولار لأمريكا وكندا، 125 دولار لبرّة. وفي تناقض على موقعهم: فورم إعفاء موجود، ومكتوب في مكان إن مفيش إعفاء بعد 31 يناير، وفي مكان تاني إن مفيش إعفاء خالص دلوقتي.",
             "en": "$60 for the US and Canada, $125 from elsewhere. The site contradicts itself: there's a fee waiver form, one page says no waivers after 31 January, and another says there are no waivers at all right now."
           }
         },
@@ -855,7 +885,7 @@
             "en": "Fees"
           },
           "text": {
-            "ar": "75 دولار لأمريكا وكندا والمكسيك، و160 دولار لبرة أمريكا الشمالية، وبيتطلب money order من بنك أمريكي. إعفاء بالتواصل المباشر. وفيه رسوم دولية منفصلة للطالب الدولي 1140 دولار.",
+            "ar": "75 دولار لأمريكا وكندا والمكسيك، و160 دولار لبرّة أمريكا الشمالية، وبيتطلب money order من بنك أمريكي. إعفاء بالتواصل المباشر. وفيه رسوم دولية منفصلة للطالب الدولي 1140 دولار.",
             "en": "$75 for the US, Canada and Mexico, $160 outside North America, with a money order from a US bank required. Contact the school directly for a waiver. There's a separate $1,140 international student fee."
           }
         },
@@ -2100,6 +2130,21 @@
           "ar": "مفتوح",
           "en": "Open"
         }
+      },
+      "fit": {
+        "suits": {
+          "ar": "معاك SSAT أو ISEE (Upper Level)، وامتحان إنجليزي موصى بيه بشدة، ومحتاج مساعدات، لأن القبول عندهم مش بيعتمد على القدرة على الدفع.",
+          "en": "You have an Upper Level SSAT or ISEE, an English test is strongly recommended, and you need aid, because admission there doesn't depend on ability to pay."
+        },
+        "weighs": {
+          "ar": "بيقولوا إنهم بيهتموا بفضولك وشخصيتك، مش بقدرتك على الدفع: القبول عندهم need-blind، وطلب المساعدات مش بيقلل فرصك.",
+          "en": "They say they care about your curiosity and your character, not your ability to pay: admission is need-blind, and applying for aid doesn't lower your chances."
+        },
+        "weighsSource": "https://exeter.edu/admissions/",
+        "step": {
+          "ar": "اعمل حساب على Gateway to Prep Schools وابدأ الـCandidate Profile، أول خطوة في الطلب ومجانية.",
+          "en": "Open a Gateway to Prep Schools account and start the Candidate Profile. It's the first step, and it's free."
+        }
       }
     },
     {
@@ -2226,6 +2271,21 @@
         "status": {
           "ar": "مفتوح",
           "en": "Open"
+        }
+      },
+      "fit": {
+        "suits": {
+          "ar": "الاختبارات عندهم اختيارية، فمش لازم درجة SSAT، بس امتحان إنجليزي موصى بيه بشدة، والدليل المنشور TOEFL 100 أو IELTS 7 أو Duolingo 130.",
+          "en": "Testing is optional there, so you don't need an SSAT score, but an English test is strongly recommended, with published guidance of TOEFL 100, IELTS 7 or Duolingo 130."
+        },
+        "weighs": {
+          "ar": "الموقع بيقول إن اللي مش بيبعتوا درجات بيتقيّموا بالدرجات والترانسكريبت والمواد الدراسية والإنترفيو والتوصيات والأنشطة.",
+          "en": "The site says applicants who don't send scores are evaluated on grades, transcripts, coursework, the interview, recommendations and extracurricular involvement."
+        },
+        "weighsSource": "https://www.choate.edu/admission/frequently-asked-questions",
+        "step": {
+          "ar": "اكتب قايمة بأنشطتك في آخر سنتين: اسم النشاط، دورك فيه، وعدد الساعات في الأسبوع.",
+          "en": "Write a list of your activities over the last two years: what it was, your role, and the hours a week."
         }
       }
     },
@@ -2357,6 +2417,21 @@
           "ar": "مفتوح",
           "en": "Open"
         }
+      },
+      "fit": {
+        "suits": {
+          "ar": "معاك SSAT أو ISEE، وامتحان إنجليزي إجباري بحد أدنى منشور TOEFL 100، ومستعد تدرس من غير أي دعم إنجليزي في المدرسة.",
+          "en": "You have an SSAT or ISEE, a required English test with a published minimum of TOEFL 100, and you're ready to study with no English support at the school."
+        },
+        "weighs": {
+          "ar": "لجنة القبول بتقول إن كل جزء من الطلب بيتوزن بالتساوي، وإنهم بيدوروا على شخصية استثنائية واستقلالية ومواطنة كويسة.",
+          "en": "The admission committee says it weighs every part of the application equally, and that it looks for extraordinary character, independence and good citizenship."
+        },
+        "weighsSource": "https://www.hotchkiss.org/admission/faqs",
+        "step": {
+          "ar": "شوف أقرب ميعاد لـSSAT أو ISEE من مصر، واعرف الرسوم وإعفاءها، وحدد لو هتحتاج إعفاء قبل ما تحجز.",
+          "en": "Find the nearest SSAT or ISEE date from Egypt, check the fee and the waiver, and work out whether you'll need one before you book."
+        }
       }
     },
     {
@@ -2468,7 +2543,7 @@
             "en": "Interview"
           },
           "text": {
-            "ar": "في الكامبس قبل 15 يناير، والدوليين اللي بيدرسوا برة ممكن يعملوه أونلاين من خلال Vericant، وده بيغطي الشرط كامل. Vericant خدمة مدفوعة من طرف تالت.",
+            "ar": "في الكامبس قبل 15 يناير، والدوليين اللي بيدرسوا برّة ممكن يعملوه أونلاين من خلال Vericant، وده بيغطي الشرط كامل. Vericant خدمة مدفوعة من طرف تالت.",
             "en": "An on-campus interview before 15 January. International applicants studying abroad can do it online through Vericant, which fully meets the interview requirement. Vericant is a paid third-party service."
           }
         },
@@ -2496,6 +2571,20 @@
         "status": {
           "ar": "مفتوح",
           "en": "Open"
+        }
+      },
+      "fit": {
+        "suits": {
+          "ar": "معاك SSAT أو ISEE، ومستعد لإنترفيو (أونلاين عن طريق Vericant للمصريين)، وتقدر تترجم درجاتك للإنجليزي.",
+          "en": "You have an SSAT or ISEE, you're ready for an interview (online through Vericant from Egypt), and you can get your grade reports translated into English."
+        },
+        "weighs": {
+          "ar": "مش منشور. الصفحة بتشرح الخطوات والمطلوب، ومش بتقول إيه اللي بيتوزن في الاختيار.",
+          "en": "Not published. The page sets out the steps and what to submit, but not what the selection weighs."
+        },
+        "step": {
+          "ar": "اكتب مسودة أولى في 200 كلمة لإجابة واحدة من مقالاتهم، بكلماتك.",
+          "en": "Draft 200 words for one of their essay questions, in your own words."
         }
       }
     },
@@ -2588,7 +2677,7 @@
             "en": "Tests"
           },
           "text": {
-            "ar": "واحد من SSAT Upper أو ISEE Upper أو PSAT أو SAT أو ACT، **زائد** إنجليزي TOEFL iBT أو IELTS أو Duolingo لأي حد في مدرسة برة أمريكا مش إنجليزي. الأرقام اللي بيقولوها لمستوى الطلبة الدوليين اللي بيتقبلوا: TOEFL 100، IELTS 7.5، Duolingo 135. مفيش مسار بديل أو دعم إنجليزي مذكور.",
+            "ar": "واحد من SSAT Upper أو ISEE Upper أو PSAT أو SAT أو ACT، **زائد** إنجليزي TOEFL iBT أو IELTS أو Duolingo لأي حد في مدرسة برّة أمريكا مش إنجليزي. الأرقام اللي بيقولوها لمستوى الطلبة الدوليين اللي بيتقبلوا: TOEFL 100، IELTS 7.5، Duolingo 135. مفيش مسار بديل أو دعم إنجليزي مذكور.",
             "en": "One of Upper Level SSAT, Upper Level ISEE, PSAT, SAT or ACT, **plus** TOEFL iBT, IELTS or Duolingo for anyone at a non-English-speaking school outside the US. The school lists these as typical scores for admitted international students: TOEFL 100, IELTS 7.5, Duolingo 135. No alternative route or English support is mentioned."
           }
         },
@@ -4240,12 +4329,12 @@
     ]
   },
   "statement": {
-    "ar": "\"برة\" مش معمولة عشان تشوف ديدلاين وتقول يخسارة فاتتني. \"برة\" معمولة عشان تلاقي فرصة تنفعك، وتلاقي في نفسك اللي يخليك تستاهلها.",
-    "en": "\"برة\" isn't built so you see a deadline and say \"I missed it\". \"برة\" is built so you find an opportunity that fits you, and find in yourself what makes you deserve it."
+    "ar": "\"برّة\" مش معمولة عشان تشوف ديدلاين وتقول يخسارة فاتتني. \"برّة\" معمولة عشان تلاقي فرصة تنفعك، وتلاقي في نفسك اللي يخليك تستاهلها.",
+    "en": "\"برّة\" isn't built so you see a deadline and say \"I missed it\". \"برّة\" is built so you find an opportunity that fits you, and find in yourself what makes you deserve it."
   },
   "aboutOpening": {
-    "ar": "مريم فتحي — مؤسسة موقع برة.\n\nبرة مش موقع تلاقي فيه منح وخلاص. هي مكان تجمع فيه معرفة عن منح أكتر، وتعرف إيه اللي يخليك تستاهلها.\n\nوأنا زيكم، طالبة بتقدم. ضيعت وقت كبير أدور على معلومات صحيحة.",
-    "en": "Mariam Fathy — founder of برة.\n\nبرة isn't a site where you find scholarships and that's it. It's a place where what people know about more scholarships comes together, and where you learn what makes you deserve them.\n\nI'm one of you, a student applying too. I wasted a lot of time looking for information I could trust."
+    "ar": "مريم فتحي — مؤسسة موقع برّة.\n\nبرّة مش موقع تلاقي فيه منح وخلاص. هي مكان تجمع فيه معرفة عن منح أكتر، وتعرف إيه اللي يخليك تستاهلها.\n\nوأنا زيكم، طالبة بتقدم. ضيعت وقت كبير أدور على معلومات صحيحة.",
+    "en": "Mariam Fathy — founder of برّة.\n\nبرّة isn't a site where you find scholarships and that's it. It's a place where what people know about more scholarships comes together, and where you learn what makes you deserve them.\n\nI'm one of you, a student applying too. I wasted a lot of time looking for information I could trust."
   },
   "correction": {
     "enabled": true,

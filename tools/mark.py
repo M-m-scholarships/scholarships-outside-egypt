@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the برة mark: an open door, the one that gets you outside.
+"""Build the برّة mark: an open door, the one that gets you outside.
 
 The mark is a doorway seen head on: a frame, the leaf swung open inside it so a
 wedge of light shows between leaf and jamb, a handle, and a threshold line under
@@ -11,7 +11,7 @@ sprite the cover pastes in. Coordinates live in a 32x32 grid, the size the mark
 has to survive, and everything is drawn supersampled then reduced so the small
 sizes stay clean.
 
-The word برة is set as text next to the mark, never inside it: the header
+The word برّة is set as text next to the mark, never inside it: the header
 already prints the name, and a mark that repeats it would print it twice.
 
     python3 tools/mark.py            # writes logo-mark.svg + icons

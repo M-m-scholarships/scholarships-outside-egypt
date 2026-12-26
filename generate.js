@@ -152,13 +152,19 @@ function factsStrip(l) {
 }
 const desc = {
   index:b(clip(db.tagline.ar),clip(db.tagline.en)),
-  opportunities:b(`دليل التقديم: ${schools.length} فرصة برة مصر، بالديدلاين والرسوم والمتطلبات، ومكتوب جنب كل حاجة لينكها الرسمي.`,`Application guide: ${schools.length} opportunities outside Egypt, with deadlines, fees and requirements, and the official link next to each one.`),
+  opportunities:b(`دليل التقديم: ${schools.length} فرصة برّة مصر، بالديدلاين والرسوم والمتطلبات، ومكتوب جنب كل حاجة لينكها الرسمي.`,`Application guide: ${schools.length} opportunities outside Egypt, with deadlines, fees and requirements, and the official link next to each one.`),
   guides:b(`${db.guide.length} خطوات عملية لتحسين فرص القبول: درجة الإنجليزي، العلاقة بالمدرسين، بروفايل واحد لأكتر من مدرسة، وديدلاين المساعدات.`,`${db.guide.length} practical steps to improve your chances: your English score, your teachers, one profile for several schools, and the aid deadline.`),
   calendar:b(clip(db.calendarIntro.ar),clip(db.calendarIntro.en)),
   about:b('مين عمل الموقع، ومصدر كل رقم فيه، وطريقة التصحيح.','Who made the site, where every figure comes from, and how to send a correction.'),
   start:b(clip(db.startHere.intro.ar),clip(db.startHere.intro.en))
 };
-save('index.html','index',db.title,'',desc.index,l=>`<section class="hero"><div class="hero-copy"><div class="hero-head"><span class="hero-mark" aria-hidden="true">${MARK_SVG.replaceAll('b-knob','b-knob-hero')}</span><p class="kicker">${b(`دليل التقديم · ${schools.length} فرصة`,`Application guide · ${schools.length} opportunities`)[l]}</p></div><h1 class="brand-h1">${esc(NAME[l])}</h1><p class="hero-lead">${rich(db.tagline[l])}</p></div><div class="actions hero-actions">${local('start.html',`${b('ابدأ من هنا','Start here')[l]}${ARROW}`,'button cta')}${local('opportunities.html',b('شوفوا كل الفرص','Explore all opportunities')[l],'button secondary')}${local('calendar.html',b('شوفوا الديدلاينز','View deadlines')[l],'button secondary')}</div></section>${factsStrip(l)}<section class="epigraph"><p class="statement">${esc(db.statement[l])}</p>${db.aboutOpening?`<p class="epigraph-by">${esc(db.aboutOpening[l].split('\n\n')[0])}</p>`:''}</section>${start(l)}<p class="inside-line">${b('جوه كمان: الفلوس، والشروط، والخطة، والرسايل.','Also inside: the money, the requirements, the plan, and the ready-to-send emails.')[l]}</p>`);
+save('index.html','index',db.title,'',desc.index,l=>`<section class="hero"><div class="hero-copy"><div class="hero-head"><span class="hero-mark" aria-hidden="true">${MARK_SVG.replaceAll('b-knob','b-knob-hero')}</span><p class="kicker">${b(`دليل التقديم · ${schools.length} فرصة`,`Application guide · ${schools.length} opportunities`)[l]}</p></div><h1 class="brand-h1">${esc(NAME[l])}</h1><p class="hero-lead">${rich(db.tagline[l])}</p></div><div class="actions hero-actions">${local('start.html',`${b('ابدأ من هنا','Start here')[l]}${ARROW}`,'button cta')}${local('opportunities.html',b('شوفوا كل الفرص','Explore all opportunities')[l],'button secondary')}${local('calendar.html',b('شوفوا الديدلاينز','View deadlines')[l],'button secondary')}</div></section>${factsStrip(l)}${homeFilters(l)}<section class="epigraph"><p class="statement">${esc(db.statement[l])}</p>${db.aboutOpening?`<p class="epigraph-by">${esc(db.aboutOpening[l].split('\n\n')[0])}</p>`:''}</section>${start(l)}<p class="inside-line">${b('جوه كمان: الفلوس، والشروط، والخطة، والرسايل.','Also inside: the money, the requirements, the plan, and the ready-to-send emails.')[l]}</p>`);
+// The same five filters the list page carries, on the front page under the numbers,
+// so a first-time reader meets the tool before the prose. It is a plain GET form:
+// the choices land in the list page's own URL and its filters pick them up.
+function homeFilters(l) {
+  return `<form class="filters home-filters" action="${route('','opportunities')}" method="get" role="search"><input type="hidden" name="lang" value="${l}"><label>${b('الصف','Grade')[l]}<select name="grade"><option value="">${b('كل الصفوف','Any grade')[l]}</option>${grades.map(g=>`<option value="${g.v}">${esc(g[l])}</option>`).join('')}</select></label>${pick('status',b('الحالة','Status'),status,l)}${pick('country',b('البلد','Country'),db.countries,l)}${pick('cost',b('التكلفة','Cost'),costs,l)}${pick('award',b('المنحة','Award'),awards,l)}<button type="submit" class="button">${b('شوفوا الفرص','See the opportunities')[l]}</button></form>`;
+}
 function pick(k,label,items,l) {
   return `<label>${esc(label[l])}<select name="${k}"><option value="">${b('الكل','All')[l]}</option>${Object.entries(items).map(([key,v])=>`<option value="${key}">${esc(v[l])}</option>`).join('')}</select></label>`;
 }
@@ -184,6 +190,15 @@ const detailGroups = [
 ];
 const detailTop = new Set(['Country','Deadline']);
 
+// Three lines on an entry: who it suits, what the selection weighs (only what the
+// institution publishes, "not published" where it says nothing), and one step to
+// take today, which is the site's own suggestion rather than a claim about them.
+const fitCard = (s,l) => {
+  const f = s.fit;
+  if (!f) return '';
+  const row = (label,text,src) => `<div><dt>${label}</dt><dd>${esc(text)}${src?` <a class="fit-src" href="${esc(src)}" target="_blank" rel="noopener">${b('المصدر','Source')[l]}</a>`:''}</dd></div>`;
+  return `<section class="fit-card"><h2>${b('ينفعلك؟','Does it fit you?')[l]}</h2><dl class="fit-rows">${row(b('يناسب مين','Who it suits')[l],f.suits[l])}${row(b('الاختيار بيعتمد على إيه','What the selection weighs')[l],f.weighs[l],f.weighsSource)}${row(b('خطوة النهارده','One step today')[l],f.step[l])}</dl></section>`;
+};
 // Closed entries: what a reader can do now, and when it opens again. A reopening
 // is only stated where the institution publishes one; otherwise the line says so.
 const prepareTitle = b('جهّز من دلوقتي','Prepare from now');
@@ -202,7 +217,7 @@ const prepareBlock = (s,l) => {
   const copy = own || prepareAuto;
   return `<section class="prepare" id="prepare"${own?'':' hidden data-prepare-auto'}><h2>${prepareTitle[l]}</h2><p class="prepare-line"><span class="chip-label">${prepareReopen[l]}</span> <b>${esc(copy.reopen[l])}</b></p><p class="prepare-line"><span class="chip-label">${prepareNow[l]}</span> ${esc(copy.now[l])}</p><p class="prepare-note">${prepareNote[l]}</p><p class="plan-link">${local('../start.html#plan',b('إزاي تخطط من دلوقتي','Plan from now')[l])}</p></section>`;
 };
-const shareText = (s,l) => `${s.name[l]} — ${b('دليل المنح والمدارس برة مصر','Scholarships and schools outside Egypt')[l]}\n${SITE}institutions/${s.slug}.html`;
+const shareText = (s,l) => `${s.name[l]} — ${b('دليل المنح والمدارس برّة مصر','Scholarships and schools outside Egypt')[l]}\n${SITE}institutions/${s.slug}.html`;
 const shareButton = (s,l) => `<a class="button secondary share" href="https://wa.me/?text=${encodeURIComponent(shareText(s,l))}" target="_blank" rel="noopener">${b('شاركوا الفرصة على واتساب','Share on WhatsApp')[l]}</a>`;
 // The correction form renders only once a destination is set in data.json, so no
 // address is ever published and the live page never carries a form that goes nowhere.
@@ -221,7 +236,7 @@ for (const [i,s] of schools.entries()) {
     const leftover = s.fields.filter(f=>!detailTop.has(f.label.en) && !detailGroups.some(g=>g.labels.includes(f.label.en)));
     grouped[grouped.length-1] = grouped[grouped.length-1].concat(leftover);
     const sections = detailGroups.map((g,i)=>grouped[i].length?`<section class="detail-section"><h2>${esc(g.heading[l])}</h2><dl class="detail-fields">${grouped[i].map(f=>`<div><dt>${esc(f.label[l])}</dt><dd>${rich(f.text[l])}</dd></div>`).join('')}</dl></section>`:'').join('');
-    return `<article class="detail"><div class="backline">${local('../opportunities.html',b('كل الفرص','All opportunities')[l])}<span class="ordinal">${String(s.number).padStart(2,'0')} / ${schools.length}</span></div><header class="detail-head"><div class="detail-head-copy"><div class="detail-status">${statusBadge(s.status,badgeLabel(s,l),status.closed[l],s)}</div><h1><bdi>${esc(s.name[l])}</bdi></h1><p class="lead">${rich(field(s,'Country')[l])}</p><p class="actions"><a class="button" href="${esc(s.url)}">${official[l]}</a>${shareButton(s,l)}</p></div><div class="detail-deadline"><p class="deadline-label">${b('الديدلاين','Deadline')[l]}</p><p class="deadline-text">${rich(field(s,'Deadline')[l])}</p>${s.calendar.date?`<p class="deadline-count">${countdown(s)}</p>`:''}<p class="count-note">${esc(countNote[l])}</p><p class="plan-link">${local('../start.html#plan',b('إزاي تخطط من الديدلاين','Plan backwards from the deadline')[l])}</p><div class="deadline-money"><p class="deadline-label">${b('الفلوس','Money')[l]}</p><p class="money-text">${rich(s.money[l])}</p></div></div></header>${prepareBlock(s,l)}${sections}${note(l)}<nav class="neighbors" aria-label="${b('الفرص المجاورة','Adjacent opportunities')[l]}">${neighbor(schools[i-1],b('الفرصة اللي قبلها','Previous opportunity')[l])}${neighbor(schools[i+1],b('الفرصة اللي بعدها','Next opportunity')[l])}</nav></article>`;
+    return `<article class="detail"><div class="backline">${local('../opportunities.html',b('كل الفرص','All opportunities')[l])}<span class="ordinal">${String(s.number).padStart(2,'0')} / ${schools.length}</span></div><header class="detail-head"><div class="detail-head-copy"><div class="detail-status">${statusBadge(s.status,badgeLabel(s,l),status.closed[l],s)}</div><h1><bdi>${esc(s.name[l])}</bdi></h1><p class="lead">${rich(field(s,'Country')[l])}</p><p class="actions"><a class="button" href="${esc(s.url)}">${official[l]}</a>${shareButton(s,l)}</p></div><div class="detail-deadline"><p class="deadline-label">${b('الديدلاين','Deadline')[l]}</p><p class="deadline-text">${rich(field(s,'Deadline')[l])}</p>${s.calendar.date?`<p class="deadline-count">${countdown(s)}</p>`:''}<p class="count-note">${esc(countNote[l])}</p><p class="plan-link">${local('../start.html#plan',b('إزاي تخطط من الديدلاين','Plan backwards from the deadline')[l])}</p><div class="deadline-money"><p class="deadline-label">${b('الفلوس','Money')[l]}</p><p class="money-text">${rich(s.money[l])}</p></div></div></header>${fitCard(s,l)}${prepareBlock(s,l)}${sections}${note(l)}<nav class="neighbors" aria-label="${b('الفرص المجاورة','Adjacent opportunities')[l]}">${neighbor(schools[i-1],b('الفرصة اللي قبلها','Previous opportunity')[l])}${neighbor(schools[i+1],b('الفرصة اللي بعدها','Next opportunity')[l])}</nav></article>`;
   });
 }
 save('guides.html','guides',sections.guides,'',desc.guides,l=>`${titleBlock(sections.guides[l],b('إزاي تزوّدوا فرصكم','How to improve your chances')[l],db.guideIntro[l])}<article class="guide readable">${db.guide.map(g=>{

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build bareh-cover.png (1200x630), the link preview image for every page.
 
-The lockup is the site's own: the open door beside the word برة, cream on the
+The lockup is the site's own: the open door beside the word برّة, cream on the
 deep green, with the descriptor under the name. It carries no numbers, because a
 count of opportunities goes stale the moment an entry is added and a link
 preview can sit in a chat cache for months, and no domain, because the host can
