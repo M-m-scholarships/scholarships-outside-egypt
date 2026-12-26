@@ -63,8 +63,14 @@
         if (row) row.classList.toggle('past', state.passed);
       }
       for (const el of badges) {
-        if (!el.dataset.date) continue;
-        const state = deadlineState(el.dataset.date, el.dataset.ends);
+        // A badge and a countdown in the same block are one deadline. The badge reads the
+        // countdown's own date, so the two can never show different states.
+        const scope = el.closest('.detail-head') || el.closest('.school-card') || el.closest('.date-state') || el.parentElement;
+        const ref = scope ? scope.querySelector('[data-countdown]') : null;
+        const date = (ref && ref.dataset.date) || el.dataset.date;
+        const ends = ref ? ref.dataset.ends : el.dataset.ends;
+        if (!date) continue;
+        const state = deadlineState(date, ends);
         const autoClosed = el.dataset.status === 'open' && state.passed;
         const effective = autoClosed ? 'closed' : el.dataset.status;
         el.textContent = autoClosed ? el.dataset.closedLabel : el.dataset.label;
