@@ -73,6 +73,9 @@
         el.classList.toggle('ineligible', effective === 'ineligible');
         const card = el.closest('[data-school]');
         if (card) card.dataset.status = effective;
+        const page = el.closest('.detail');
+        const prep = page && page.querySelector('[data-prepare-auto]');
+        if (prep) prep.hidden = effective !== 'closed';
       }
     };
     // The "start with these" list follows the calendar: a card whose entry has closed
@@ -184,7 +187,9 @@
       for (const a of document.querySelectorAll('[data-local]')) {
         a.dataset.target ||= a.getAttribute('href');
         const suffix = lang === 'en' ? (disk ? '#view:lang=en' : '?lang=en') : '';
-        a.setAttribute('href',a.dataset.target+suffix);
+        // A link that carries its own #anchor keeps the query before the hash.
+        const [path,hash] = a.dataset.target.split('#');
+        a.setAttribute('href', hash ? `${path}${suffix}#${hash}` : a.dataset.target+suffix);
       }
       paintDeadlines();
     }
@@ -221,5 +226,22 @@
     paintDeadlines();
     if (counts.length || badges.length) setInterval(paintDeadlines,60000);
     sync();
+    // The plan step carries a language-specific id; #plan is the one link everyone shares.
+    if (location.hash.split('?')[0] === '#plan') {
+      const plan = document.querySelector(`#step-plan-${document.documentElement.lang === 'en' ? 'en' : 'ar'}`);
+      if (plan) requestAnimationFrame(() => plan.scrollIntoView());
+    }
+    for (const form of document.querySelectorAll('.correction-form')) {
+      const page = form.querySelector('[data-correction-page]');
+      if (page) page.value = location.href.split('#')[0];
+    }
+    if (new URLSearchParams(location.search).get('sent') === '1') {
+      for (const section of document.querySelectorAll('.correction')) {
+        const form = section.querySelector('.correction-form');
+        if (form) form.hidden = true;
+        const sent = section.querySelector('[data-correction-sent]');
+        if (sent) sent.hidden = false;
+      }
+    }
   });
 })();

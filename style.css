@@ -106,6 +106,21 @@ html[lang="ar"] .button .arrow{transform:scaleX(-1)}
 .start-grid .or,.start-grid p{color:var(--muted)}
 .start-grid p{margin-block-start:7px;font-size:.92rem}
 .page-title{margin-block-end:24px}
+.prepare{background:var(--wash);border:1px solid var(--green-border);border-inline-start:4px solid var(--green);border-radius:12px;padding:16px 18px;margin-block:18px 0}
+.prepare h2{font-family:var(--display);font-size:1.06rem;font-weight:750;color:var(--green-deep);margin:0 0 8px}
+.prepare-line{margin:0 0 7px;font-size:.94rem;display:flex;flex-wrap:wrap;gap:3px 9px;align-items:baseline}
+.prepare-line .chip-label{flex:0 0 auto}
+.prepare-note{margin:9px 0 0;font-size:.82rem;color:var(--muted);line-height:1.6}
+.prepare .plan-link{margin:9px 0 0;font-size:.87rem}
+.correction{margin-block-start:30px;padding-block-start:22px;border-block-start:1px solid var(--line)}
+.correction h2{font-family:var(--display);font-size:1.2rem;font-weight:750;color:var(--green-deep);margin:0 0 8px}
+.correction-form{display:grid;gap:13px;margin-block-start:16px;max-inline-size:620px}
+.correction-form label{display:grid;gap:6px;font-size:.84rem;font-weight:650}
+.correction-form input,.correction-form select,.correction-form textarea{inline-size:100%;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:9px;padding:10px 11px;font:inherit;font-size:.92rem;font-weight:450}
+.correction-form textarea{min-block-size:100px;resize:vertical}
+.correction-form .button{justify-self:start}
+.correction-form .hp{position:absolute;inset-inline-start:-9999px;inline-size:1px;block-size:1px;opacity:0}
+.correction-sent{font-weight:650;color:var(--green-deep);margin-block-start:16px}
 .filters{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(0,1fr)) auto;gap:12px;align-items:end;background:var(--card);border:1px solid var(--line);padding:16px;border-radius:14px}
 .filters label{font-size:.82rem;font-weight:650;color:var(--ink);min-width:0;display:grid;gap:6px}
 .filters input,.filters select{height:44px;width:100%;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:9px;padding-inline:10px;font-weight:450;font-size:.9rem;min-inline-size:0}

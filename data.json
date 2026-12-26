@@ -651,7 +651,10 @@
     {
       "number": 5,
       "award": "full",
-      "awardNote": {"ar": "ومتوسط المنحة بيغطي حوالي 77% من المصاريف.", "en": "The average grant covers about 77% of costs."},
+      "awardNote": {
+        "ar": "ومتوسط المنحة بيغطي حوالي 77% من المصاريف.",
+        "en": "The average grant covers about 77% of costs."
+      },
       "slug": "milton",
       "name": {
         "ar": "Milton Academy",
@@ -772,7 +775,10 @@
     {
       "number": 6,
       "award": "full",
-      "awardNote": {"ar": "والموقع مش بيقول إذا كان الدوليين يقدروا يقدموا على مساعدة.", "en": "The site doesn't say whether international students can apply for aid."},
+      "awardNote": {
+        "ar": "والموقع مش بيقول إذا كان الدوليين يقدروا يقدموا على مساعدة.",
+        "en": "The site doesn't say whether international students can apply for aid."
+      },
       "slug": "loomis-chaffee",
       "name": {
         "ar": "Loomis Chaffee",
@@ -2896,7 +2902,10 @@
     {
       "number": 23,
       "award": "full",
-      "awardNote": {"ar": "وممكن تكون كاملة أو جزئية على حسب الحاجة.", "en": "It may be full or partial depending on assessed need."},
+      "awardNote": {
+        "ar": "وممكن تكون كاملة أو جزئية على حسب الحاجة.",
+        "en": "It may be full or partial depending on assessed need."
+      },
       "slug": "uwc-egypt",
       "name": {
         "ar": "UWC Egypt",
@@ -3034,12 +3043,25 @@
           "en": "Closed"
         },
         "endsAt": "2026-11-19T23:00:00+02:00"
+      },
+      "prepare": {
+        "reopen": {
+          "ar": "مش معلن. المواعيد بتتعلن على eg.uwc.org.",
+          "en": "Not announced. Dates are announced at eg.uwc.org."
+        },
+        "now": {
+          "ar": "مفيش امتحان ولا شرط إنجليزي في التقديم، بس بيطلبوا إنجليزي أساسي ورغبة في التحسن، وده اللي تقدروا تشتغلوا عليه في الفترة دي. واللجنة بتمنع أدوات الذكاء الاصطناعي والترجمة في الإجابات، فالإجابات لازم تبقى من كتابتك.",
+          "en": "There is no test and no English requirement to apply, but basic English and a willingness to improve are expected, and that is what you can work on in this period. The committee doesn't allow AI or translation tools in the answers, so they have to be your own writing."
+        }
       }
     },
     {
       "number": 24,
       "award": "full",
-      "awardNote": {"ar": "والتمويل للأسر اللي مش قادرة تدفع إلا قليل محدود جدًا.", "en": "Funding for families who can pay very little is very limited."},
+      "awardNote": {
+        "ar": "والتمويل للأسر اللي مش قادرة تدفع إلا قليل محدود جدًا.",
+        "en": "Funding for families who can pay very little is very limited."
+      },
       "slug": "think-global-school",
       "name": {
         "ar": "THINK Global School (TGS)",
@@ -3163,6 +3185,16 @@
         "status": {
           "ar": "مقفول (والدخول للصف 11 بس)",
           "en": "Closed (and Grade 11 entry only)"
+        }
+      },
+      "prepare": {
+        "reopen": {
+          "ar": "مش معلن. الموقع بيقول إن تقديم 2027-28 قفل، ومفيش موعد منشور للدورة اللي بعدها.",
+          "en": "Not announced. The site says 2027-28 applications are closed, and no date is published for the next cycle."
+        },
+        "now": {
+          "ar": "الدخول للصف 11 بس، ولازم تكون خلّصت ما يعادل الصف العاشر الأمريكي، وبيتوقعوا إنجليزي مكتوب متقدم، فالإنجليزي المكتوب هو اللي تقدروا تشتغلوا عليه في الفترة دي.",
+          "en": "Entry is to Grade 11 only, you have to have finished the equivalent of US Grade 10, and advanced written English is expected, so written English is what to work on in this period."
         }
       }
     },
@@ -3419,7 +3451,10 @@
     {
       "number": 27,
       "award": "full",
-      "awardNote": {"ar": "والتمويل المتاح للدوليين محدود.", "en": "Funding available to international families is limited."},
+      "awardNote": {
+        "ar": "والتمويل المتاح للدوليين محدود.",
+        "en": "Funding available to international families is limited."
+      },
       "slug": "cate",
       "name": {
         "ar": "Cate School",
@@ -3668,6 +3703,16 @@
           "ar": "مقفول",
           "en": "Closed"
         }
+      },
+      "prepare": {
+        "reopen": {
+          "ar": "مش معلن. الدورة الجاية بتتعلن على صفحة البرنامج وقائمة منح AFS مصر.",
+          "en": "Not announced. The next cycle is announced on the program page and the AFS Egypt scholarship list."
+        },
+        "now": {
+          "ar": "التقديم بيرجع لدرجاتك: 80% أو أكتر في آخر سنتين دراسيتين، والسن بيتحرك مع كل دورة، فده اللي بيتحسب في الفترة دي.",
+          "en": "The application turns on your grades: 80% or higher in the last two academic years, and the age window moves with each cycle, so that is what counts in this period."
+        }
       }
     },
     {
@@ -3785,6 +3830,16 @@
           "ar": "مقفول",
           "en": "Closed"
         }
+      },
+      "prepare": {
+        "reopen": {
+          "ar": "مش معلن. الدورة الجاية بتتعلن على صفحة YES وقائمة منح AFS مصر.",
+          "en": "Not announced. The next cycle is announced on the YES page and the AFS Egypt scholarship list."
+        },
+        "now": {
+          "ar": "بيطلبوا تقدير B أو أحسن من غير مواد راسبة، وده اللي بيتحسب في الفترة دي. وخدوا بالكم إن الدورة دي بتقبل طلبة في ثانوي بس، والإعدادي مش ثانوي.",
+          "en": "They ask for the equivalent of a B average with no failing grades, and that is what counts in this period. Note that this cycle takes secondary-school students only, and prep school isn't secondary school."
+        }
       }
     },
     {
@@ -3883,6 +3938,16 @@
         "status": {
           "ar": "مقفول",
           "en": "Closed"
+        }
+      },
+      "prepare": {
+        "reopen": {
+          "ar": "مش معلن. دورة 2026 قفلت، ودورة 2027 ما كانتش فتحت وقت البحث، والإعلان على نفس صفحة الشروط والتقديم.",
+          "en": "Not announced. The 2026 cycle closed, the 2027 cycle had not opened when this was read, and it is announced on the same eligibility and application page."
+        },
+        "now": {
+          "ar": "بيطلبوا إنجليزي متوسط متقدم على الأقل، ومشروع مجتمعي، ومقالات من كتابتك أنت من غير مساعدة ذكاء اصطناعي، دي الحاجات اللي بتاخد وقت وتقدروا تجهزوها في الفترة دي.",
+          "en": "They ask for at least advanced intermediate English, a community project, and essays written by you without AI help. Those are the things that take time, and they can be prepared in this period."
         }
       }
     },
@@ -4028,6 +4093,16 @@
           "ar": "مقفول",
           "en": "Closed"
         }
+      },
+      "prepare": {
+        "reopen": {
+          "ar": "منتصف نوفمبر 2027، لدخول أغسطس 2028. المدرسة بتقول إن أول مرحلة هي الفورم أونلاين «by mid-November»، ومفيش يوم محدد منشور.",
+          "en": "Mid-November 2027, for August 2028 entry. The school says the first stage is the online form \"by mid-November\", and no exact day is published."
+        },
+        "now": {
+          "ar": "الفورم بيطلب تقارير المدرسة لآخر سنتين دراسيتين كاملتين وبيان شخصي، دول اللي بياخدوا وقت، فابدأوا تجميعها بدري.",
+          "en": "The form asks for school reports from the last two full academic years and a personal statement, which are the parts that take time, so start collecting them early."
+        }
       }
     }
   ],
@@ -4171,5 +4246,10 @@
   "aboutOpening": {
     "ar": "مريم فتحي — مؤسسة موقع برة.\n\nبرة مش موقع تلاقي فيه منح وخلاص. هي مكان تجمع فيه معرفة عن منح أكتر، وتعرف إيه اللي يخليك تستاهلها.\n\nوأنا زيكم، طالبة بتقدم. ضيعت وقت كبير أدور على معلومات صحيحة.",
     "en": "Mariam Fathy — founder of برة.\n\nبرة isn't a site where you find scholarships and that's it. It's a place where what people know about more scholarships comes together, and where you learn what makes you deserve them.\n\nI'm one of you, a student applying too. I wasted a lot of time looking for information I could trust."
+  },
+  "correction": {
+    "enabled": false,
+    "endpoint": "",
+    "key": ""
   }
 }
