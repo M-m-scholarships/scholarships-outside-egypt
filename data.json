@@ -278,6 +278,18 @@
           "ar": "اختار شخص كبير مش من عيلتك، مدرّس أو مدرب، وكلّمه النهارده وخد موافقته إن اسمه يتحط في خانة Candidate Reference.",
           "en": "Pick an adult outside your family, a teacher or a coach, ask them today, and get their yes before their name goes in the Candidate Reference field."
         }
+      },
+      "type": "summer",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "31 ديسمبر 2026، وهو آخر يوم للمناطق اللي مش مذكورة في ليستتهم، ومصر منها.",
+          "en": "31 December 2026, the deadline for every region not named in their list, Egypt among them."
+        },
+        "decision": {
+          "ar": "الإنترفيوهات بين يناير ومارس، والقرارات بتتبعت من مارس، والميعاد بالظبط بيعتمد على البلد اللي بتقدموا منه.",
+          "en": "Interviews run from January to March, decisions go out from March, and the exact date depends on where you apply from."
+        }
       }
     },
     {
@@ -436,6 +448,15 @@
           "ar": "اكتب صفحة واحدة عن مشكلة حقيقية في مدرستك أو في شارعك، وإيه اللي ممكن يتعمل فيها، بكلماتك ومن غير أي أداة ذكاء اصطناعي.",
           "en": "Write one page about a real problem in your school or street and what could be done about it, in your own words and without an AI tool."
         }
+      },
+      "type": "program",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "10 يناير 2027.",
+          "en": "10 January 2027."
+        },
+        "decision": null
       }
     },
     {
@@ -571,6 +592,18 @@
           "ar": "افتح Candidate Profile على EMA واكتب بيان المتقدم، صفحة واحدة عن نفسك بكلماتك، من غير أي فلوس.",
           "en": "Open an EMA Candidate Profile and write the Candidate Statement, one page about yourself in your own words, with no money involved."
         }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "15 يناير 2027، والمساعدات نفس اليوم.",
+          "en": "15 January 2027, financial aid the same day."
+        },
+        "decision": {
+          "ar": "10 مارس 2027، وخطاب المساعدات بييجي مع قرار القبول.",
+          "en": "10 March 2027, with the aid award letter alongside the admission decision."
+        }
       }
     },
     {
@@ -705,6 +738,18 @@
         "step": {
           "ar": "اكتب 300 كلمة عن موقف علّمك حاجة عن نفسك، واحفظها في ملف عندك، لأنها المادة اللي هتبني منها مقالاتهم.",
           "en": "Write 300 words about one moment that taught you something about yourself, and keep it in a file. It's the raw material for their essays."
+        }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "15 يناير 2027.",
+          "en": "15 January 2027."
+        },
+        "decision": {
+          "ar": "10 مارس 2027، وقرار المساعدات نفس اليوم.",
+          "en": "10 March 2027, with the aid decision the same day."
         }
       }
     },
@@ -845,6 +890,18 @@
           "ar": "اعمل جدول بدرجاتك من أولى إعدادي لحد دلوقتي بالإنجليزي، لأنك هتحتاجه في كل طلب هتقدمه.",
           "en": "Put your grades from first prep year until now into one table in English. You'll need it for every application."
         }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "15 يناير 2027.",
+          "en": "15 January 2027."
+        },
+        "decision": {
+          "ar": "10 مارس 2027.",
+          "en": "10 March 2027."
+        }
       }
     },
     {
@@ -983,6 +1040,18 @@
           "ar": "ابعت إيميل قصير لمكتب القبول بسؤالين: هل الدوليين مؤهلين للمساعدات، وإيه اللي بيدوروا عليه في المتقدم.",
           "en": "Send the admission office a short email with two questions: whether international students can get aid, and what they look for in an applicant."
         }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "15 يناير 2027.",
+          "en": "15 January 2027."
+        },
+        "decision": {
+          "ar": "10 مارس 2027.",
+          "en": "10 March 2027."
+        }
       }
     },
     {
@@ -1115,6 +1184,21 @@
         "step": {
           "ar": "ابعت إيميل لمكتب القبول (admissions@sps.edu) تسألهم عن مساعدات الدوليين قبل ما تبدأ، لأن ده اللي هيحدد إذا كان يستاهل تتقدم.",
           "en": "Email admissions@sps.edu about aid for international students before you start. It decides whether the application is worth making."
+        }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": {
+          "ar": "1 يوليو.",
+          "en": "1 July."
+        },
+        "deadline": {
+          "ar": "15 يناير 2027.",
+          "en": "15 January 2027."
+        },
+        "decision": {
+          "ar": "10 مارس، والقرار بينشر أونلاين.",
+          "en": "10 March, posted online."
         }
       }
     },
@@ -1249,6 +1333,18 @@
         "step": {
           "ar": "اكتب ليستة بالأنشطة اللي عملتها آخر سنتين، جوا المدرسة وبراها، بالتواريخ.",
           "en": "List the activities you've done over the last two years, in school and out, with dates."
+        }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "15 يناير 2027.",
+          "en": "15 January 2027."
+        },
+        "decision": {
+          "ar": "10 مارس.",
+          "en": "10 March."
         }
       }
     },
@@ -1385,6 +1481,15 @@
           "ar": "اختار مدرّس يعرفك كويس وكلّمه إنه يكتبلك توصية، وقوله إنهم بيسألوا عن الشخصية والشغف مش الدرجات بس.",
           "en": "Pick a teacher who knows you well and ask them for a recommendation. Tell them the school asks about character and passion, not grades alone."
         }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "15 يناير 2027.",
+          "en": "15 January 2027."
+        },
+        "decision": null
       }
     },
     {
@@ -1519,6 +1624,18 @@
         "step": {
           "ar": "اطلب من مدرّس إنجليزي يصححلك مقال قديم ويرجعهولك بتعليقاته، ده نفس نوع عينة الكتابة اللي بيطلبوها.",
           "en": "Ask an English teacher to mark an old essay and hand it back with comments. That's the kind of graded writing sample they ask for."
+        }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "15 يناير 2027.",
+          "en": "15 January 2027."
+        },
+        "decision": {
+          "ar": "10 مارس 2027 لقرار البوردينج 7 أيام في الأسبوع.",
+          "en": "10 March 2027 for 7-day boarding decisions."
         }
       }
     },
@@ -1655,6 +1772,18 @@
           "ar": "اكتب فقرة عن مغامرة عملتها أو حاجة صعبة عدّيتها، وخليها جاهزة للإنترفيو والمقال.",
           "en": "Write a paragraph about an adventure you had or something hard you got through, and keep it ready for the interview and essay."
         }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "15 يناير 2027.",
+          "en": "15 January 2027."
+        },
+        "decision": {
+          "ar": "10 مارس.",
+          "en": "10 March."
+        }
       }
     },
     {
@@ -1789,6 +1918,18 @@
         "step": {
           "ar": "اقرا صفحة برامجهم في العلوم، واكتب في 5 سطور إيه اللي عجبك وليه، ده هيبقى مادة للمقال.",
           "en": "Read their science program pages, then write five lines on what appealed to you and why. That becomes essay material."
+        }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "15 يناير 2027.",
+          "en": "15 January 2027."
+        },
+        "decision": {
+          "ar": "10 مارس 2027، والقرار بيظهر في بوابة المتقدم.",
+          "en": "10 March 2027, in the applicant portal."
         }
       }
     },
@@ -1925,6 +2066,18 @@
           "ar": "اكتب مثال صغير عن مرة عملت فيها حاجة صح وأنت تعبان، ده بالظبط اللي بيسموه grit.",
           "en": "Write one small example of doing something right while you were worn out. That's what they call grit."
         }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "15 يناير 2027.",
+          "en": "15 January 2027."
+        },
+        "decision": {
+          "ar": "10 مارس.",
+          "en": "10 March."
+        }
       }
     },
     {
@@ -2059,6 +2212,15 @@
           "ar": "خد 20 دقيقة واكتب إجابة على سؤال مقال غريب، زي: لو تقدروا تغيروا حاجة واحدة في مدرستكم، إيه هي وليه.",
           "en": "Take 20 minutes and answer an unexpected essay question, like: if you could change one thing at your school, what and why."
         }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "15 يناير 2027.",
+          "en": "15 January 2027."
+        },
+        "decision": null
       }
     },
     {
@@ -2192,6 +2354,18 @@
         "step": {
           "ar": "قرروا لو هتبعتوا درجة امتحان ولا لأ، واكتبوا في سطرين ليه هي بتقوّي الطلب، القرار ده بتحتاجوه قبل ما تمتحنوا.",
           "en": "Decide whether to send a test score and write two lines on why it strengthens the application. You need that decision before testing."
+        }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "15 يناير 2027.",
+          "en": "15 January 2027."
+        },
+        "decision": {
+          "ar": "10 مارس 2027.",
+          "en": "10 March 2027."
         }
       }
     },
@@ -2338,6 +2512,18 @@
           "ar": "اعمل حساب على Gateway to Prep Schools وابدأ الـCandidate Profile، أول خطوة في الطلب ومجانية.",
           "en": "Open a Gateway to Prep Schools account and start the Candidate Profile. It's the first step, and it's free."
         }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "15 يناير 2027.",
+          "en": "15 January 2027."
+        },
+        "decision": {
+          "ar": "10 مارس.",
+          "en": "10 March."
+        }
       }
     },
     {
@@ -2479,6 +2665,18 @@
         "step": {
           "ar": "اكتب قايمة بأنشطتك في آخر سنتين: اسم النشاط، دورك فيه، وعدد الساعات في الأسبوع.",
           "en": "Write a list of your activities over the last two years: what it was, your role, and the hours a week."
+        }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "15 يناير 2027.",
+          "en": "15 January 2027."
+        },
+        "decision": {
+          "ar": "10 مارس.",
+          "en": "10 March."
         }
       }
     },
@@ -2624,6 +2822,18 @@
         "step": {
           "ar": "شوف أقرب ميعاد لـSSAT أو ISEE من مصر، واعرف الرسوم وإعفاءها، وحدد لو هتحتاج إعفاء قبل ما تحجز.",
           "en": "Find the nearest SSAT or ISEE date from Egypt, check the fee and the waiver, and work out whether you'll need one before you book."
+        }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "15 يناير 2027.",
+          "en": "15 January 2027."
+        },
+        "decision": {
+          "ar": "10 مارس 2027، والقرار بينشر أونلاين وبيتبعت بالبريد.",
+          "en": "10 March 2027, released online and mailed."
         }
       }
     },
@@ -2779,6 +2989,18 @@
           "ar": "اكتب مسودة أولى في 200 كلمة لإجابة واحدة من مقالاتهم، بكلماتك.",
           "en": "Draft 200 words for one of their essay questions, in your own words."
         }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "15 يناير 2027.",
+          "en": "15 January 2027."
+        },
+        "decision": {
+          "ar": "10 مارس، والقرار بيظهر على بوابة القبول.",
+          "en": "10 March, in the admission portal."
+        }
       }
     },
     {
@@ -2923,6 +3145,18 @@
         "step": {
           "ar": "اقرا متطلبات الإنجليزي للطلبة الدوليين عندهم، وحدد إذا كنت محتاج TOEFL أو IELTS أو Duolingo.",
           "en": "Read their English requirements for international students and work out whether you need TOEFL, IELTS or Duolingo."
+        }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "1 فبراير 2027.",
+          "en": "1 February 2027."
+        },
+        "decision": {
+          "ar": "10 مارس.",
+          "en": "10 March."
         }
       }
     },
@@ -3072,6 +3306,21 @@
         "step": {
           "ar": "لو السن ينفع، اكتب 300 كلمة عن مشروع عملته أو فكرة بتحاول تنفذها في مدرستك.",
           "en": "If the age fits, write 300 words about a project you did or an idea you're trying to get going at school."
+        }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": {
+          "ar": "15 يوليو 2026.",
+          "en": "15 July 2026."
+        },
+        "deadline": {
+          "ar": "15 يناير 2027 للقرار العادي.",
+          "en": "15 January 2027 for regular decision."
+        },
+        "decision": {
+          "ar": "أبريل 2027 للقرار العادي، والقرار المبكر كان بينشر في يناير 2027.",
+          "en": "April 2027 for regular decision; early decision was released in January 2027."
         }
       }
     },
@@ -3223,6 +3472,18 @@
         "step": {
           "ar": "اقرا شروط منحة Macmillan بالتفصيل واكتب ليستة بالحاجات اللي عندك مقابل كل شرط.",
           "en": "Read the Macmillan scholarship criteria closely and list what you have against each condition."
+        }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "22 يناير 2027.",
+          "en": "22 January 2027."
+        },
+        "decision": {
+          "ar": "المقابلات والتقييم في 19 فبراير 2027، والنتيجة النهائية بتوصل قبل 31 مارس 2027.",
+          "en": "Interviews and assessments on 19 February 2027, and final recipients are notified no later than 31 March 2027."
         }
       }
     },
@@ -3395,6 +3656,15 @@
           "ar": "اقرا المعايير الستة واكتب مثال حقيقي من حياتك لكل واحد فيهم، ده بالظبط اللي بيسألوا عنه.",
           "en": "Read the six criteria and write one real example from your life for each. That's what they ask about."
         }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "19 نوفمبر 2026.",
+          "en": "19 November 2026."
+        },
+        "decision": null
       }
     },
     {
@@ -3553,6 +3823,15 @@
           "ar": "اكتب 5 سطور عن موقف اتأقلمت فيه مع مكان أو ناس جدد، وخليها في ملفك.",
           "en": "Write five lines about a time you adapted to a new place or new people, and keep it in your file."
         }
+      },
+      "type": "program",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "1 ديسمبر 2026.",
+          "en": "1 December 2026."
+        },
+        "decision": null
       }
     },
     {
@@ -3698,6 +3977,18 @@
           "ar": "اختاروا تاريخ امتحان SSAT أو ISEE قبل 15 يناير وسجّلوا النهارده، لأن الأماكن بتخلص.",
           "en": "Pick an SSAT or ISEE date before 15 January and register now, because seats fill."
         }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "15 يناير 2027.",
+          "en": "15 January 2027."
+        },
+        "decision": {
+          "ar": "أوائل مارس لمتقدمي البوردينج، والمساعدات بتظهر مع القرار.",
+          "en": "Early March for boarding applicants, with the aid decision at the same time."
+        }
       }
     },
     {
@@ -3831,6 +4122,18 @@
         "step": {
           "ar": "حددوا ميعاد إنترفيو أونلاين بدري، واختاروا Zoom لو متاح بدل Vericant، وجهّزوا 3 أسئلة تسألوهم.",
           "en": "Book an online interview early, choose Zoom if it's offered instead of Vericant, and prepare three questions to ask."
+        }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "15 يناير 2027 للمتقدمين الدوليين.",
+          "en": "15 January 2027 for international applicants."
+        },
+        "decision": {
+          "ar": "10 مارس.",
+          "en": "10 March."
         }
       }
     },
@@ -3987,6 +4290,18 @@
           "ar": "احجزوا الإنترفيو الأونلاين بدري، لأنه إجباري عندهم، وجهّزوا 3 أسئلة تسألوهم عن المدرسة.",
           "en": "Book the online interview early since it's required, and prepare three questions to ask about the school."
         }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "15 يناير 2027، وطلب المساعدات 1 فبراير.",
+          "en": "15 January 2027, with the financial assistance application on 1 February."
+        },
+        "decision": {
+          "ar": "10 مارس.",
+          "en": "10 March."
+        }
       }
     },
     {
@@ -4129,6 +4444,15 @@
           "ar": "شوف درجاتك في السنتين اللي فاتوا وقارنها بشرط الـ80%، واكتب أول مثال قيادة عندك.",
           "en": "Check your last two years of grades against the 80% condition, and write down your first leadership example."
         }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "31 أكتوبر 2026، 5 مساءً.",
+          "en": "31 October 2026, 5 pm."
+        },
+        "decision": null
       }
     },
     {
@@ -4271,6 +4595,15 @@
           "ar": "اعمل امتحان إنجليزي تجريبي مجاني أونلاين واعرف مستواك، لأن امتحان الإنجليزي أول فلتر عندهم.",
           "en": "Take a free online English practice test to see where you stand. The English exam is their first filter."
         }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": null,
+        "deadline": {
+          "ar": "15 سبتمبر 2026.",
+          "en": "15 September 2026."
+        },
+        "decision": null
       }
     },
     {
@@ -4394,6 +4727,15 @@
         "step": {
           "ar": "اكتب مشروع STEM صغير عملتيه، كود أو تجربة أو روبوت، في صفحة واحدة بالإنجليزي.",
           "en": "Write one page in English about a small STEM project you did: code, an experiment, a robot."
+        }
+      },
+      "type": "summer",
+      "timeline": {
+        "opens": null,
+        "deadline": null,
+        "decision": {
+          "ar": "منتصف أبريل 2026 لدورة 2026 اللي قفلت.",
+          "en": "Mid-April 2026 for the 2026 cycle that closed."
         }
       }
     },
@@ -4564,6 +4906,15 @@
           "ar": "جهّز ليستة بإنجازاتك الأكاديمية والأنشطة آخر سنتين، وحدد أقوى 3 فيهم.",
           "en": "List your academic achievements and activities over the last two years, then pick your strongest three."
         }
+      },
+      "type": "school",
+      "timeline": {
+        "opens": {
+          "ar": "منتصف نوفمبر 2027 للدخول في أغسطس 2028.",
+          "en": "Mid-November 2027 for August 2028 entry."
+        },
+        "deadline": null,
+        "decision": null
       }
     }
   ],
@@ -4712,5 +5063,9 @@
     "enabled": true,
     "endpoint": "https://api.web3forms.com/submit",
     "key": "625c68a9-e565-46e8-8275-d720cc58a7e0"
+  },
+  "aboutVoice": {
+    "ar": "اللي مكتوب هنا كله بكلماتي أنا، مش نص جاهز ولا قالب.",
+    "en": "Everything written here is in my own words, not a template."
   }
 }

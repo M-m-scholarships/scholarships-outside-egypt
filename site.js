@@ -43,7 +43,7 @@
   document.addEventListener('DOMContentLoaded', () => {
     const control = document.getElementById('language');
     const views = [...document.querySelectorAll('[data-language]')];
-    const filters = ['q','status','country','cost','award','grade','birth'];
+    const filters = ['q','status','country','cost','award','type','grade','birth'];
     const clean = x => x.normalize('NFKD').toLowerCase().replace(/\p{M}|\u0640/gu,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/[’‘]/g,"'").trim();
     for (const card of document.querySelectorAll('[data-school]')) card.searchText = clean(card.dataset.search);
     const counts = [...document.querySelectorAll('[data-countdown]')];
@@ -130,13 +130,13 @@
         const form = view.querySelector('[data-filters]');
         if (!form) continue;
         for (const key of filters) form.elements[key].value = params.get(key) || '';
-        const {q,status,country,cost,award,grade,birth} = form.elements;
+        const {q,status,country,cost,award,type,grade,birth} = form.elements;
         const tokens = clean(q.value).split(/\s+/).filter(Boolean);
         const gradeValue = Number(grade.value) || 0;
         const birthDate = birth.value ? new Date(`${birth.value}T00:00:00`) : null;
         const fitOn = Boolean(gradeValue || birthDate);
         const labels = fitLabels(view.lang === 'ar' ? 'ar' : 'en');
-        let n = 0, fits = 0, unclear = 0;
+        let n = 0, fits = 0, unclear = 0, ruled = 0;
         for (const card of view.querySelectorAll('[data-school]')) {
           const fit = fitState(card, gradeValue, birthDate);
           card.dataset.fit = fit.state;
@@ -146,9 +146,10 @@
             tag.textContent = fitOn ? (fit.state === 'yes' ? labels.yes : fit.missing ? labels.add : labels.none) : '';
             tag.classList.toggle('yes', fit.state === 'yes');
           }
-          const show = tokens.every(token => card.searchText.includes(token)) && (!status.value || card.dataset.status === status.value) && (!country.value || card.dataset.country.split(' ').includes(country.value)) && (!cost.value || card.dataset.cost.split(' ').includes(cost.value)) && (!award.value || card.dataset.award === award.value) && (!fitOn || fit.state !== 'no');
+          const show = tokens.every(token => card.searchText.includes(token)) && (!status.value || card.dataset.status === status.value) && (!country.value || card.dataset.country.split(' ').includes(country.value)) && (!cost.value || card.dataset.cost.split(' ').includes(cost.value)) && (!award.value || card.dataset.award === award.value) && (!type.value || card.dataset.type === type.value) && (!fitOn || fit.state !== 'no');
           card.hidden = !show;
           if (show) { n++; if (fitOn) { if (fit.state === 'yes') fits++; else unclear++; } }
+          else if (fitOn && fit.state === 'no') ruled++;
         }
         const results = view.querySelector('[data-results]');
         results.dataset.count = n;
@@ -156,7 +157,15 @@
         const summary = view.querySelector('[data-fit-summary]');
         if (summary) {
           summary.hidden = !fitOn;
-          summary.textContent = fitOn ? (view.lang === 'ar' ? `${fits} ينفعلك · ${unclear} محتاجة تأكيد` : `${fits} fit you · ${unclear} need checking`) : '';
+          summary.textContent = fitOn ? (view.lang === 'ar' ? `${fits} ينفعلك · ${unclear} محتاجة تأكيد · ${ruled} شرطها مش بينطبق عليكم (متخفية)` : `${fits} fit you · ${unclear} need checking · ${ruled} ruled out by a published condition (hidden)`) : '';
+        }
+        const grid = view.querySelector('.school-grid');
+        if (grid && fitOn) {
+          const fitRank = c => c.dataset.fit === 'yes' ? 0 : c.dataset.fit === 'no' ? 2 : 1;
+          const stateRank = c => c.dataset.status === 'open' ? 0 : c.dataset.status === 'ineligible' ? 1 : 2;
+          const rank = c => fitRank(c) * 10 + stateRank(c);
+          const ordered = [...grid.querySelectorAll('[data-school]')].sort((a,b)=>rank(a)-rank(b));
+          for (const c of ordered) grid.appendChild(c);
         }
         const empty = view.querySelector('[data-empty]');
         empty.hidden = n > 0;
