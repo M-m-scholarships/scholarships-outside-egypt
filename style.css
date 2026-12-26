@@ -262,3 +262,7 @@ html[lang="ar"] .chip-label{letter-spacing:0;font-size:.76rem}
 .count.soon{color:var(--orange-deep);font-weight:800}
 .card-deadline.soon,.detail-deadline.soon{border-color:var(--orange)}
 .stamp{flex:none;font:700 .6rem/1 var(--text);color:var(--green-deep);border:1.5px solid currentColor;border-radius:3px;padding:3px 5px;transform:rotate(-6deg);opacity:.42;white-space:nowrap;pointer-events:none;letter-spacing:.01em}
+
+.admit-line{margin:12px 0 0;padding-block-start:11px;border-block-start:1px solid var(--line);font-size:.86rem;line-height:1.6;color:var(--muted)}
+.admit-label{display:block;font-size:.78rem;font-weight:700;color:var(--green-deep);margin-block-end:3px}
+html[lang="ar"] .admit-label{font-size:.82rem}

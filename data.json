@@ -114,7 +114,13 @@
       "status": "open",
       "eligibility": {
         "birthFrom": "2010-08-26",
-        "birthTo": "2012-06-26"
+        "birthTo": "2012-06-26",
+        "source": "https://www.lajf.org/crs2027",
+        "note": {
+          "ar": "المولودون بين 26 أغسطس 2010 و26 يونيو 2012، حسب صفحة البرنامج.",
+          "en": "Applicants born between 26 August 2010 and 26 June 2012, per the programme page."
+        },
+        "basis": "entry"
       },
       "money": {
         "ar": "منحة كاملة وصفر رسوم. السفر ممكن يتغطى كله أو جزء منه بمساعدة على حسب الحاجة بعد القبول، والفيزا مش مغطاة.",
@@ -304,7 +310,13 @@
       "status": "open",
       "eligibility": {
         "birthFrom": "2009-09-01",
-        "birthTo": "2012-04-01"
+        "birthTo": "2012-04-01",
+        "source": "https://afs.org/global-stem/academies/",
+        "note": {
+          "ar": "المولودون بين 1 سبتمبر 2009 و1 أبريل 2012، حسب صفحة البرنامج.",
+          "en": "Applicants born between 1 September 2009 and 1 April 2012, per the programme page."
+        },
+        "basis": "entry"
       },
       "money": {
         "ar": "منحة كاملة بتغطي الدراسة والطيران الاقتصادي والسكن والتأمين والرحلات، ومش بتغطي التطعيمات والوزن الزيادة والضرايب ومصروفك. رسوم التقديم مش منشورة.",
@@ -469,7 +481,21 @@
       },
       "url": "https://www.groton.org/admission/how-to-visit-interview-and-apply",
       "status": "open",
-      "eligibility": {},
+      "eligibility": {
+        "entryGrades": [
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "basis": "range",
+        "source": "https://www.groton.org/",
+        "note": {
+          "ar": "الموقع بيوصف المدرسة بأنها مدرسة صفوف 8-12.",
+          "en": "The site describes the school as grades 8-12."
+        }
+      },
       "money": {
         "ar": "منحة على حسب الحاجة لحد 100% منها، والسكن والأكل داخلين، والقبول need-blind. رسوم التقديم 50 دولار وفيه إعفاء.",
         "en": "Need-based aid up to 100% of demonstrated need, including room and board, and admission is need-blind. The application fee is $50, with a waiver."
@@ -616,7 +642,20 @@
       },
       "url": "https://deerfield.edu/admission/start-your-application",
       "status": "open",
-      "eligibility": {},
+      "eligibility": {
+        "entryGrades": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "basis": "entry",
+        "source": "https://deerfield.edu/admission/start-your-application",
+        "note": {
+          "ar": "صفحة التقديم بتتكلم عن متقدمين للصف 9 أو 10، وللصف 11، وللصف 12 أو سنة ما بعد التخرج.",
+          "en": "The application page addresses candidates applying for grade 9 or 10, for grade 11, and for grade 12 or a postgraduate year."
+        }
+      },
       "money": {
         "ar": "منحة على حسب الحاجة بتغطي لحد 100% من المصاريف الدراسية. رسوم التقديم 125 دولار للدوليين، والإعفاء نفسه متناقض على موقعهم.",
         "en": "Need-based aid covering up to 100% of tuition. The application fee is $125 for international students, and the school's own site contradicts itself on waivers."
@@ -767,7 +806,19 @@
       },
       "url": "https://www.milton.edu/admission/how-to-apply",
       "status": "open",
-      "eligibility": {},
+      "eligibility": {
+        "entryGrades": [
+          9,
+          10,
+          11
+        ],
+        "basis": "entry",
+        "source": "https://www.milton.edu/admission/faqs",
+        "note": {
+          "ar": "بيقولوا إن البوردينج بيقبل في الصفوف 9 و10 و11، وإن آخر نقطة قبول هي الصف 11.",
+          "en": "They say boarding admission is at grades 9, 10 and 11, and that the last point of admission is grade 11."
+        }
+      },
       "money": {
         "ar": "منحة على حسب الحاجة، والمدرسة بتقول إنها بتحاول تغطي 100% من الحاجة، ومتوسط المنحة بيغطي 77% من المصاريف. رسوم التقديم 125 دولار للدوليين، والإعفاء بالتواصل مع القبول.",
         "en": "Need-based aid; Milton says it strives to meet 100% of demonstrated need, and the average grant covers 77% of costs. The application fee is $125 for international students; contact admissions for a waiver."
@@ -918,7 +969,20 @@
       },
       "url": "https://www.loomischaffee.org/admission/application-process",
       "status": "open",
-      "eligibility": {},
+      "eligibility": {
+        "entryGrades": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "basis": "range",
+        "source": "https://www.loomischaffee.org/admission",
+        "note": {
+          "ar": "صفحة الحقائق بتقول إن المدرسة بتخدم صفوف 9-12 وسنة ما بعد التخرج.",
+          "en": "Their key facts say the school serves grades 9-12 and a postgraduate year."
+        }
+      },
       "money": {
         "ar": "مساعدات على حسب الحاجة، من 1000 دولار لحد المصاريف كاملة، بس الموقع مش بيقول إن الدوليين يقدروا يقدموا عليها. رسوم التقديم 160 دولار + 1140 دولار رسوم دولية، والإعفاء بالتواصل معاهم.",
         "en": "Need-based aid, from $1,000 up to the full cost, but the school's site doesn't say whether international students can apply for it. The application fee is $160 plus a separate $1,140 international fee; ask them about a waiver."
@@ -1212,7 +1276,19 @@
       },
       "url": "https://www.standrews-de.org/admission/how-to-apply",
       "status": "open",
-      "eligibility": {},
+      "eligibility": {
+        "entryGrades": [
+          9,
+          10,
+          11
+        ],
+        "basis": "entry",
+        "source": "https://www.standrews-de.org/admission/10th-11th-grade-admission",
+        "note": {
+          "ar": "عندهم صفحة قبول للصفين 10 و11، والمدرسة صفوفها 9-12.",
+          "en": "They run an admission page for 10th and 11th grade entry, and the school is grades 9-12."
+        }
+      },
       "money": {
         "ar": "مساعدات الدوليين محدودة، والمنشور إنها في أغلب الحالات لحد 50% من المصاريف الدراسية. رسوم التقديم مش منشورة، والإعفاء للأسر اللي دخلها أقل من 150 ألف دولار بعد استمارة الاستفسار.",
         "en": "International aid is limited, and the published policy caps it at 50% of tuition in nearly all cases. The application fee isn't published; a waiver is available to families under $150,000 who fill in the inquiry form."
@@ -1358,7 +1434,19 @@
       },
       "url": "https://www.blair.edu/admission/application-process",
       "status": "open",
-      "eligibility": {},
+      "eligibility": {
+        "entryGrades": [
+          9,
+          10,
+          11
+        ],
+        "basis": "entry",
+        "source": "https://www.blair.edu/admission/application-process/faqs-about-blair-admission",
+        "note": {
+          "ar": "بيتكلموا عن متقدمين للصفوف 9 و10 و11 في شروط الامتحانات.",
+          "en": "Their test requirements speak of applicants for 9th, 10th and 11th grades."
+        }
+      },
       "money": {
         "ar": "منحة على حسب الحاجة بتغطي 100% منها، منح مش قروض، ومتوسط منحة البوردينج 58,361 دولار. رسوم التقديم 140 دولار للدوليين، والإعفاء بعد استمارة الاستفسار.",
         "en": "Need-based aid meeting 100% of need through grants, not loans; the average boarding grant is $58,361. The application fee is $140 for international students, with a waiver after the inquiry form."
@@ -1502,7 +1590,19 @@
       },
       "url": "https://www.mastersny.org/admission/application-procedures",
       "status": "open",
-      "eligibility": {},
+      "eligibility": {
+        "entryGrades": [
+          9,
+          10,
+          11
+        ],
+        "basis": "entry",
+        "source": "https://www.mastersny.org/admission/faq",
+        "note": {
+          "ar": "بيقولوا إنهم مش بيقبلوا في الصف 12 ومفيش عندهم سنة ما بعد التخرج.",
+          "en": "They say they do not admit into grade 12 and have no postgraduate year."
+        }
+      },
       "money": {
         "ar": "منحة على حسب الحاجة للدوليين اللي بيبعتوا الأوراق المطلوبة، ومتوسط المنحة 45,217 دولار. رسوم التقديم 150 دولار للدوليين، والإعفاء بالإيميل.",
         "en": "Need-based aid for international students who send the required documents; the average grant is $45,217. The application fee is $150 for international students; email for a waiver."
@@ -1649,7 +1749,19 @@
       },
       "url": "https://www.thacher.org/admission/how-to-apply",
       "status": "open",
-      "eligibility": {},
+      "eligibility": {
+        "entryGrades": [
+          9,
+          10,
+          11
+        ],
+        "basis": "entry",
+        "source": "https://www.thacher.org/admission/how-to-apply",
+        "note": {
+          "ar": "بيقولوا إنهم بيرحبوا بطلبات الطلبة الداخلين للصفوف 9-11.",
+          "en": "They say they welcome applications from students entering grades 9-11."
+        }
+      },
       "money": {
         "ar": "منحة على حسب الحاجة، والدوليين مسموح لهم يقدموا عليها، بس المدرسة مش need-blind. رسوم التقديم 120 دولار للدوليين، والإعفاء بالطلب منهم.",
         "en": "Need-based aid; international students can apply, but the school isn't need-blind. The application fee is $120 for international students; request a waiver."
@@ -1796,7 +1908,20 @@
       },
       "url": "https://www.webb.org/admission/how-to-apply",
       "status": "open",
-      "eligibility": {},
+      "eligibility": {
+        "entryGrades": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "basis": "range",
+        "source": "https://www.webb.org/about",
+        "note": {
+          "ar": "بيوصفوا المدرسة بأن طلبتها في صفوف 9-12.",
+          "en": "They describe the school as having students in grades 9-12."
+        }
+      },
       "money": {
         "ar": "مساعدات على حسب الحاجة بس، ومتوسط منحة البوردينج 73,000 دولار مقابل مصاريف 87,430، وصفحة المساعدات مش بتقول حاجة عن الدوليين. رسوم التقديم 125 دولار (مكتوبة على Gateway، ومش على موقع المدرسة).",
         "en": "Need-based aid only; the average boarding grant is $73,000 against a cost of $87,430, and the aid page says nothing either way about international students. The application fee is $125, listed on Gateway but not on the school's own site."
@@ -1943,7 +2068,20 @@
       },
       "url": "https://www.westminster-school.org/admissions/applying",
       "status": "open",
-      "eligibility": {},
+      "eligibility": {
+        "entryGrades": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "basis": "range",
+        "source": "https://www.westminster-school.org/admissions",
+        "note": {
+          "ar": "بيوصفوا المدرسة بأنها لصفوف 9-12 وسنة ما بعد التخرج.",
+          "en": "They describe the school as serving grades 9-12 and postgraduates."
+        }
+      },
       "money": {
         "ar": "منح على حسب الحاجة من مساعدة بسيطة لحد المصاريف كاملة، ومفيش منح merit، والدوليين مؤهلين بعد استمارة المساعدات الدولية. رسوم التقديم 150 دولار للدوليين + 2,595 دولار تأمين صحي.",
         "en": "Need-based awards from modest help up to full tuition, no merit scholarships, and international students are eligible after the International Student Aid Profile. The application fee is $150 for international students plus $2,595 health insurance."
@@ -2090,7 +2228,21 @@
       },
       "url": "https://sks.org/admissions/application-process/",
       "status": "open",
-      "eligibility": {},
+      "eligibility": {
+        "entryGrades": [
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "basis": "range",
+        "source": "https://sks.org/admissions/",
+        "note": {
+          "ar": "بيقولوا إن المدرسة للصفوف 8-12 وسنة ما بعد التخرج، بوردينج أو نهاري.",
+          "en": "They say the school is grades 8 through 12 plus a postgraduate year, boarding or day."
+        }
+      },
       "money": {
         "ar": "منحة على حسب الحاجة، منح مش قروض، والدوليين مؤهلين، ومتوسط المنحة 30,766 دولار مقابل مصاريف بوردينج 81,800. رسوم التقديم 125 دولار غير مستردة.",
         "en": "Need-based aid in grants, never loans; international families are eligible. The average grant is $30,766 against $81,800 boarding costs. The application fee is $125 and non-refundable."
@@ -2233,7 +2385,20 @@
       },
       "url": "https://www.nmhschool.org/admission/how-to-apply",
       "status": "open",
-      "eligibility": {},
+      "eligibility": {
+        "entryGrades": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "basis": "range",
+        "source": "https://www.nmhschool.org/",
+        "note": {
+          "ar": "بيوصفوا المدرسة بأنها لصفوف 9-12 وسنة ما بعد التخرج.",
+          "en": "They describe the school as serving grades 9 through 12 plus a postgraduate year."
+        }
+      },
       "money": {
         "ar": "مساعدات على حسب الحاجة، ومتوسط منحة البوردينج 57,472 دولار مقابل مصاريف 79,382، ومفيش أي كلام منشور عن منحة كاملة. رسوم التقديم مش منشورة.",
         "en": "Need-based aid; the average boarding grant is $57,472 against a cost of $79,382, and nothing published mentions a full scholarship. The application fee isn't published."
@@ -2379,7 +2544,19 @@
       },
       "url": "https://exeter.edu/admissions/apply/",
       "status": "open",
-      "eligibility": {},
+      "eligibility": {
+        "entryGrades": [
+          9,
+          10,
+          11
+        ],
+        "basis": "entry",
+        "source": "https://exeter.edu/admissions/apply/",
+        "note": {
+          "ar": "صفحة التقديم فيها أقسام للمتقدمين للصف 9، وللصفين 10 و11.",
+          "en": "The application page has sections for applicants to grade 9 and for applicants to grades 10 and 11."
+        }
+      },
       "money": {
         "ar": "منحة على حسب الحاجة، والقبول need-blind، ومفيش منح merit. رسوم التقديم 60 دولار للكل، وإعفاء لو بتقدم على مساعدات، والتأمين الصحي للدولي 2,595 دولار.",
         "en": "Need-based aid, need-blind admission, no merit scholarships. The application fee is $60 for everyone, waived if you apply for aid; health insurance for international students is $2,595."
@@ -2536,7 +2713,19 @@
       },
       "url": "https://www.choate.edu/admission/admission-process",
       "status": "open",
-      "eligibility": {},
+      "eligibility": {
+        "entryGrades": [
+          9,
+          10,
+          11
+        ],
+        "basis": "entry",
+        "source": "https://www.choate.edu/admission/frequently-asked-questions",
+        "note": {
+          "ar": "شروط الامتحانات عندهم مكتوبة للمتقدمين للصفوف 9 و10 و11.",
+          "en": "Their test requirements are written for applicants to grades 9, 10 and 11."
+        }
+      },
       "money": {
         "ar": "منحة على حسب الحاجة بتغطي 100% منها، منح مش قروض، بس القبول مش need-blind. رسوم التقديم مش منشورة، والإعفاء بالإيميل على القبول.",
         "en": "Need-based aid meeting 100% of demonstrated need, grants not loans, but admission isn't need-blind. The application fee isn't published; email admissions for a waiver."
@@ -2690,7 +2879,20 @@
       },
       "url": "https://www.hotchkiss.org/admission/how-to-apply",
       "status": "open",
-      "eligibility": {},
+      "eligibility": {
+        "entryGrades": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "basis": "range",
+        "source": "https://www.hotchkiss.org/",
+        "note": {
+          "ar": "بيقولوا إن الطلبة على الكامبس في صفوف 9-12 وسنة ما بعد التخرج.",
+          "en": "They say students on campus are in grades 9-12 and a postgraduate year."
+        }
+      },
       "money": {
         "ar": "مساعدات على حسب الحاجة بس، مفيش منح merit، ومفيش وعد بمنح كاملة. رسوم التقديم 75 دولار، والإعفاء بالتليفون أو الإيميل.",
         "en": "Need-based aid only, no merit scholarships, and no promise of full scholarships. The application fee is $75; request a waiver by phone or email."
@@ -2847,7 +3049,20 @@
       },
       "url": "https://www.lawrenceville.org/admission/application-process",
       "status": "open",
-      "eligibility": {},
+      "eligibility": {
+        "entryGrades": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "basis": "range",
+        "source": "https://www.lawrenceville.org/admission",
+        "note": {
+          "ar": "بيوصفوا المدرسة بأنها لصفوف 9-12.",
+          "en": "They describe the school as for grades 9-12."
+        }
+      },
       "money": {
         "ar": "منح على حسب الحاجة بس، ومفيش منح merit. رسوم التقديم 100 دولار للدوليين + امتحان مدفوع + Vericant مدفوع، ومفيش إعفاء دولي منشور.",
         "en": "Need-based grants only, no merit scholarships. The application fee is $100 for international applicants, plus a paid test and a paid Vericant interview, and no international waiver is published."
@@ -3180,7 +3395,13 @@
       },
       "eligibility": {
         "birthFrom": "2007-09-01",
-        "minCompletedGrade": 10
+        "minCompletedGrade": 10,
+        "source": "https://www.africanleadershipacademy.org/apply/",
+        "note": {
+          "ar": "المولودون في 1 سبتمبر 2007 أو بعده، وبعد إتمام الصف العاشر.",
+          "en": "Born on or after 1 September 2007, with grade 10 completed."
+        },
+        "basis": "entry"
       },
       "countries": [
         "south-africa"
@@ -3344,9 +3565,17 @@
       },
       "eligibility": {
         "entryGrades": [
+          5,
+          6,
           8,
           10
-        ]
+        ],
+        "basis": "entry",
+        "source": "https://kingswoodcollege.com/admissions/scholarships/",
+        "note": {
+          "ar": "المنح متاحة للداخلين في الصفوف 5 و6 و8 و10.",
+          "en": "Scholarships are offered to pupils entering Grades 5, 6, 8 or 10."
+        }
       },
       "countries": [
         "south-africa"
@@ -3504,7 +3733,13 @@
       "eligibility": {
         "birthFrom": "2009-01-01",
         "birthTo": "2011-12-31",
-        "minCompletedGrade": 9
+        "minCompletedGrade": 9,
+        "source": "https://eg.uwc.org/how-to-apply/",
+        "note": {
+          "ar": "شرط السن والصف منشور على صفحة التقديم عندهم.",
+          "en": "The age and grade condition is published on their application page."
+        },
+        "basis": "entry"
       },
       "money": {
         "ar": "المنحة ممكن تكون كاملة أو جزئية على حسب الحاجة، وأكتر من 80% من المختارين بياخدوا منحة كاملة أو جزئية. مفيش رسوم تقديم مذكورة.",
@@ -3682,7 +3917,13 @@
       "url": "https://thinkglobalschool.org/admissions/",
       "status": "closed",
       "eligibility": {
-        "minCompletedGrade": 10
+        "minCompletedGrade": 10,
+        "source": "https://thinkglobalschool.org/admissions/",
+        "note": {
+          "ar": "بيطلبوا إن المتقدم يكون خلّص الصف العاشر على الأقل.",
+          "en": "They ask that the applicant has completed at least grade 10."
+        },
+        "basis": "entry"
       },
       "money": {
         "ar": "منحة على حسب الحاجة، والمدرسة بتلتزم بعد القبول بتغطية 100% من الحاجة، بس بتقول إنها بتقدر تمول \"very few\" من الأسر اللي تقدر تدفع من صفر لـ5,000 دولار، والطيران مش مغطى. المصاريف الكاملة 94,050 دولار في السنة.",
@@ -3844,7 +4085,20 @@
       },
       "url": "https://www.madeira.org/admissions/how-to-apply",
       "status": "open",
-      "eligibility": {},
+      "eligibility": {
+        "entryGrades": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "basis": "range",
+        "source": "https://www.madeira.org/admissions/about-us",
+        "note": {
+          "ar": "بيوصفوا المدرسة بأنها للبنات في صفوف 9-12.",
+          "en": "They describe the school as for girls in grades 9-12."
+        }
+      },
       "money": {
         "ar": "منحة على حسب الحاجة: المدرسة بتقول إنها بتغطي 100% من الحاجة ومش بتسيب فرق، والدوليين مؤهلين للمساعدات. البوردينج 77,100 دولار في 2026-27، وفيه رسوم دولية 2,000 دولار زيادة على المصاريف.",
         "en": "Need-based aid: the school says it meets 100% of demonstrated need and does not gap families, and international students are eligible. Boarding is $77,100 for 2026-27, plus a $2,000 international student fee on top of tuition."
@@ -4001,7 +4255,20 @@
       },
       "url": "https://www.emmawillard.org/admissions/application-process",
       "status": "open",
-      "eligibility": {},
+      "eligibility": {
+        "entryGrades": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "basis": "range",
+        "source": "https://www.emmawillard.org/admissions",
+        "note": {
+          "ar": "بيوصفوا المدرسة بأنها للبنات في صفوف 9-12.",
+          "en": "They describe the school as a girls' school, grades 9 to 12."
+        }
+      },
       "money": {
         "ar": "منح على حسب الحاجة بس، ومفيش منح merit. والدوليين مؤهلين بس لازم يملاوا استمارة المساعدات الدولية مع طلب Clarity.",
         "en": "Need-based grants only, with no merit awards. International students are eligible but must complete the international student financial aid profile with their Clarity application."
@@ -4156,7 +4423,13 @@
           9,
           10,
           11
-        ]
+        ],
+        "basis": "entry",
+        "source": "https://www.cate.org/admission/apply/",
+        "note": {
+          "ar": "صفحة التقديم بتتكلم عن الدخول في الصفوف 9-11.",
+          "en": "The application page addresses entry in grades 9-11."
+        }
       },
       "money": {
         "ar": "منحة على حسب الحاجة بس، من غير منح merit، والمنحة ممكن توصل 100% من المصاريف اللي شاملة السكن والأكل، بس التمويل المتاح للدوليين محدود.",
@@ -4321,7 +4594,13 @@
           9,
           10,
           11
-        ]
+        ],
+        "source": "https://egypt.afs.org/flexglobal/",
+        "note": {
+          "ar": "المولودون بين 15 أغسطس 2010 و15 أغسطس 2012، وفي الصفوف 9-11.",
+          "en": "Applicants born between 15 August 2010 and 15 August 2012, in grades 9-11."
+        },
+        "basis": "entry"
       },
       "money": {
         "ar": "منحة كاملة: رسوم البرنامج والتحضير والتوجيه والسكن مع أسرة مضيفة والمدرسة والتأمين الصحي ومصروف أثناء البرنامج وتذكرة السفر والفيزا. اللي مش مغطى: جواز السفر والفحوصات الطبية.",
@@ -4472,7 +4751,13 @@
           10,
           11,
           12
-        ]
+        ],
+        "source": "https://www.yesprograms.org/countries/egypt",
+        "note": {
+          "ar": "المولودون بين 1 يناير 2009 و1 يناير 2012، ولازم يكونوا في ثانوي وقت التقديم.",
+          "en": "Applicants born between 1 January 2009 and 1 January 2012, enrolled in secondary school when applying."
+        },
+        "basis": "entry"
       },
       "money": {
         "ar": "منحة كاملة: تذاكر الطيران ذهاب وعودة، والتوجيه قبل السفر، والسكن مع أسرة أمريكية، ومصروف شهري بسيط، والتأمين الصحي، وتكاليف أنشطة البرنامج. مش مغطى: جواز السفر والفحوصات والتطعيمات والمصروف الشخصي.",
@@ -4616,7 +4901,16 @@
       },
       "url": "https://techgirlsglobal.org/apply/eligibility-and-application-2/",
       "status": "closed",
-      "eligibility": {},
+      "eligibility": {
+        "basis": "none",
+        "source": "https://techgirlsglobal.org/apply/eligibility-and-application-2/",
+        "note": {
+          "ar": "دورة 2026 كانت بتطلب مولودين بين 12 يوليو 2008 و11 يوليو 2011، والصف مش مذكور.",
+          "en": "The 2026 cycle asked for applicants born between 12 July 2008 and 11 July 2011; no grade is stated."
+        },
+        "birthFrom": "2008-07-12",
+        "birthTo": "2011-07-11"
+      },
       "money": {
         "ar": "برنامج تبادل تابع لوزارة الخارجية الأمريكية. الصفحات اللي اتقرت مش بتفصّل إيه المغطى وإيه لأ، فاسألوهم قبل ما تخططوا لأي تكلفة.",
         "en": "A US Department of State exchange program. The pages read don't spell out what is covered and what isn't, so ask them before planning for any cost."
@@ -4753,7 +5047,13 @@
         "entryGrades": [
           10,
           11
-        ]
+        ],
+        "source": "https://www.aiglon.ch/admissions/scholarships",
+        "note": {
+          "ar": "القبول للدخول في Year 11 أو Year 12، والسن 15 على الأقل.",
+          "en": "Entry is to Year 11 or Year 12, aged at least 15."
+        },
+        "basis": "entry"
       },
       "money": {
         "ar": "منحة كاملة: المصاريف وامتحانات IB والكتب والسكن والأكل والتأمين والزي وبدل شخصي. رسوم التقديم مش منشورة.",

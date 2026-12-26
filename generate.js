@@ -210,7 +210,13 @@ const fitCard = (s,l) => {
   const f = s.fit;
   if (!f) return '';
   const row = (label,text,src) => `<div><dt>${label}</dt><dd>${esc(text)}${src?` <a class="fit-src" href="${esc(src)}" target="_blank" rel="noopener">${b('المصدر','Source')[l]}</a>`:''}</dd></div>`;
-  return `<section class="fit-card"><h2>${b('ينفعلك؟','Does it fit you?')[l]}</h2><dl class="fit-rows">${row(b('يناسب مين','Who it suits')[l],f.suits[l])}${row(b('الاختيار بيعتمد على إيه','What the selection weighs')[l],f.weighs[l],f.weighsSource)}${row(b('خطوة النهارده','One step today')[l],f.step[l])}</dl></section>`;
+  const el = s.eligibility || {};
+  // What the filter's grade check reads, and where it came from, so the reader can
+  // see the same sentence the check does instead of trusting a hidden rule.
+  const admit = el.note && el.source
+    ? `<p class="admit-line"><span class="admit-label">${b('شرط الأهلية المنشور','Published admission condition')[l]}</span> ${esc(el.note[l])} <a class="fit-src" href="${esc(el.source)}" target="_blank" rel="noopener">${b('المصدر','Source')[l]}</a></p>`
+    : `<p class="admit-line"><span class="admit-label">${b('شرط الأهلية المنشور','Published admission condition')[l]}</span> ${b('الجهة مش ناشرة الصفوف اللي بتقبل فيها ولا شرط سن، عشان كده الفلتر بيعرضها «محتاجة تأكيد» مش «ينفعلك».','The institution publishes neither the grades it admits into nor an age condition, so the filter shows this one as needing a check rather than as a fit.')[l]}</p>`;
+  return `<section class="fit-card"><h2>${b('ينفعلك؟','Does it fit you?')[l]}</h2><dl class="fit-rows">${row(b('يناسب مين','Who it suits')[l],f.suits[l])}${row(b('الاختيار بيعتمد على إيه','What the selection weighs')[l],f.weighs[l],f.weighsSource)}${row(b('خطوة النهارده','One step today')[l],f.step[l])}</dl>${admit}</section>`;
 };
 // Closed entries: what a reader can do now, and when it opens again. A reopening
 // is only stated where the institution publishes one; otherwise the line says so.

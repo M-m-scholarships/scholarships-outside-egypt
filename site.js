@@ -122,8 +122,8 @@
       return {state: fail ? 'no' : (missing || !recorded) ? 'unknown' : 'yes', missing, recorded};
     };
     const fitLabels = lang => lang === 'ar'
-      ? {yes:'ينفعلك', add:'كمّل بياناتك', none:'الشرط مش مسجل'}
-      : {yes:'Fits you', add:'Add your details', none:'No condition recorded'};
+      ? {yes:'ينفعلك', add:'كمّل بياناتك', none:'الجهة مش ناشرة شرط الصف'}
+      : {yes:'Fits you', add:'Add your details', none:'No grade condition published'};
     const updateIndex = () => {
       const params = state();
       for (const view of views) {
