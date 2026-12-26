@@ -3,13 +3,14 @@
 
 The subject is a plane taking off from an open book: the picture says
 "study abroad" before any text is read. Palette and type come from the site
-(style.css and the Cairo family in fonts/). Run from the repo root:
+(style.css and the IBM Plex Sans Arabic the pages load). Run from the repo root:
 
     python3 tools/og-image.py
 
-Needs Pillow built with Raqm (for Arabic shaping and bidi). The Cairo files in
-fonts/ are static instances (Regular, SemiBold, ExtraBold) of the same OFL font
-the pages load, subset to Arabic + Latin so they stay small.
+Needs Pillow built with Raqm (for Arabic shaping and bidi). The IBM Plex Sans
+Arabic files in fonts/ are the same OFL family the pages load. The cover carries
+no numbers on purpose: a count of opportunities would go stale the moment an
+entry is added, and a link preview can sit in a chat cache for months.
 """
 import json
 import pathlib
@@ -17,7 +18,7 @@ import pathlib
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-OUT = ROOT / "og-image.png"
+OUT = ROOT / "og-cover.png"
 FONTS = ROOT / "fonts"
 
 # The site's palette, from style.css.
@@ -33,12 +34,11 @@ MARGIN = 72
 BAND = 68
 RIGHT = W - MARGIN
 
-EXTRA = FONTS / "Cairo-ExtraBold.ttf"
-SEMI = FONTS / "Cairo-SemiBold.ttf"
-REGULAR = FONTS / "Cairo-Regular.ttf"
+BOLD = FONTS / "IBMPlexSansArabic-Bold.ttf"
+SEMI = FONTS / "IBMPlexSansArabic-SemiBold.ttf"
+REGULAR = FONTS / "IBMPlexSansArabic-Regular.ttf"
 
 db = json.loads((ROOT / "data.json").read_text(encoding="utf-8"))
-count = len(db["institutions"])
 NAME = db["name"]["ar"]
 DESCRIPTOR = db["descriptor"]["ar"]
 
@@ -144,19 +144,20 @@ def line(text, font, ink_top, fill, anchor="ra", x=RIGHT, **kw):
     return box[3] - box[1]
 
 
-title_font = fit(EXTRA, NAME, 150, RIGHT - 640)
+title_font = fit(BOLD, NAME, 150, RIGHT - 640)
 desc_font = fit(SEMI, DESCRIPTOR, 36, RIGHT - 640)
-count_font = ImageFont.truetype(str(EXTRA), 52)
 
-cursor = 132
-cursor += line(NAME, title_font, cursor, WHITE + (255,)) + 10
-cursor += line(DESCRIPTOR, desc_font, cursor, SAND + (255,))
+# Two lines only, centred in the space above the footer band: nothing here can
+# go out of date.
+def ink_height(text, font):
+    box = d.textbbox((RIGHT, 0), text, font=font, anchor="ra", **AR)
+    return box[3] - box[1]
 
-cursor += 46
-d.rectangle([RIGHT - 150, cursor, RIGHT, cursor + 3], fill=BORDER + (150,))
-cursor += 30
-
-line(f"{count} فرصة", count_font, cursor, SAND + (255,))
+GAP = 16
+block = ink_height(NAME, title_font) + GAP + ink_height(DESCRIPTOR, desc_font)
+cursor = max(90, (H - BAND - block) // 2)
+cursor += line(NAME, title_font, cursor, WHITE + (255,)) + GAP
+line(DESCRIPTOR, desc_font, cursor, SAND + (255,))
 
 # --- footer: the domain, nothing else
 band, bd = layer()
@@ -168,4 +169,4 @@ d.text((MARGIN, H - BAND / 2), "m-m-scholarships.github.io", font=ImageFont.true
        fill=BORDER + (230,), anchor="lm", direction="ltr")
 
 base.convert("RGB").save(OUT, "PNG", optimize=True)
-print(f"wrote {OUT} ({OUT.stat().st_size} bytes) title={title_font.size}px count={count}")
+print(f"wrote {OUT} ({OUT.stat().st_size} bytes) title={title_font.size}px")

@@ -28,7 +28,7 @@ const official = b('صفحة التقديم الرسمية','Open the official a
 const dateNote = b('المعلومات من المواقع الرسمية في تاريخ البحث، وممكن تتغير. الموقع الرسمي للجهة هو المرجع قبل التقديم.','Information comes from the official sites as of the research date and may change. Check the institution’s site before applying.');
 // Absolute base: link previews, the sitemap and robots.txt need full URLs, not paths.
 const SITE = 'https://m-m-scholarships.github.io/scholarships-outside-egypt/';
-const OG_IMAGE = `${SITE}og-image.png`;
+const OG_IMAGE = `${SITE}og-cover.png`;
 const NAME = db.name;
 const DESCRIPTOR = db.descriptor;
 // The mark is drawn once, in tools/mark.py, and inlined here from its SVG so the
@@ -36,7 +36,7 @@ const DESCRIPTOR = db.descriptor;
 const MARK_SVG = fs.readFileSync(path.join(root, 'logo-mark.svg'), 'utf8').replace(/\s+/g, ' ').trim();
 const CSS_V = assetVersion('style.css');
 const JS_V = assetVersion('site.js');
-const ogAlt = b(`${NAME.ar} — ${DESCRIPTOR.ar} · ${schools.length} فرصة`,`${NAME.ar} — ${DESCRIPTOR.en} · ${schools.length} opportunities`);
+const ogAlt = b(`${NAME.ar} — ${DESCRIPTOR.ar}`,`${NAME.ar} — ${DESCRIPTOR.en}`);
 // Descriptions carry the name; clip() still caps them at 168 characters.
 const pageDesc = (d,l) => clip(`${NAME[l]} · ${d[l]}`);
 // One line that keeps the honest research date next to the live bits.
@@ -131,6 +131,16 @@ const startRef = t => String(t).replace(/\{\{([a-z0-9-]+)\}\}/g, (m, slug) => {
   if (!hit) throw new Error(`startHere cites an unknown entry: {{${slug}}}`);
   return hit.url;
 });
+const freeCount = schools.filter(s => (s.costs||[]).includes('free')).length;
+const countryCount = new Set(schools.flatMap(s => s.countries||[])).size;
+function factsStrip(l) {
+  const rows = [
+    [`${schools.length}`, b('فرصة','opportunities')[l]],
+    [`${freeCount}`, b('من غير رسوم ولا امتحان مدفوع','with no fees and no paid test')[l]],
+    [`${countryCount}`, b('بلد','countries')[l]]
+  ];
+  return `<section class="facts" aria-label="${esc(b('أرقام الموقع','The site in numbers')[l])}">${rows.map(([v,k])=>`<div class="fact"><span class="fact-value">${esc(v)}</span><span class="fact-label">${esc(k)}</span></div>`).join('')}</section>`;
+}
 const desc = {
   index:b(clip(db.tagline.ar),clip(db.tagline.en)),
   opportunities:b(`دليل التقديم: ${schools.length} فرصة برة مصر، بالديدلاين والرسوم والمتطلبات، ومكتوب جنب كل حاجة لينكها الرسمي.`,`Application guide: ${schools.length} opportunities outside Egypt, with deadlines, fees and requirements, and the official link next to each one.`),
@@ -139,7 +149,7 @@ const desc = {
   about:b('مين عمل الموقع، ومصدر كل رقم فيه، وطريقة التصحيح.','Who made the site, where every figure comes from, and how to send a correction.'),
   start:b(clip(db.startHere.intro.ar),clip(db.startHere.intro.en))
 };
-save('index.html','index',db.title,'',desc.index,l=>`<section class="hero"><div class="hero-copy"><p class="kicker">${b(`دليل التقديم · ${schools.length} فرصة`,`Application guide · ${schools.length} opportunities`)[l]}</p><h1 class="brand-h1">${esc(NAME[l])}</h1><p class="statement">${esc(db.statement[l])}</p><div class="actions">${local('start.html',`${b('ابدأ من هنا','Start here')[l]}${ARROW}`,'button cta')}${local('opportunities.html',b('شوفوا كل الفرص','Explore all opportunities')[l],'button secondary')}${local('calendar.html',b('شوفوا الديدلاينز','View deadlines')[l],'button secondary')}</div></div><aside class="hero-aside"><p class="hero-date">${rich(db.tagline[l])}</p></aside></section><section class="why">${db.aboutOpening?`<div class="why-text">${prose(db.aboutOpening[l])}</div>`:''}<p class="inside-line">${b('جوه كمان: الفلوس، والشروط، والخطة، والرسايل.','Also inside: the money, the requirements, the plan, and the ready-to-send emails.')[l]}</p></section>${start(l)}`);
+save('index.html','index',db.title,'',desc.index,l=>`<section class="hero"><div class="hero-copy"><p class="kicker">${b(`دليل التقديم · ${schools.length} فرصة`,`Application guide · ${schools.length} opportunities`)[l]}</p><h1 class="brand-h1">${esc(NAME[l])}</h1><p class="hero-lead">${rich(db.tagline[l])}</p><div class="actions">${local('start.html',`${b('ابدأ من هنا','Start here')[l]}${ARROW}`,'button cta')}${local('opportunities.html',b('شوفوا كل الفرص','Explore all opportunities')[l],'button secondary')}${local('calendar.html',b('شوفوا الديدلاينز','View deadlines')[l],'button secondary')}</div></div><span class="hero-mark" aria-hidden="true">${MARK_SVG}</span></section>${factsStrip(l)}<section class="epigraph"><p class="statement">${esc(db.statement[l])}</p></section><section class="why">${db.aboutOpening?`<div class="why-text">${prose(db.aboutOpening[l])}</div>`:''}<p class="inside-line">${b('جوه كمان: الفلوس، والشروط، والخطة، والرسايل.','Also inside: the money, the requirements, the plan, and the ready-to-send emails.')[l]}</p></section>${start(l)}`);
 function pick(k,label,items,l) {
   return `<label>${esc(label[l])}<select name="${k}"><option value="">${b('الكل','All')[l]}</option>${Object.entries(items).map(([key,v])=>`<option value="${key}">${esc(v[l])}</option>`).join('')}</select></label>`;
 }
@@ -148,7 +158,7 @@ function searchCard(s,l) {
   const text=[s.name,...s.fields.map(f=>f.text),...s.fields.map(f=>f.label),...s.countries.map(k=>db.countries[k]),status[s.status],...s.costs.map(k=>costs[k])].flatMap(x=>[x.ar,x.en]).map(strip).join(' ');
   const el = s.eligibility || {};
   const cond = [el.birthFrom?` data-cond-birth-from="${esc(el.birthFrom)}"`:'', el.birthTo?` data-cond-birth-to="${esc(el.birthTo)}"`:'', el.minCompletedGrade?` data-cond-min-grade="${el.minCompletedGrade}"`:'', el.entryGrades&&el.entryGrades.length?` data-cond-entry-grades="${el.entryGrades.join(' ')}"`:'', el.currentGrades&&el.currentGrades.length?` data-cond-current-grades="${el.currentGrades.join(' ')}"`:''].join('');
-  return `<article class="school-card" data-school="${s.slug}" data-status="${s.status}" data-country="${s.countries.join(' ')}" data-cost="${s.costs.join(' ')}" data-search="${esc(text)}"${cond}><div class="card-meta"><span class="ordinal">${String(s.number).padStart(2,'0')}</span><span class="fit-tag" data-fit-tag hidden></span>${statusBadge(s.status,badgeLabel(s,l),status.closed[l],s)}</div><h2>${local(schoolHref('',s.slug),`<bdi>${esc(s.name[l])}</bdi>`)}</h2><p class="country">${rich(field(s,'Country')[l])}</p><dl class="card-info"><div><dt>${b('الديدلاين','Deadline')[l]}</dt><dd>${rich(field(s,'Deadline')[l])}</dd></div><div><dt>${b('الفلوس في سطر','Cost at a glance')[l]}</dt><dd>${rich(field(s,'Cost at a glance')[l])}</dd></div></dl><p class="card-count">${countdown(s)}</p></article>`;
+  return `<article class="school-card" data-school="${s.slug}" data-status="${s.status}" data-country="${s.countries.join(' ')}" data-cost="${s.costs.join(' ')}" data-search="${esc(text)}"${cond}><div class="card-meta"><span class="ordinal">${String(s.number).padStart(2,'0')}</span><span class="fit-tag" data-fit-tag hidden></span>${statusBadge(s.status,badgeLabel(s,l),status.closed[l],s)}</div><h2>${local(schoolHref('',s.slug),`<bdi>${esc(s.name[l])}</bdi>`)}</h2><p class="country">${rich(field(s,'Country')[l])}</p><div class="card-deadline"><span class="chip-label">${b('الديدلاين','Deadline')[l]}</span><p>${rich(field(s,'Deadline')[l])}</p>${countdown(s)?`<p class="card-count">${countdown(s)}</p>`:''}</div><div class="card-cost"><span class="chip-label">${b('الفلوس في سطر','Cost at a glance')[l]}</span><p>${rich(field(s,'Cost at a glance')[l])}</p></div></article>`;
 }
 save('opportunities.html','opportunities',sections.opportunities,'',desc.opportunities,l=>`${titleBlock(b('دليل التقديم','Application guide')[l],b('المدارس والمنح','Schools and scholarships')[l],b('دوّروا بالاسم أو البلد أو أي كلمة في التفاصيل. الفلاتر بتشتغل مع بعض.','Search by name, country or anything in the details. You can combine filters.')[l])}
 <form class="filters" data-filters role="search"><label>${b('البحث','Search')[l]}<input type="search" name="q" placeholder="${b('مثلاً: TOEFL أو جنوب أفريقيا','For example: TOEFL or South Africa')[l]}"></label>${pick('status',b('الحالة','Status'),status,l)}${pick('country',b('البلد','Country'),db.countries,l)}${pick('cost',b('التكلفة','Cost'),costs,l)}<button type="reset" class="button secondary">${b('امسحوا الفلاتر','Clear filters')[l]}</button><fieldset class="fit"><legend>${b('ينفعلك؟','Does it fit you?')[l]}</legend><label>${b('الصف','Grade')[l]}<select name="grade"><option value="">${b('اختاروا الصف','Pick your grade')[l]}</option>${grades.map(g=>`<option value="${g.v}">${esc(g[l])}</option>`).join('')}</select></label><label>${b('تاريخ الميلاد','Date of birth')[l]}<input type="date" name="birth" min="2003-01-01" max="2016-12-31"></label><p class="fit-note">${b('لما تختاروا الصف أو الميلاد، الفرص اللي شرطها المنشور مش بينطبق عليكم بتختفي، واللي مفيش لها شرط مسجل بتفضل ظاهرة ومكتوب عليها. معادلة الصفوف هنا زي الموقع: تالتة إعدادي = الصف 9.','Once you pick a grade or a date of birth, opportunities whose published condition rules you out are hidden, and ones with no recorded condition stay visible and labelled. Grade equivalence here follows the site: 3rd prep = Grade 9.')[l]}</p></fieldset></form>
