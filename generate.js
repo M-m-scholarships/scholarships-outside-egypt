@@ -175,42 +175,54 @@ function pick(k,label,items,l) {
   return `<label>${esc(label[l])}<select name="${k}"><option value="">${b('الكل','All')[l]}</option>${Object.entries(items).map(([key,v])=>`<option value="${key}">${esc(v[l])}</option>`).join('')}</select></label>`;
 }
 function field(s,label) {const f=s.fields.find(f=>f.label.en===label);return f?f.text:b('','');}
-// The reader this guide is written for: 15, in grade 9, so entering grade 10.
-// Every card carries a plain verdict worked out here, once, at build time — no filter,
-// no form, nothing to switch on before reading.
-const READER = {age: 15, grade: 9};
-const daysAgoYears = n => { const d = new Date(Date.UTC(2026, 11, 27)); d.setUTCFullYear(d.getUTCFullYear() - n); return d; };
-const READER_BORN_EARLIEST = daysAgoYears(16); // a 15-year-old's oldest possible birthday
-const READER_BORN_LATEST = daysAgoYears(15);   // and youngest
-const fitOf = s => {
-  const el = s.eligibility || {};
-  const checks = [];
-  if (el.birthFrom || el.birthTo) {
-    const bf = el.birthFrom ? new Date(`${el.birthFrom}T00:00:00Z`) : new Date('1900-01-01');
-    const bt = el.birthTo ? new Date(`${el.birthTo}T00:00:00Z`) : new Date('2999-01-01');
-    checks.push(bf <= READER_BORN_LATEST && bt >= READER_BORN_EARLIEST);
-  } else if (el.ageMin || el.ageMax) {
-    checks.push((!el.ageMin || READER.age >= el.ageMin) && (!el.ageMax || READER.age <= el.ageMax));
-  }
-  if (el.entryGrades && el.entryGrades.length) checks.push(el.entryGrades.includes(READER.grade + 1));
-  else if (el.currentGrades && el.currentGrades.length) checks.push(el.currentGrades.includes(READER.grade));
-  if (el.minCompletedGrade) checks.push(el.minCompletedGrade <= READER.grade);
-  if (!checks.length) return 'unknown';
-  return checks.every(Boolean) ? 'yes' : 'no';
+// The condition each institution publishes, in its own words, stated plainly on every
+// card. No verdict about who is reading: the reader matches it against themselves.
+const COND = {
+  'camp-rising-sun': {age:{ar:'من مواليد 26 أغسطس 2010 لحد 26 يونيو 2012',en:'Born between 26 August 2010 and 26 June 2012'}},
+  'afs-global-stem': {age:{ar:'من مواليد 1 سبتمبر 2009 لحد 1 أبريل 2012',en:'Born between 1 September 2009 and 1 April 2012'}},
+  'groton': {grade:{ar:'الدخول على الصفوف من 8 لحد 11 (تانية إعدادي لحد تانية ثانوي)',en:'Entry to grades 8 to 11 (Prep 2 to Secondary 2)'}},
+  'deerfield': {grade:{ar:'الدخول على الصفوف من 9 لحد 12 (تالتة إعدادي لحد تالتة ثانوي)',en:'Entry to grades 9 to 12 (Prep 3 to Secondary 3)'}},
+  'milton': {grade:{ar:'الدخول على الصفوف من 9 لحد 11 (تالتة إعدادي لحد تانية ثانوي)',en:'Entry to grades 9 to 11 (Prep 3 to Secondary 2)'}},
+  'loomis-chaffee': {grade:{ar:'الدخول على الصفوف من 9 لحد 12 (تالتة إعدادي لحد تالتة ثانوي)',en:'Entry to grades 9 to 12 (Prep 3 to Secondary 3)'}},
+  'st-andrews': {grade:{ar:'الدخول على الصفوف من 9 لحد 11 (تالتة إعدادي لحد تانية ثانوي)',en:'Entry to grades 9 to 11 (Prep 3 to Secondary 2)'}},
+  'blair': {grade:{ar:'متقدمين للصف 9 أو الصف 10 (تالتة إعدادي أو أولى ثانوي)، ومفيش نطاق مكتوب',en:'Applicants to Grade 9 or Grade 10 (Prep 3 or Secondary 1); no range published'}},
+  'masters': {grade:{ar:'الدخول على الصفوف من 9 لحد 11 (تالتة إعدادي لحد تانية ثانوي)',en:'Entry to grades 9 to 11 (Prep 3 to Secondary 2)'}},
+  'thacher': {grade:{ar:'الدخول على الصفوف من 9 لحد 11 (تالتة إعدادي لحد تانية ثانوي)',en:'Entry to grades 9 to 11 (Prep 3 to Secondary 2)'}},
+  'westminster': {grade:{ar:'الدخول على الصفوف من 9 لحد 12 (تالتة إعدادي لحد تالتة ثانوي)',en:'Entry to grades 9 to 12 (Prep 3 to Secondary 3)'}},
+  'storm-king': {grade:{ar:'الدخول على الصفوف من 8 لحد 12 (تانية إعدادي لحد تالتة ثانوي)',en:'Entry to grades 8 to 12 (Prep 2 to Secondary 3)'}},
+  'exeter': {grade:{ar:'الدخول على الصفوف من 9 لحد 12 (تالتة إعدادي لحد تالتة ثانوي)',en:'Entry to grades 9 to 12 (Prep 3 to Secondary 3)'}},
+  'choate': {grade:{ar:'الدخول على الصفوف من 9 لحد 11 (تالتة إعدادي لحد تانية ثانوي)',en:'Entry to grades 9 to 11 (Prep 3 to Secondary 2)'}},
+  'hotchkiss': {grade:{ar:'الدخول على الصفوف من 9 لحد 12 (تالتة إعدادي لحد تالتة ثانوي)',en:'Entry to grades 9 to 12 (Prep 3 to Secondary 3)'}},
+  'lawrenceville': {grade:{ar:'الدخول على الصفوف من 9 لحد 11 (تالتة إعدادي لحد تانية ثانوي)',en:'Entry to grades 9 to 11 (Prep 3 to Secondary 2)'}},
+  'african-leadership-academy': {age:{ar:'من مواليد 1 سبتمبر 2007 أو بعده',en:'Born on or after 1 September 2007'},grade:{ar:'مفيش شرط صف، السن هو العامل الوحيد',en:'No grade condition; age is the only factor'}},
+  'kingswood': {grade:{ar:'الدخول على الصف 8 أو الصف 10 (تانية إعدادي أو أولى ثانوي)',en:'Entry to Grade 8 or Grade 10 (Prep 2 or Secondary 1)'}},
+  'uwc-egypt': {age:{ar:'من مواليد 1 يناير 2009 لحد 31 ديسمبر 2011',en:'Born between 1 January 2009 and 31 December 2011'},grade:{ar:'بعد إتمام تالتة إعدادي',en:'After completing Prep 3 (Grade 9)'}},
+  'think-global-school': {grade:{ar:'بعد إتمام أولى ثانوي، والدخول على تانية ثانوي',en:'After completing Secondary 1 (Grade 10); entry is Secondary 2 (Grade 11)'}},
+  'madeira': {grade:{ar:'الدخول على الصفوف من 9 لحد 11 (تالتة إعدادي لحد تانية ثانوي)، ومفيش قبول للصف 12',en:'Entry to grades 9 to 11 (Prep 3 to Secondary 2); no Grade 12 admission'}},
+  'cate': {grade:{ar:'الدخول على الصفوف من 9 لحد 11 (تالتة إعدادي لحد تانية ثانوي)',en:'Entry to grades 9 to 11 (Prep 3 to Secondary 2)'}},
+  'flex-global': {age:{ar:'من مواليد 15 أغسطس 2010 لحد 15 أغسطس 2012',en:'Born between 15 August 2010 and 15 August 2012'},grade:{ar:'للطلبة في الصفوف 9 أو 10 أو 11 (تالتة إعدادي أو أولى ثانوي أو تانية ثانوي)',en:'For students in grades 9, 10 or 11 (Prep 3 to Secondary 2)'}},
+  'yes-egypt': {age:{ar:'من مواليد 1 يناير 2009 لحد 1 يناير 2012',en:'Born between 1 January 2009 and 1 January 2012'},grade:{ar:'للطلبة في ثانوي وقت التقديم (الصفوف 10 أو 11 أو 12)',en:'For students in secondary school when applying (grades 10 to 12)'}},
+  'techgirls': {age:{ar:'دورة 2026: من مواليد 12 يوليو 2008 لحد 11 يوليو 2011',en:'2026 cycle: born between 12 July 2008 and 11 July 2011'}},
+  'aiglon': {age:{ar:'15 سنة على الأقل في 1 سبتمبر للدخول على Year 11، ومن 16 لـ18 سنة للدخول على Year 12',en:'At least 15 by 1 September for Year 11; 16 to 18 for Year 12'},grade:{ar:'الدخول على Year 11 (الصف 10) أو Year 12 (الصف 11)',en:'Entry to Year 11 (US Grade 10) or Year 12 (US Grade 11)'}}
 };
-const fitWord = (v,l) => v === 'yes' ? b('ينفعلك','Fits you')[l] : v === 'no' ? b('مش بينفعلك','Doesn’t fit you')[l] : b('مش مكتوب على صفحتهم','Not on their page')[l];
-const fitWhy = (s,v,l) => {
-  if (v === 'unknown') return b('صفحتهم مش مكتوب عليها سن ولا صفوف.','Their page states neither an age nor grades.')[l];
-  const n = (s.eligibility && s.eligibility.note) ? s.eligibility.note[l] : '';
-  return n;
+const condBlock = (s,l) => {
+  const c = COND[s.slug] || {};
+  const rows = [];
+  if (c.age) rows.push(`<p class="cond-row"><b>${b('السن','Age')[l]}</b><span>${esc(c.age[l])}</span></p>`);
+  if (c.grade) rows.push(`<p class="cond-row"><b>${b('الصف','Grade')[l]}</b><span>${esc(c.grade[l])}</span></p>`);
+  if (!rows.length) return `<div class="cond-now unknown"><p class="cond-row"><b>${b('مش مكتوب على صفحتهم','Not on their page')[l]}</b></p></div>`;
+  return `<div class="cond-now">${rows.join('')}</div>`;
 };
+// Two rows of plain buttons: an age, a grade, or both. No box, no date field, no count.
+const PICK_AGES = [13,14,15,16,17,18,19];
+const filterBlock = l => `<div class="pickers" data-pickers><div class="picker-row"><span class="picker-label">${b('سنك','Your age')[l]}</span><div class="picker-pills">${PICK_AGES.map(a=>`<button type="button" class="pill" data-age="${a}" aria-pressed="false">${a}</button>`).join('')}</div></div><div class="picker-row"><span class="picker-label">${b('صفك','Your grade')[l]}</span><div class="picker-pills">${grades.map(g=>`<button type="button" class="pill" data-grade="${g.v}" aria-pressed="false">${esc(l==='ar'?g.ar:g.en.split(' (')[0])}</button>`).join('')}</div></div></div>`;
 function searchCard(s,l,extra) {
   const text=[s.name,...s.fields.map(f=>f.text),...s.fields.map(f=>f.label),...s.countries.map(k=>db.countries[k]),status[s.status],types[s.type]||types.program,...s.costs.map(k=>costs[k])].flatMap(x=>[x.ar,x.en]).map(strip).join(' ');
   const el = s.eligibility || {};
   const cond = [el.ageMin?` data-cond-age-min="${esc(el.ageMin)}"`:'', el.ageMax?` data-cond-age-max="${esc(el.ageMax)}"`:'', el.birthFrom?` data-cond-birth-from="${esc(el.birthFrom)}"`:'', el.birthTo?` data-cond-birth-to="${esc(el.birthTo)}"`:'', el.minCompletedGrade?` data-cond-min-grade="${el.minCompletedGrade}"`:'', el.entryGrades&&el.entryGrades.length?` data-cond-entry-grades="${el.entryGrades.join(' ')}"`:'', el.currentGrades&&el.currentGrades.length?` data-cond-current-grades="${el.currentGrades.join(' ')}"`:''].join('');
-  return `<article class="school-card" data-school="${s.slug}" data-status="${s.status}" data-award="${esc(s.award||'unpublished')}" data-country="${s.countries.join(' ')}" data-cost="${s.costs.join(' ')}" data-type="${esc(s.type||'program')}" data-search="${esc(text)}"${cond}><div class="card-meta"><span class="ordinal">${String(s.number).padStart(2,'0')}</span><span class="stamp">${b('متراجع من المصدر','Checked at source')[l]}</span>${statusBadge(s.status,badgeLabel(s,l),status.closed[l],s)}</div><h2>${local(schoolHref('',s.slug),`<bdi>${esc(s.name[l])}</bdi>`)}</h2><p class="country">${rich(field(s,'Country')[l])}<span class="type-chip">${esc(typeLabel(s,l))}</span></p><p class="fit-now ${fitOf(s)}"><b>${esc(fitWord(fitOf(s),l))}</b><span>${esc(fitWhy(s,fitOf(s),l))}</span></p><p class="card-award ${esc(s.award||'unpublished')}"><span class="award-label">${b('المنحة','Award')[l]}</span><b>${awardLabel(s,l)}</b>${s.awardNote?`<span class="award-note">${esc(s.awardNote[l])}</span>`:''}</p><div class="card-deadline"><span class="chip-label">${b('الديدلاين','Deadline')[l]}</span><p>${rich(field(s,'Deadline')[l])}</p>${countdown(s)?`<p class="card-count">${countdown(s)}</p>`:''}</div><div class="card-cost"><span class="chip-label">${b('الفلوس في سطر','Cost at a glance')[l]}</span><p>${rich(field(s,'Cost at a glance')[l])}</p></div>${extra&&extra.cond&&s.eligibility&&s.eligibility.note?`<p class="card-cond"><span class="chip-label">${b('الشرط','Condition')[l]}</span>${esc(s.eligibility.note[l])}</p>`:''}${extra&&extra.source?`<p class="card-source"><span class="chip-label">${b('المصدر الرسمي','Official source')[l]}</span><a dir="ltr" href="${esc(s.url)}">${esc(s.url.replace(/^https?:\/\//,''))}</a></p>`:''}</article>`;
+  return `<article class="school-card" data-school="${s.slug}" data-status="${s.status}" data-award="${esc(s.award||'unpublished')}" data-country="${s.countries.join(' ')}" data-cost="${s.costs.join(' ')}" data-type="${esc(s.type||'program')}" data-search="${esc(text)}"${cond}><div class="card-meta"><span class="ordinal">${String(s.number).padStart(2,'0')}</span><span class="stamp">${b('متراجع من المصدر','Checked at source')[l]}</span>${statusBadge(s.status,badgeLabel(s,l),status.closed[l],s)}</div><h2>${local(schoolHref('',s.slug),`<bdi>${esc(s.name[l])}</bdi>`)}</h2><p class="country">${rich(field(s,'Country')[l])}<span class="type-chip">${esc(typeLabel(s,l))}</span></p>${condBlock(s,l)}<p class="card-award ${esc(s.award||'unpublished')}"><span class="award-label">${b('المنحة','Award')[l]}</span><b>${awardLabel(s,l)}</b>${s.awardNote?`<span class="award-note">${esc(s.awardNote[l])}</span>`:''}</p><div class="card-deadline"><span class="chip-label">${b('الديدلاين','Deadline')[l]}</span><p>${rich(field(s,'Deadline')[l])}</p>${countdown(s)?`<p class="card-count">${countdown(s)}</p>`:''}</div><div class="card-cost"><span class="chip-label">${b('الفلوس في سطر','Cost at a glance')[l]}</span><p>${rich(field(s,'Cost at a glance')[l])}</p></div>${extra&&extra.cond&&s.eligibility&&s.eligibility.note?`<p class="card-cond"><span class="chip-label">${b('السن والصف','Age and grade')[l]}</span>${esc(s.eligibility.note[l])}</p>`:''}${extra&&extra.source?`<p class="card-source"><span class="chip-label">${b('المصدر الرسمي','Official source')[l]}</span><a dir="ltr" href="${esc(s.url)}">${esc(s.url.replace(/^https?:\/\//,''))}</a></p>`:''}</article>`;
 }
-save('opportunities.html','opportunities',sections.opportunities,'',desc.opportunities,l=>`${titleBlock(b('الفرص','Opportunities')[l],b('المدارس والمنح','Schools and scholarships')[l],b('كل فرصة وتحتها سطر واحد: إذا كانت تنفعلك ولا لأ، والسبب من صفحة الجهة نفسها.','Under every opportunity there is one line: whether it fits you, and the reason, from the institution’s own page.')[l])}<section class="school-grid" aria-label="${sections.opportunities[l]}">${schools.map(s=>searchCard(s,l)).join('')}</section>`);
+save('opportunities.html','opportunities',sections.opportunities,'',desc.opportunities,l=>`${titleBlock(b('الفرص','Opportunities')[l],b('المدارس والمنح','Schools and scholarships')[l],b('كل فرصة وتحتها السن والصف اللي بيطلبوهم، زي ما هما مكتوبين على صفحة الجهة.','Under every opportunity: the age and grade its own page asks for, in its own words.')[l])}${filterBlock(l)}<section class="school-grid" aria-label="${sections.opportunities[l]}">${schools.map(s=>searchCard(s,l)).join('')}</section>`);
 fs.mkdirSync(path.join(root,'institutions'),{recursive:true});
 // Institution pages: a top block (status, deadline, countdown) then grouped sections.
 // Every field keeps its own label and wording; only the order and the headings change.

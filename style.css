@@ -99,15 +99,19 @@ html[lang="ar"] .kicker{letter-spacing:0;text-transform:none;font-size:.86rem}
 .src-changed{margin:10px 0 0;font-size:.84rem;color:var(--green-deep);border-inline-start:3px solid var(--line);padding-inline-start:10px}
 .sources-link{margin-block-start:16px;font-size:.9rem;color:var(--muted)}
 @media(max-width:620px){.src dl>div{grid-template-columns:minmax(0,1fr);gap:2px}.src{padding:13px 14px}}
-.fit-now{display:flex;gap:6px 10px;align-items:baseline;flex-wrap:wrap;margin:12px 0 0;padding:9px 12px;border-radius:var(--r);border:1px solid var(--line);background:var(--wash);font-size:.92rem;line-height:1.55}
-.fit-now b{font-weight:700;white-space:nowrap}
-.fit-now span{color:var(--muted);font-size:.88rem}
-.fit-now.yes{background:#eef5ef;border-color:#c9ddcf}
-.fit-now.yes b{color:#1a6b45}
-.fit-now.no{background:#faf1ec;border-color:#e6cfc2}
-.fit-now.no b{color:#a1502b}
-.fit-now.unknown{background:var(--wash);border-color:var(--line)}
-.fit-now.unknown b{color:var(--muted)}
+.cond-now{display:grid;gap:5px;margin:12px 0 0;padding:10px 12px;border-radius:var(--r);border:1px solid var(--line);background:var(--wash)}
+.cond-row{display:flex;gap:8px;align-items:baseline;margin:0;font-size:.9rem;line-height:1.6}
+.cond-row b{flex:none;font-weight:700;color:var(--green)}
+.cond-row span{color:var(--muted)}
+.cond-now.unknown .cond-row b{color:var(--muted)}
+.pickers{display:grid;gap:10px;margin:0 0 20px}
+.picker-row{display:grid;gap:7px}
+.picker-label{font-size:.86rem;font-weight:700;color:var(--green)}
+.picker-pills{display:flex;flex-wrap:wrap;gap:7px}
+.pill{appearance:none;font:inherit;font-size:.9rem;font-weight:600;min-height:44px;min-width:40px;padding:0 6px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);cursor:pointer;line-height:1.2}
+.pill:hover{border-color:var(--green)}
+.pill.on{background:var(--green);border-color:var(--green);color:#fdfbf5}
+.pill:focus-visible{outline:2px solid var(--green);outline-offset:2px}
 .unstated-toggle{background:none;border:0;padding:0;margin:0;font:inherit;color:var(--green);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .inside-line{margin:6px 0 0;font-size:.9rem;font-weight:400;color:var(--muted);letter-spacing:.01em;text-wrap:balance}
 .inside-line .inside-link{color:var(--green);text-underline-offset:3px}

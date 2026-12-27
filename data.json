@@ -1911,7 +1911,10 @@
    "url": "https://www.blair.edu/admission/application-process",
    "status": "open",
    "eligibility": {
-    "entryGrades": [],
+    "entryGrades": [
+     9,
+     10
+    ],
     "basis": "entry",
     "source": "https://www.blair.edu/admission/application-process/faqs-about-blair-admission",
     "note": {

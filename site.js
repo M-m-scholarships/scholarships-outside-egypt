@@ -79,212 +79,55 @@
       if (event.key !== 'Escape') return;
       for (const m of menus) if (menuOpen(m)) { setMenu(m, false); m.toggle.focus(); }
     });
-    const filters = ['q','status','country','cost','award','type','grade','birth'];
     const clean = x => x.normalize('NFKD').toLowerCase().replace(/\p{M}|\u0640/gu,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/[’‘]/g,"'").trim();
     for (const card of document.querySelectorAll('[data-school]')) card.searchText = clean(card.dataset.search);
-    const counts = [...document.querySelectorAll('[data-countdown]')];
-    const badges = [...document.querySelectorAll('[data-status-badge]')];
-    const paintDeadlines = () => {
-      for (const el of counts) {
-        if (!el.dataset.date) continue;
-        const lang = el.closest('[data-language]').lang === 'en' ? 'en' : 'ar';
-        const state = deadlineState(el.dataset.date, el.dataset.ends);
-        // A passed deadline already reads closed in its badge, so the countdown line goes
-        // quiet rather than repeating the state in the same row.
-        const wrap = el.closest('.card-count, .deadline-count');
-        el.hidden = state.passed;
-        if (wrap) wrap.hidden = state.passed;
-        el.textContent = state.passed ? '' : countText(state, lang);
-        el.classList.toggle('passed', state.passed);
-        const soon = !state.passed && state.days <= 7;
-        el.classList.toggle('soon', soon);
-        const block = el.closest('.card-deadline, .detail-deadline');
-        if (block) block.classList.toggle('soon', soon);
-        const row = el.closest('li');
-        if (row) row.classList.toggle('past', state.passed);
-      }
-      for (const el of badges) {
-        // A badge and a countdown in the same block are one deadline. The badge reads the
-        // countdown's own date, so the two can never show different states.
-        const scope = el.closest('.detail-head') || el.closest('.school-card') || el.closest('.date-state') || el.closest('.date-detail') || el.parentElement;
-        const ref = scope ? scope.querySelector('[data-countdown]') : null;
-        const date = (ref && ref.dataset.date) || el.dataset.date;
-        const ends = ref ? ref.dataset.ends : el.dataset.ends;
-        if (!date) continue;
-        const state = deadlineState(date, ends);
-        const autoClosed = el.dataset.status === 'open' && state.passed;
-        const effective = autoClosed ? 'closed' : el.dataset.status;
-        el.textContent = autoClosed ? el.dataset.closedLabel : el.dataset.label;
-        el.classList.toggle('closed', effective === 'closed');
-        el.classList.toggle('open', effective === 'open');
-        el.classList.toggle('ineligible', effective === 'ineligible');
-        const card = el.closest('[data-school]');
-        if (card) card.dataset.status = effective;
-        const page = el.closest('.detail');
-        const prep = page && page.querySelector('[data-prepare-auto]');
-        if (prep) prep.hidden = effective !== 'closed';
-      }
-    };
-    // The "start with these" list follows the calendar: a card whose entry has closed
-    // drops out, and the remaining ones renumber themselves.
-    for (const item of document.querySelectorAll('.start-grid li[data-until]')) {
-      const state = deadlineState(item.dataset.until, item.dataset.ends);
-      if (state.passed) item.hidden = true;
-    }
-    // What an entry's own published condition says about this reader.
-    // 'no' means a recorded condition rules them out; 'unknown' means the entry has no
-    // recorded condition, or the reader hasn't given the detail needed to check it.
-    const fitState = (card, grade, birth) => {
+    // Two rows of plain buttons narrow the list: an age, a grade, or both. Tapping the
+    // same button again clears it. A card whose own page publishes nothing for the row
+    // that was tapped stays in the list: its silence is not a no. A card that publishes
+    // a window and falls outside it is hidden outright.
+    let pickedAge = 0, pickedGrade = 0;
+    const ageFits = (card, age) => {
       const bf = card.dataset.condBirthFrom, bt = card.dataset.condBirthTo;
       const aMin = Number(card.dataset.condAgeMin) || 0, aMax = Number(card.dataset.condAgeMax) || 0;
-      const minG = Number(card.dataset.condMinGrade) || 0;
-      const entryGrades = (card.dataset.condEntryGrades || '').split(' ').filter(Boolean).map(Number);
-      let fail = false, missing = false;
-      // An age or a grade the entry's own page does not publish is not a guess we make:
-      // give that detail and the entry drops out instead of standing in for an answer.
-      const ageBasis = Boolean(bf || bt || aMin || aMax);
-      const gradeBasis = Boolean(minG || entryGrades.length || (card.dataset.condCurrentGrades || '').trim());
-      // A birth date on its own never pulls in an entry that publishes no age.
-      // Give a grade as well and the entry is judged on the condition it does publish.
-      if (birth && !ageBasis && !grade) return {state: 'noage', missing: false, recorded: false};
-      if (grade && !gradeBasis) return {state: 'nograde', missing: false, recorded: false};
       if (bf || bt) {
-        if (!birth) missing = true;
-        else {
-          if (bf && birth < new Date(`${bf}T00:00:00`)) fail = true;
-          if (bt && birth > new Date(`${bt}T00:00:00`)) fail = true;
-        }
+        // Someone this age today was born between age+1 years ago and age years ago.
+        const now = new Date();
+        const oldest = new Date(now); oldest.setFullYear(now.getFullYear() - age - 1);
+        const youngest = new Date(now); youngest.setFullYear(now.getFullYear() - age);
+        const lo = bf ? new Date(`${bf}T00:00:00`) : new Date(1900, 0, 1);
+        const hi = bt ? new Date(`${bt}T00:00:00`) : new Date(2999, 11, 31);
+        return lo <= youngest && hi >= oldest;
       }
-      if (aMin || aMax) {
-        if (!birth) missing = true;
-        else {
-          const now = new Date();
-          let age = now.getFullYear() - birth.getFullYear();
-          const md = now.getMonth() - birth.getMonth();
-          if (md < 0 || (md === 0 && now.getDate() < birth.getDate())) age--;
-          if (aMin && age < aMin) fail = true;
-          if (aMax && age > aMax) fail = true;
-        }
-      }
-      if (minG) {
-        if (!grade) missing = true;
-        else if (grade - 1 < minG) fail = true;
-      }
-      if (entryGrades.length) {
-        if (!grade) missing = true;
-        else if (!entryGrades.includes(grade + 1)) fail = true;
-      }
-      const currentGrades = (card.dataset.condCurrentGrades || '').split(' ').filter(Boolean).map(Number);
-      if (currentGrades.length) {
-        if (!grade) missing = true;
-        else if (!currentGrades.includes(grade)) fail = true;
-      }
-      const recorded = Boolean(bf || bt || minG || entryGrades.length || currentGrades.length);
-      return {state: fail ? 'no' : (missing || !recorded) ? 'unknown' : 'yes', missing, recorded};
+      if (aMin || aMax) return (!aMin || age >= aMin) && (!aMax || age <= aMax);
+      return true;
     };
-    const fitLabels = lang => lang === 'ar'
-      ? {yes:'ينفعلك', add:'كمّل بياناتك', none:'الجهة مش ناشرة شرط الصف'}
-      : {yes:'Fits you', add:'Add your details', none:'No grade condition published'};
-    const updateIndex = () => {
-      const params = state();
-      for (const view of views) {
-        const form = view.querySelector('[data-filters]');
-        if (!form) continue;
-        for (const key of filters) form.elements[key].value = params.get(key) || '';
-        const {q,status,country,cost,award,type,grade,birth} = form.elements;
-        const tokens = clean(q.value).split(/\s+/).filter(Boolean);
-        const gradeValue = Number(grade.value) || 0;
-        const birthDate = birth.value ? new Date(`${birth.value}T00:00:00`) : null;
-        const fitOn = Boolean(gradeValue || birthDate);
-        const gridEl = view.querySelector('.school-grid');
-        // Entries whose own page publishes no age or no grade are never counted as
-        // matches; they can still be revealed, labelled, on request.
-        const showUnstated = Boolean(gridEl && gridEl.dataset.unstated === '1');
-        const labels = fitLabels(view.lang === 'ar' ? 'ar' : 'en');
-        let n = 0, fits = 0, unclear = 0, ruled = 0, unstated = 0, unstatedTotal = 0;
-        for (const card of view.querySelectorAll('[data-school]')) {
-          const fit = fitState(card, gradeValue, birthDate);
-          card.dataset.fit = fit.state;
-          const tag = card.querySelector('[data-fit-tag]');
-          if (tag) {
-            tag.hidden = !fitOn;
-            tag.textContent = fitOn ? (fit.state === 'yes' ? labels.yes : fit.missing ? labels.add : labels.none) : '';
-            tag.classList.toggle('yes', fit.state === 'yes');
-          }
-          const fitOut = fit.state === 'no' || fit.state === 'noage' || fit.state === 'nograde';
-          const show = tokens.every(token => card.searchText.includes(token)) && (!status.value || card.dataset.status === status.value) && (!country.value || card.dataset.country.split(' ').includes(country.value)) && (!cost.value || card.dataset.cost.split(' ').includes(cost.value)) && (!award.value || card.dataset.award === award.value) && (!type.value || card.dataset.type === type.value) && (!fitOn || !fitOut || (showUnstated && (fit.state === 'noage' || fit.state === 'nograde')));
-          card.hidden = !show;
-          if (show) { n++; if (fitOn) { if (fit.state === 'yes') fits++; else unclear++; } }
-          else if (fitOn && fit.state === 'no') ruled++;
-          else if (fitOn && (fit.state === 'noage' || fit.state === 'nograde')) unstated++;
-          if (fitOn && (fit.state === 'noage' || fit.state === 'nograde')) unstatedTotal++;
-        }
-        const results = view.querySelector('[data-results]');
-        results.dataset.count = n;
-        results.textContent = view.lang === 'ar' ? `${n} من ${results.dataset.total} فرصة` : `${n} of ${results.dataset.total} opportunities`;
-        const summary = view.querySelector('[data-fit-summary]');
-        if (summary) {
-          summary.hidden = !fitOn;
-          summary.textContent = '';
-          if (fitOn) {
-            const ar = view.lang === 'ar';
-            summary.append(document.createTextNode(ar
-              ? `${fits} ينفعلك · ${unclear} محتاجة تأكيد · ${ruled} شرطها مش بينطبق عليك`
-              : `${fits} fit you · ${unclear} need checking · ${ruled} ruled out by a published condition`));
-            if (unstatedTotal) {
-              const btn = document.createElement('button');
-              btn.type = 'button';
-              btn.className = 'unstated-toggle';
-              btn.dataset.showUnstated = '1';
-              btn.textContent = ar
-                ? (showUnstated ? ` · اخفي الـ${unstatedTotal} اللي مش ناشرة الشرط` : ` · ${unstatedTotal} صفحتها مش ناشرة الشرط اللي دورت بيه — شوفهم`)
-                : (showUnstated ? ` · hide the ${unstatedTotal} with no published condition` : ` · ${unstatedTotal} don't publish the condition you searched by — show them`);
-              summary.append(btn);
-            }
-          }
-        }
-        if (summary) {
-          summary.onclick = event => {
-            const btn = event.target.closest('[data-show-unstated]');
-            if (!btn || !gridEl) return;
-            gridEl.dataset.unstated = gridEl.dataset.unstated === '1' ? '0' : '1';
-            updateIndex();
-          };
-        }
-        const grid = view.querySelector('.school-grid');
-        if (grid && fitOn) {
-          const fitRank = c => c.dataset.fit === 'yes' ? 0 : (c.dataset.fit === 'no' || c.dataset.fit === 'noage' || c.dataset.fit === 'nograde') ? 2 : 1;
-          const stateRank = c => c.dataset.status === 'open' ? 0 : c.dataset.status === 'ineligible' ? 1 : 2;
-          const rank = c => fitRank(c) * 10 + stateRank(c);
-          const ordered = [...grid.querySelectorAll('[data-school]')].sort((a,b)=>rank(a)-rank(b));
-          for (const c of ordered) grid.appendChild(c);
-        }
-        const empty = view.querySelector('[data-empty]');
-        empty.hidden = n > 0;
-        empty.textContent = fitOn ? empty.dataset.emptyFit : empty.dataset.emptyBase;
+    const gradeFits = (card, g) => {
+      const entry = (card.dataset.condEntryGrades || '').split(' ').filter(Boolean).map(Number);
+      const current = (card.dataset.condCurrentGrades || '').split(' ').filter(Boolean).map(Number);
+      const minG = Number(card.dataset.condMinGrade) || 0;
+      if (entry.length) return entry.includes(g + 1);
+      if (current.length) return current.includes(g);
+      if (minG) return g >= minG;
+      return true;
+    };
+    const applyPicks = () => {
+      for (const btn of document.querySelectorAll('[data-age],[data-grade]')) {
+        const on = btn.dataset.age ? Number(btn.dataset.age) === pickedAge : Number(btn.dataset.grade) === pickedGrade;
+        btn.classList.toggle('on', on);
+        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      }
+      for (const card of document.querySelectorAll('[data-school]')) {
+        card.hidden = Boolean((pickedAge && !ageFits(card, pickedAge)) || (pickedGrade && !gradeFits(card, pickedGrade)));
       }
     };
-    function setFilters(form) {
-      const params = state();
-      for (const key of filters) {
-        const value = form.elements[key].value;
-        if (value.trim()) params.set(key,value); else params.delete(key);
-      }
-      writeState(params);
-      updateIndex();
-    }
-    for (const form of document.querySelectorAll('[data-filters]')) {
-      form.elements.q.addEventListener('input',() => setFilters(form));
-      form.addEventListener('change',() => setFilters(form));
-      form.addEventListener('submit', e => { e.preventDefault(); setFilters(form); });
-      form.addEventListener('reset', e => {
-        e.preventDefault();
-        const params = state();
-        for (const key of filters) params.delete(key);
-        writeState(params);
-        updateIndex();
-      });
-    }
+    document.addEventListener('click', event => {
+      const btn = event.target.closest('[data-age],[data-grade]');
+      if (!btn) return;
+      if (btn.dataset.age) { const v = Number(btn.dataset.age); pickedAge = pickedAge === v ? 0 : v; }
+      else { const v = Number(btn.dataset.grade); pickedGrade = pickedGrade === v ? 0 : v; }
+      applyPicks();
+    });
+    applyPicks();
     function updateLanguage(lang) {
       setDocument(lang);
       document.title = views.find(view => view.lang === lang).dataset.title;
@@ -310,9 +153,9 @@
       writeState(params);
       closeMenus();
       updateLanguage(lang);
-      updateIndex();
+      applyPicks();
     });
-    const sync = () => { closeMenus(); updateLanguage(chosen()); updateIndex(); };
+    const sync = () => { closeMenus(); updateLanguage(chosen()); applyPicks(); };
     window.addEventListener('popstate',sync);
     if (disk) {
       window.addEventListener('hashchange',sync);
