@@ -197,7 +197,7 @@ const COND = {
   'african-leadership-academy': {age:{ar:'من مواليد 1 سبتمبر 2007 أو بعده',en:'Born on or after 1 September 2007'},grade:{ar:'مفيش شرط صف، السن هو العامل الوحيد',en:'No grade condition; age is the only factor'}},
   'kingswood': {grade:{ar:'الدخول على الصف 8 أو الصف 10 (تانية إعدادي أو أولى ثانوي)',en:'Entry to Grade 8 or Grade 10 (Prep 2 or Secondary 1)'}},
   'uwc-egypt': {age:{ar:'من مواليد 1 يناير 2009 لحد 31 ديسمبر 2011',en:'Born between 1 January 2009 and 31 December 2011'},grade:{ar:'بعد إتمام تالتة إعدادي',en:'After completing Prep 3 (Grade 9)'}},
-  'think-global-school': {grade:{ar:'بعد إتمام أولى ثانوي، والدخول على تانية ثانوي',en:'After completing Secondary 1 (Grade 10); entry is Secondary 2 (Grade 11)'}},
+  'think-global-school': {age:{ar:'18 سنة أو أقل طول فترة الدراسة، ومش مؤهل لو هيتم الـ19 قبل التخرج',en:'18 or younger while attending; not eligible if you turn 19 before graduation'},grade:{ar:'بعد إتمام أولى ثانوي، والدخول على تانية ثانوي',en:'After completing Secondary 1 (Grade 10); entry is Secondary 2 (Grade 11)'}},
   'madeira': {grade:{ar:'الدخول على الصفوف من 9 لحد 11 (تالتة إعدادي لحد تانية ثانوي)، ومفيش قبول للصف 12',en:'Entry to grades 9 to 11 (Prep 3 to Secondary 2); no Grade 12 admission'}},
   'cate': {grade:{ar:'الدخول على الصفوف من 9 لحد 11 (تالتة إعدادي لحد تانية ثانوي)',en:'Entry to grades 9 to 11 (Prep 3 to Secondary 2)'}},
   'flex-global': {age:{ar:'من مواليد 15 أغسطس 2010 لحد 15 أغسطس 2012',en:'Born between 15 August 2010 and 15 August 2012'},grade:{ar:'للطلبة في الصفوف 9 أو 10 أو 11 (تالتة إعدادي أو أولى ثانوي أو تانية ثانوي)',en:'For students in grades 9, 10 or 11 (Prep 3 to Secondary 2)'}},

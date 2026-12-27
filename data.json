@@ -4385,12 +4385,13 @@
    "status": "closed",
    "eligibility": {
     "minCompletedGrade": 10,
-    "source": "https://thinkglobalschool.org/admissions/",
+    "source": "https://thinkglobalschool.org/admissions/who-should-apply/",
     "note": {
-     "ar": "بيطلبوا إن المتقدم يكون خلّص الصف العاشر على الأقل.",
-     "en": "They ask that the applicant has completed at least grade 10."
+     "ar": "بيطلبوا إن المتقدم يكون خلّص الصف العاشر على الأقل، وإنه يكون 18 سنة أو أقل طول فترة الدراسة؛ واللي هيتم الـ19 قبل التخرج مش مؤهل.",
+     "en": "They ask that the applicant has completed at least grade 10 and is 18 or younger while attending; anyone who turns 19 before their expected graduation does not qualify."
     },
-    "basis": "entry"
+    "basis": "entry",
+    "ageMax": 18
    },
    "money": {
     "ar": "منحة على حسب الحاجة، والمدرسة بتلتزم بعد القبول بتغطية 100% من الحاجة، بس بتقول إنها بتقدر تمول \"very few\" من الأسر اللي تقدر تدفع من صفر لـ5,000 دولار، والطيران مش مغطى. المصاريف الكاملة 94,050 دولار في السنة.",
