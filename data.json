@@ -1599,7 +1599,12 @@
    },
    "url": "https://www.sps.edu/admissions/applying",
    "status": "open",
-   "eligibility": {},
+   "eligibility": {
+    "note": {
+     "ar": "صفحتهم مش مكتوب عليها سن ولا صفوف في الصفحة اللي اتقرت.",
+     "en": "Their page states neither an age nor grades."
+    }
+   },
    "money": {
     "ar": "مساعدات الدوليين محدودة وأغلبها للأمريكان، والدولي عادة متوقع منه يساهم. رسوم التقديم مش منشورة، والإعفاء بالإيميل.",
     "en": "Aid for international students is limited and mostly goes to domestic applicants, and international students are usually expected to contribute. The application fee isn't published; email for a waiver."
@@ -3685,7 +3690,12 @@
    },
    "url": "https://www.andover.edu/admission/apply",
    "status": "open",
-   "eligibility": {},
+   "eligibility": {
+    "note": {
+     "ar": "صفحتهم مش مكتوب عليها سن ولا صفوف في الصفحة اللي اتقرت.",
+     "en": "Their page states neither an age nor grades."
+    }
+   },
    "money": {
     "ar": "منحة على حسب الحاجة بتغطي 100% منها، والقبول need-blind، ومفيش منح merit. رسوم التقديم 125 دولار للدوليين، ومفيش إعفاء منشور.",
     "en": "Need-based aid meeting 100% of need, need-blind admission, no merit scholarships. The application fee is $125 for international applicants, with no published waiver."
@@ -3854,8 +3864,8 @@
     "birthFrom": "2007-09-01",
     "source": "https://www.africanleadershipacademy.org/apply/",
     "note": {
-     "ar": "المولودون في 1 سبتمبر 2007 أو بعده. وصفحتهم بتقول إن السن هو العامل الوحيد اللي ممكن يستبعد حد: «no single factor, except age, will be used to exclude any candidate». مفيش شرط صف منشور.",
-     "en": "Born on or after 1 September 2007. Their page says age is the only factor that can exclude a candidate: “no single factor, except age, will be used to exclude any candidate”. No grade condition is published."
+     "ar": "المولودون في 1 سبتمبر 2007 أو بعده. وصفحتهم بتقول إن السن هو العامل الوحيد اللي ممكن يستبعد حد.",
+     "en": "Born on or after 1 September 2007; their page says age is the only factor that can exclude a candidate."
     },
     "basis": "entry"
    },
@@ -4190,8 +4200,8 @@
     "minCompletedGrade": 9,
     "source": "https://eg.uwc.org/how-to-apply/",
     "note": {
-     "ar": "شرط السن والصف منشور على صفحة التقديم عندهم.",
-     "en": "The age and grade condition is published on their application page."
+     "ar": "المولودون من 1 يناير 2009 لحد 31 ديسمبر 2011، وبعد إتمام تالتة إعدادي.",
+     "en": "Born between 1 January 2009 and 31 December 2011, after completing the third preparatory year."
     },
     "basis": "entry"
    },
