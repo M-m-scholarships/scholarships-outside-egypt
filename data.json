@@ -9021,6 +9021,10 @@
    "who": {
     "ar": "المدرسة مسؤولة عن الشهادة والختم والتوصيات (شؤون الطلبة والشؤون التعليمية)، والإدارة التعليمية التابعة هي جهة التصعيد لو الرفض استمر. والمديرة مسؤولة عن الختم: رأيها الشخصي مش قرار إداري.",
     "en": "The school is responsible for the certificate, the stamp and the recommendations (student affairs and academic affairs), and the district education administration is where a continuing refusal is escalated. The principal is responsible for the stamp; a personal opinion is not an administrative decision."
+   },
+   "teaser": {
+    "ar": "مدرسة الطالبة رفضت تدّيها شهادة تالتة إعدادي، والمدرسين رفضوا يدّوا إيميلاتهم للتوصيات.",
+    "en": "The student’s school refused to issue her third-preparatory certificate, and the teachers refused to give their emails for recommendations."
    }
   }
  ]
