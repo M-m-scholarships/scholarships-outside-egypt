@@ -112,7 +112,8 @@ function render(id,title,base,desc,content,relPath) {
   const current=id==='institution'?'opportunities':id;
   const pageTitle = id==='index' ? `${NAME.ar} | ${DESCRIPTOR.ar}` : `${title.ar} | ${NAME.ar}`;
   const viewTitle = l => id==='index' ? `${NAME[l]} | ${DESCRIPTOR[l]}` : `${title[l]} | ${NAME[l]}`;
-  const absolute=`${SITE}${relPath}`;
+  // The homepage is one page reachable at both / and /index.html; the canonical is the root.
+  const absolute= id==='index' ? SITE : `${SITE}${relPath}`;
   const views=['ar','en'].map(l=>{
     const nav=Object.entries(sections).map(([k,v])=>`<li><a data-local href="${route(base,k)}"${k===current?' aria-current="page"':''}>${esc(v[l])}</a></li>`).join('');
     return `<div class="lang-view" data-language="${l}" lang="${l}" dir="${l==='ar'?'rtl':'ltr'}" data-title="${esc(viewTitle(l))}">
@@ -368,10 +369,10 @@ save('start.html','start',sections.start,'',desc.start,l=>`${titleBlock(db.start
 
 // Sitemap and robots. Both use absolute URLs; nothing is blocked.
 const built = new Date().toISOString().slice(0,10);
-const pages = [['index.html','1.0','weekly'],['start.html','0.9','monthly'],['opportunities.html','0.9','weekly'],['calendar.html','0.9','weekly'],['guides.html','0.7','monthly'],['about.html','0.5','monthly'],...schools.map(s=>[`institutions/${s.slug}.html`,'0.6','monthly'])];
+const pages = [['index.html','1.0','weekly'],['start.html','0.9','monthly'],['opportunities.html','0.9','weekly'],['calendar.html','0.9','weekly'],['guides.html','0.7','monthly'],['sources.html','0.6','monthly'],['about.html','0.5','monthly'],...schools.map(s=>[`institutions/${s.slug}.html`,'0.6','monthly'])];
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${pages.map(([file,priority,changefreq])=>`  <url><loc>${SITE}${file}</loc><lastmod>${built}</lastmod><changefreq>${changefreq}</changefreq><priority>${priority}</priority></url>`).join('\n')}
+${pages.map(([file,priority,changefreq])=>`  <url><loc>${file==='index.html'?SITE:SITE+file}</loc><lastmod>${built}</lastmod><changefreq>${changefreq}</changefreq><priority>${priority}</priority></url>`).join('\n')}
 </urlset>
 `;
 fs.writeFileSync(path.join(root,'sitemap.xml'),sitemap);
