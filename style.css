@@ -49,7 +49,7 @@ html[lang="ar"] .menu-toggle{font-family:var(--arabic);font-size:.92rem}
 .menu-panel a:hover{background:var(--wash);color:var(--green)}
 .menu-panel a[aria-current="page"]{color:var(--green);font-weight:700;background:var(--wash)}
 .menu-panel a[aria-current="page"]::after{content:"";margin-inline-start:auto;inline-size:6px;block-size:6px;border-radius:50%;background:var(--green);flex:0 0 auto}
-main{min-height:68vh;padding-block:42px 62px}
+main{padding-block:42px 62px}
 h1,h2,h3,p,ul,ol,dl,dd{margin-block:0}
 dd{margin-inline:0}
 h1,h2,h3{font-family:var(--display);line-height:1.26;text-wrap:balance;font-weight:700}
