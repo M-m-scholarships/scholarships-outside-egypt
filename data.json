@@ -31,20 +31,20 @@
  "guide": [
   {
    "heading": {
-    "ar": "1. درجة الإنجليزي",
-    "en": "1. Your English score"
+    "ar": "1. درجة اختبار اللغة الإنجليزية",
+    "en": "1. Your English test score"
    },
    "decision": {
-    "ar": "الرقم اللي بيتكرر هو 100 TOEFL أو 130 Duolingo، فلو هتحضروا لحاجة حضّروا للرقم ده.",
+    "ar": "الرقم اللي بيتكرر هو 100 TOEFL أو 130 Duolingo، فلو هتحضر لحاجة حضّر للرقم ده.",
     "en": "The number that keeps coming up is 100 TOEFL or 130 Duolingo, so if you are preparing for a test, aim there."
    },
    "detail": {
     "ar": [
-     "درجة الإنجليزي هي الحاجة الوحيدة اللي الطالب يقدر يغيّرها قبل الديدلاين.",
+     "درجة الإنجليزي مش الحاجة الوحيدة اللي في إيدك قبل الديدلاين. المقالات وتحضير الإنترفيو وتجميع الورق والتوصيات كلهم في إيدك برضه، والدرجة واحدة منهم مش الوحيدة.",
      "Exeter وLawrenceville وStorm King مش بيطلبوا اختبار إنجليزي، فلو الإنجليزي نقطة الضعف دلوقتي، في مدارس في القائمة بتقبل من غير الرقم ده."
     ],
     "en": [
-     "Your English score is the one thing you can change before the deadline.",
+     "The English score is not the only thing in your hands before the deadline. The essays, interview preparation, documents and recommendations are yours to work on too; the score is one of them, not the only one.",
      "Exeter, Lawrenceville and Storm King do not require an English test, so if English is your weak spot right now, some schools here let you apply without that score."
     ]
    },
@@ -97,11 +97,11 @@
   },
   {
    "heading": {
-    "ar": "2. علاقتك بالمدرسين",
-    "en": "2. Your relationship with your teachers"
+    "ar": "2. العلاقة بالمدرسين",
+    "en": "2. Your relationship with teachers"
    },
    "decision": {
-    "ar": "اسألوا كل مدرس السؤال المباشر: \"ممكن تبعتوها من الإيميل بتاعكم؟\" قبل ما تطلبوا منه يكتب حاجة أصلاً.",
+    "ar": "اسأل كل مدرس السؤال المباشر: \"ممكن تبعتها من الإيميل بتاعك؟\" قبل ما تطلب منه يكتب حاجة أصلاً.",
     "en": "Ask each teacher straight up: \"Can you send it from your own email?\" before you ask them to write anything."
    },
    "detail": {
@@ -153,8 +153,8 @@
   },
   {
    "heading": {
-    "ar": "3. التقديم على أكتر من مدرسة، من بروفايل واحد",
-    "en": "3. Apply to more than one school from one profile"
+    "ar": "3. التقديم على أكثر من مدرسة من ملف واحد",
+    "en": "3. Applying to more than one school from one profile"
    },
    "decision": {
     "ar": "مش 30 أبليكيشن من الصفر، ده بروفايل واحد وشغل متكرر.",
@@ -173,11 +173,11 @@
   },
   {
    "heading": {
-    "ar": "4. ديدلاين المساعدات مش دايماً نفس ديدلاين الأبليكيشن",
-    "en": "4. The aid deadline is not always the application deadline"
+    "ar": "4. موعد المساعدات المالية لا يتطابق دائمًا مع موعد التقديم",
+    "en": "4. The financial aid deadline is not always the application deadline"
    },
    "decision": {
-    "ar": "حطّوا تنبيهين لكل مدرسة، مش تنبيه واحد.",
+    "ar": "حطّ تنبيهين لكل مدرسة، مش تنبيه واحد.",
     "en": "Set two reminders for each school, not one."
    },
    "detail": {
@@ -247,8 +247,8 @@
   },
   {
    "heading": {
-    "ar": "5. المدارس اللي سياسة المساعدات للدوليين فيها مكتوبة ومعلنة",
-    "en": "5. Pick schools that spell out their aid policy for international students"
+    "ar": "5. المدارس التي تنشر سياسة المساعدات للطلبة الدوليين",
+    "en": "5. Schools that publish their aid policy for international students"
    },
    "decision": {
     "ar": "الفرق بين مدرسة بتقول كلام واضح ومدرسة ساكتة، والسكوت مش وعد.",
@@ -381,12 +381,12 @@
   },
   {
    "heading": {
-    "ar": "6. الرسوم نفسها بتتحكم في عدد المحاولات",
-    "en": "6. Fees decide how many tries you get"
+    "ar": "6. الرسوم تحدد عدد المحاولات",
+    "en": "6. Fees decide how many attempts you get"
    },
    "decision": {
-    "ar": "اطلبوا الإعفاء قبل الدفع، مش بعده.",
-    "en": "Ask for the waiver before you pay, not after."
+    "ar": "اطلب الإعفاء (fee waiver) قبل الدفع، مش بعده.",
+    "en": "Ask for the fee waiver before you pay, not after."
    },
    "detail": {
     "ar": [],
@@ -511,8 +511,8 @@
   },
   {
    "heading": {
-    "ar": "7. الحاجة اللي مش في إيدك، لازم تتقال بصراحة",
-    "en": "7. Be honest with yourself about what you cannot control"
+    "ar": "7. ما لا تملكه يجب أن يُقال بصراحة",
+    "en": "7. What is out of your hands has to be said plainly"
    },
    "decision": {
     "ar": "أي رقم زي ده هتلاقيه على موقع تاني، ومش مصدره المدرسة.",
@@ -531,7 +531,7 @@
   }
  ],
  "calendarIntro": {
-  "ar": "مرتب بالتاريخ من الأقدم. \"مفتوح\" معناه الدورة شغالة، و\"مقفول\" معناه الديدلاين عدّى، و\"بشرط\" معناه إن الجهة نشرت شرط مش أي حد بيحققه، والشرط نفسه مكتوب في الفرصة عشان تقرروا بنفسكم.",
+  "ar": "مرتب بالتاريخ من الأقدم. \"مفتوح\" معناه الدورة شغالة، و\"مقفول\" معناه الديدلاين عدّى، و\"بشرط\" معناه إن الجهة نشرت شرط مش أي حد بيحققه، والشرط نفسه مكتوب في الفرصة عشان تقرر بنفسك.",
   "en": "In date order, earliest first. \"Open\" means the cycle is running, \"closed\" means the deadline has passed, and \"conditional\" means the institution published a requirement that not everyone meets; each entry states that requirement so you can judge for yourself."
  },
  "sourceNote": {
@@ -765,9 +765,13 @@
      "en": "31 December 2026, the deadline for every region not named in their list, Egypt among them."
     },
     "decision": {
-     "ar": "الإنترفيوهات بين يناير ومارس، والقرارات بتتبعت من مارس، والميعاد بالظبط بيعتمد على البلد اللي بتقدموا منه.",
+     "ar": "الإنترفيوهات بين يناير ومارس، والقرارات بتتبعت من مارس، والميعاد بالظبط بيعتمد على البلد اللي بتقدّم منه.",
      "en": "Interviews run from January to March, decisions go out from March, and the exact date depends on where you apply from."
     }
+   },
+   "coverage": {
+    "ar": "منحة كاملة. الطيران بيتغطى كلي أو جزئي بمساعدة على حسب الحاجة بعد القبول. مش مغطى: تكاليف الفيزا.",
+    "en": "Full scholarship. Flights are covered fully or partly by need-based travel help after you are accepted. Not covered: visa costs."
    }
   },
   {
@@ -941,6 +945,14 @@
      "en": "10 January 2027."
     },
     "decision": null
+   },
+   "coverage": {
+    "ar": "منحة كاملة بتغطي الدراسة والسكن وبعض الوجبات والطيران الاقتصادي والتأمين الطبي والرحلات والمساعدة في الفيزا. مش مغطى: التطعيمات والكشف قبل السفر والشنط الزيادة والضرايب ومصروفك.",
+    "en": "Full award: tuition, housing, some meals, economy flights, medical insurance, trips and visa support. Not covered: vaccines, pre-travel doctor visits, excess baggage, local taxes and your own spending money."
+   },
+   "who": {
+    "ar": "مصر في قائمة الجنسيات المؤهلة.",
+    "en": "Egypt is on the list of eligible nationalities."
    }
   },
   {
@@ -1101,6 +1113,10 @@
      "ar": "10 مارس 2027، وخطاب المساعدات بييجي مع قرار القبول.",
      "en": "10 March 2027, with the aid award letter alongside the admission decision."
     }
+   },
+   "coverage": {
+    "ar": "مساعدات على حسب الحاجة لحد 100% من الحاجة، والسكن والأكل داخلين. الطيران والتأمين مش منشور على صفحتهم.",
+    "en": "Need-based aid up to 100% of demonstrated need, including room and board. Flights and insurance are not stated on their page."
    }
   },
   {
@@ -1261,6 +1277,10 @@
      "ar": "10 مارس 2027، وقرار المساعدات نفس اليوم.",
      "en": "10 March 2027, with the aid decision the same day."
     }
+   },
+   "coverage": {
+    "ar": "مساعدات لحد 100% من المصاريف الدراسية للدوليين اللي بيتقبلوا. الطيران والتأمين مش منشور على صفحتهم.",
+    "en": "Aid up to 100% of tuition for admitted international students. Flights and insurance are not stated on their page."
    }
   },
   {
@@ -1424,6 +1444,10 @@
      "ar": "10 مارس 2027.",
      "en": "10 March 2027."
     }
+   },
+   "coverage": {
+    "ar": "مساعدات على حسب الحاجة. مش منشور على صفحتهم إيه اللي برّه المصاريف.",
+    "en": "Need-based aid. What lies outside those costs is not stated on their page."
    }
   },
   {
@@ -1587,6 +1611,10 @@
      "ar": "10 مارس 2027.",
      "en": "10 March 2027."
     }
+   },
+   "coverage": {
+    "ar": "صفحتهم مش ناشرة إيه اللي بتغطيه المنحة.",
+    "en": "Their page does not publish what an award covers."
    }
   },
   {
@@ -1740,6 +1768,10 @@
      "ar": "10 مارس، والقرار بينشر أونلاين.",
      "en": "10 March, posted online."
     }
+   },
+   "coverage": {
+    "ar": "مساعدات للدوليين محدودة، والدولي عادة بيتطلب منه يساهم بحاجة. مش منشور إيه اللي بتغطيه.",
+    "en": "Aid for international students is limited, and international students are usually asked to contribute. What it covers is not stated."
    }
   },
   {
@@ -1898,6 +1930,10 @@
      "ar": "10 مارس.",
      "en": "10 March."
     }
+   },
+   "coverage": {
+    "ar": "مساعدات لدوليين محدودين، وفي الغالب لحد 50% من المصاريف الدراسية.",
+    "en": "Aid for a limited number of international students, in nearly all cases up to 50% of tuition."
    }
   },
   {
@@ -2053,6 +2089,10 @@
      "en": "15 January 2027."
     },
     "decision": null
+   },
+   "coverage": {
+    "ar": "مساعدات على حسب الحاجة بتغطي 100% من الحاجة، منح مش قروض. مش منشور إيه اللي برّه المصاريف.",
+    "en": "Need-based aid meeting 100% of need, grants not loans. What lies outside tuition is not stated."
    }
   },
   {
@@ -2212,6 +2252,10 @@
      "ar": "10 مارس 2027 لقرار البوردينج 7 أيام في الأسبوع.",
      "en": "10 March 2027 for 7-day boarding decisions."
     }
+   },
+   "coverage": {
+    "ar": "مساعدات على حسب الحاجة للدوليين اللي بيقدموا الورق المالي المطلوب. مش منشور إيه اللي بتغطيه.",
+    "en": "Need-based aid for international students who submit the required financial paperwork. What it covers is not stated."
    }
   },
   {
@@ -2371,6 +2415,10 @@
      "ar": "10 مارس.",
      "en": "10 March."
     }
+   },
+   "coverage": {
+    "ar": "مساعدات على حسب الحاجة، والمدرسة مش need-blind. مش منشور إيه اللي بتغطيه.",
+    "en": "Need-based aid, and the school is not need-blind. What it covers is not stated."
    }
   },
   {
@@ -2526,6 +2574,10 @@
      "ar": "10 مارس 2027، والقرار بيظهر في بوابة المتقدم.",
      "en": "10 March 2027, in the applicant portal."
     }
+   },
+   "coverage": {
+    "ar": "مساعدات على حسب الحاجة بس. صفحة المساعدات مش بتقول حاجة عن الدوليين.",
+    "en": "Need-based aid only. The aid page says nothing about international students."
    }
   },
   {
@@ -2686,6 +2738,10 @@
      "ar": "10 مارس.",
      "en": "10 March."
     }
+   },
+   "coverage": {
+    "ar": "من مساعدة بسيطة لحد المصاريف الدراسية كاملة، ومفيش منح merit. التأمين الصحي مش داخل: 2,595 دولار على الطالب.",
+    "en": "Awards from modest help up to full tuition, no merit awards. Health insurance is not included: $2,595 on the student."
    }
   },
   {
@@ -2826,12 +2882,12 @@
      "en": "You need aid, you'd rather not test, and a small school on the river in New York suits you."
     },
     "weighs": {
-     "ar": "المقال عندهم مش إجابة صح أو غلط: بيقولوا إنهم عايزين يشوفوا إزاي بتفكروا، والامتحانات اختيارية.",
+     "ar": "المقال عندهم مش إجابة صح أو غلط: بيقولوا إنهم عايزين يشوفوا إزاي بتفكر، والامتحانات اختيارية.",
      "en": "The essay has no right or wrong answers, they say they simply want to hear how you think, and testing is optional."
     },
     "weighsSource": "https://sks.org/admissions/",
     "step": {
-     "ar": "خد 20 دقيقة واكتب إجابة على سؤال مقال غريب، زي: لو تقدروا تغيروا حاجة واحدة في مدرستكم، إيه هي وليه.",
+     "ar": "خد 20 دقيقة واكتب إجابة على سؤال مقال غريب، زي: لو تقدر تغير حاجة واحدة في مدرستك، إيه هي وليه.",
      "en": "Take 20 minutes and answer an unexpected essay question, like: if you could change one thing at your school, what and why."
     }
    },
@@ -2843,6 +2899,10 @@
      "en": "15 January 2027."
     },
     "decision": null
+   },
+   "coverage": {
+    "ar": "مساعدات على حسب الحاجة، منح مش قروض، والدوليين مؤهلين. متوسط المنحة 30,766 دولار مقابل مصاريف 81,800.",
+    "en": "Need-based aid, grants not loans, and international families are eligible. The average award is $30,766 against $81,800 of costs."
    }
   },
   {
@@ -2982,7 +3042,7 @@
     },
     "weighsSource": "https://www.nmhschool.org/admission/how-to-apply",
     "step": {
-     "ar": "قرروا لو هتبعتوا درجة امتحان ولا لأ، واكتبوا في سطرين ليه هي بتقوّي الطلب، القرار ده بتحتاجوه قبل ما تمتحنوا.",
+     "ar": "قرر لو هتبعت درجة امتحان ولا لأ، واكتب في سطرين ليه هي بتقوّي الطلب، القرار ده بتحتاجه قبل ما تمتحن.",
      "en": "Decide whether to send a test score and write two lines on why it strengthens the application. You need that decision before testing."
     }
    },
@@ -2997,6 +3057,10 @@
      "ar": "10 مارس 2027.",
      "en": "10 March 2027."
     }
+   },
+   "coverage": {
+    "ar": "مساعدات على حسب الحاجة، وممكن تغطي السفر والموسيقى والأدوات والكتب واللابتوب. مفيش جملة عن منحة كاملة.",
+    "en": "Need-based aid that can also cover travel, music, instruments, books and a laptop. No statement of a full award."
    }
   },
   {
@@ -3167,6 +3231,10 @@
      "ar": "10 مارس.",
      "en": "10 March."
     }
+   },
+   "coverage": {
+    "ar": "need-blind، وبتغطي الحاجة الكاملة. التأمين الصحي للطالب الدولي 2,595 دولار على الطالب.",
+    "en": "Need-blind and meets full need. Health insurance for an international student is $2,595 on the student."
    }
   },
   {
@@ -3333,6 +3401,10 @@
      "ar": "10 مارس.",
      "en": "10 March."
     }
+   },
+   "coverage": {
+    "ar": "بتغطي 100% من الحاجة، بس مش need-blind. مفيش قروض ومفيش منح merit.",
+    "en": "Meets 100% of need, but is not need-blind. No loans and no merit awards."
    }
   },
   {
@@ -3503,6 +3575,10 @@
      "ar": "10 مارس 2027، والقرار بينشر أونلاين وبيتبعت بالبريد.",
      "en": "10 March 2027, released online and mailed."
     }
+   },
+   "coverage": {
+    "ar": "مساعدات على حسب الحاجة بس، ومفيش منح كاملة مذكورة كوعد.",
+    "en": "Need-based aid only, with no full award stated as a promise."
    }
   },
   {
@@ -3681,6 +3757,10 @@
      "ar": "10 مارس، والقرار بيظهر على بوابة القبول.",
      "en": "10 March, in the admission portal."
     }
+   },
+   "coverage": {
+    "ar": "منح على حسب الحاجة بس، ومفيش منح merit مذكورة.",
+    "en": "Need-based aid only, with no merit awards stated."
    }
   },
   {
@@ -3843,6 +3923,10 @@
      "ar": "10 مارس.",
      "en": "10 March."
     }
+   },
+   "coverage": {
+    "ar": "need-blind، وبتغطي 100% من الحاجة، منح مش قروض.",
+    "en": "Need-blind, meets 100% of need, grants not loans."
    }
   },
   {
@@ -4012,6 +4096,14 @@
      "ar": "أبريل 2027 للقرار العادي، والقرار المبكر كان بينشر في يناير 2027.",
      "en": "April 2027 for regular decision; early decision was released in January 2027."
     }
+   },
+   "coverage": {
+    "ar": "مساعدة بتتحدد بعد القبول على حسب دخل الأسرة، و97% من الطلبة بياخدوا مساعدة. المصاريف 30,900 دولار شاملة السكن والأكل والزي.",
+    "en": "Assistance set after admission on family income; 97% of students receive it. Costs are $30,900 a year including housing, food and uniform."
+   },
+   "who": {
+    "ar": "مفتوح لأي جنسية، والمساعدة متاحة لكل اللي بيتقبلوا.",
+    "en": "Open to any nationality, and assistance is available to everyone admitted."
    }
   },
   {
@@ -4181,11 +4273,15 @@
      "ar": "المقابلات والتقييم في 19 فبراير 2027، والنتيجة النهائية بتوصل قبل 31 مارس 2027.",
      "en": "Interviews and assessments on 19 February 2027, and final recipients are notified no later than 31 March 2027."
     }
+   },
+   "coverage": {
+    "ar": "صفحتهم مش ناشرة قيمة منحة Macmillan ولا تغطيتها. المنحة الوحيدة اللي ناشرة تغطيتها هي HP De Villiers: لحد 100% من المصاريف والسكن، ولوطني جنوب أفريقيا.",
+    "en": "Their page does not state the Macmillan award's value or coverage. The only award with published coverage is HP De Villiers: up to 100% of tuition and boarding, for South African citizens."
    }
   },
   {
    "number": 23,
-   "award": "full",
+   "award": "fullpartial",
    "awardNote": {
     "ar": "وممكن تكون كاملة أو جزئية على حسب الحاجة.",
     "en": "It may be full or partial depending on assessed need."
@@ -4340,7 +4436,7 @@
      "en": "Not announced. Dates are announced at eg.uwc.org."
     },
     "now": {
-     "ar": "مفيش امتحان ولا شرط إنجليزي في التقديم، بس بيطلبوا إنجليزي أساسي ورغبة في التحسن، وده اللي تقدروا تشتغلوا عليه في الفترة دي. واللجنة بتمنع أدوات الذكاء الاصطناعي والترجمة في الإجابات، فالإجابات لازم تبقى من كتابتك.",
+     "ar": "مفيش امتحان ولا شرط إنجليزي في التقديم، بس بيطلبوا إنجليزي أساسي ورغبة في التحسن، وده اللي تقدر تشتغل عليه في الفترة دي. واللجنة بتمنع أدوات الذكاء الاصطناعي والترجمة في الإجابات، فالإجابات لازم تبقى من كتابتك.",
      "en": "There is no test and no English requirement to apply, but basic English and a willingness to improve are expected, and that is what you can work on in this period. The committee doesn't allow AI or translation tools in the answers, so they have to be your own writing."
     }
    },
@@ -4367,6 +4463,14 @@
      "en": "19 November 2026."
     },
     "decision": null
+   },
+   "coverage": {
+    "ar": "المنحة الكاملة عادة بتغطي المصاريف والسكن والكتب وامتحانات IB والرحلات والفيزا والسفر ومصروف شخصي.",
+    "en": "A full award usually covers fees, housing, books, IB exams, trips, visa, travel and a personal allowance."
+   },
+   "who": {
+    "ar": "مواطنة مصرية أو إقامة في مصر.",
+    "en": "Egyptian citizenship or residence in Egypt."
    }
   },
   {
@@ -4514,7 +4618,7 @@
      "en": "Not announced. The site says 2027-28 applications are closed, and no date is published for the next cycle."
     },
     "now": {
-     "ar": "الدخول للصف 11 بس، ولازم تكون خلّصت ما يعادل الصف العاشر الأمريكي، وبيتوقعوا إنجليزي مكتوب متقدم، فالإنجليزي المكتوب هو اللي تقدروا تشتغلوا عليه في الفترة دي.",
+     "ar": "الدخول للصف 11 بس، ولازم تكون خلّصت ما يعادل الصف العاشر الأمريكي، وبيتوقعوا إنجليزي مكتوب متقدم، فالإنجليزي المكتوب هو اللي تقدر تشتغل عليه في الفترة دي.",
      "en": "Entry is to Grade 11 only, you have to have finished the equivalent of US Grade 10, and advanced written English is expected, so written English is what to work on in this period."
     }
    },
@@ -4541,6 +4645,10 @@
      "en": "1 December 2026."
     },
     "decision": null
+   },
+   "coverage": {
+    "ar": "بتلتزم بتغطية 100% من الحاجة بعد القبول. الطيران مش مغطى.",
+    "en": "They commit to meeting 100% of need after admission. Flights are not covered."
    }
   },
   {
@@ -4664,7 +4772,7 @@
       "en": "Eligibility"
      },
      "text": {
-      "ar": "مدرسة بنات. الصفوف المتاحة مش منشورة على الصفحات اللي اتقرت، فلازم تسألوهم عن دخول الصف 10.",
+      "ar": "مدرسة بنات. الصفوف المتاحة مش منشورة على الصفحات اللي اتقرت، فلازم تسألهم عن دخول الصف 10.",
       "en": "A girls' school. Which grades it admits isn't stated on the pages read, so grade 10 entry has to be asked."
      }
     }
@@ -4695,7 +4803,7 @@
     },
     "weighsSource": "https://www.madeira.org/admissions/how-to-apply",
     "step": {
-     "ar": "اختاروا تاريخ امتحان SSAT أو ISEE قبل 15 يناير وسجّلوا النهارده، لأن الأماكن بتخلص.",
+     "ar": "اختار تاريخ امتحان SSAT أو ISEE قبل 15 يناير وسجّل النهارده، لأن الأماكن بتخلص.",
      "en": "Pick an SSAT or ISEE date before 15 January and register now, because seats fill."
     }
    },
@@ -4710,6 +4818,10 @@
      "ar": "أوائل مارس لمتقدمي البوردينج، والمساعدات بتظهر مع القرار.",
      "en": "Early March for boarding applicants, with the aid decision at the same time."
     }
+   },
+   "coverage": {
+    "ar": "بتغطي 100% من الحاجة من غير gap، والدوليين مؤهلين. فيه رسوم دولية 2,000 دولار زيادة على المصاريف.",
+    "en": "Meets 100% of need without gapping, and international students are eligible. There is an extra $2,000 international fee on top of costs."
    }
   },
   {
@@ -4849,7 +4961,7 @@
      "en": "Not published. The application page sets out the steps and the interview, but not what the selection weighs."
     },
     "step": {
-     "ar": "حددوا ميعاد إنترفيو أونلاين بدري، واختاروا Zoom لو متاح بدل Vericant، وجهّزوا 3 أسئلة تسألوهم.",
+     "ar": "حدد ميعاد إنترفيو أونلاين بدري، واختار Zoom لو متاح بدل Vericant، وجهّز 3 أسئلة تسألهم.",
      "en": "Book an online interview early, choose Zoom if it's offered instead of Vericant, and prepare three questions to ask."
     }
    },
@@ -4864,6 +4976,10 @@
      "ar": "10 مارس.",
      "en": "10 March."
     }
+   },
+   "coverage": {
+    "ar": "منح على حسب الحاجة بس، ومفيش منح merit. فيه برنامج Davis Scholars لحد خمس منح بوردينج للطالبات الدوليات.",
+    "en": "Need-based aid only, no merit awards. The Davis Scholars programme offers up to five boarding awards for international students."
    }
   },
   {
@@ -5022,7 +5138,7 @@
     },
     "weighsSource": "https://www.cate.org/admission/apply/",
     "step": {
-     "ar": "احجزوا الإنترفيو الأونلاين بدري، لأنه إجباري عندهم، وجهّزوا 3 أسئلة تسألوهم عن المدرسة.",
+     "ar": "احجز الإنترفيو الأونلاين بدري، لأنه إجباري عندهم، وجهّز 3 أسئلة تسألهم عن المدرسة.",
      "en": "Book the online interview early since it's required, and prepare three questions to ask about the school."
     }
    },
@@ -5037,6 +5153,10 @@
      "ar": "10 مارس.",
      "en": "10 March."
     }
+   },
+   "coverage": {
+    "ar": "ممكن توصل 100% من المصاريف، والمصاريف شاملة السكن والأكل.",
+    "en": "Awards can reach 100% of tuition, and tuition includes room, board and meals."
    }
   },
   {
@@ -5194,6 +5314,14 @@
      "en": "31 October 2026, 5 pm."
     },
     "decision": null
+   },
+   "coverage": {
+    "ar": "منحة كاملة: رسوم البرنامج والسكن مع أسرة والمدرسة والتأمين الصحي والمصروف وتذكرة السفر ورسوم الفيزا.",
+    "en": "Full award: programme fees, host family, school, health insurance, allowance, flight ticket and visa fees."
+   },
+   "who": {
+    "ar": "جنسية مصرية.",
+    "en": "Egyptian nationality."
    }
   },
   {
@@ -5324,7 +5452,7 @@
      "en": "Not announced. The next cycle is announced on the YES page and the AFS Egypt scholarship list."
     },
     "now": {
-     "ar": "بيطلبوا تقدير B أو أحسن من غير مواد راسبة، وده اللي بيتحسب في الفترة دي. وخدوا بالكم إن الدورة دي بتقبل طلبة في ثانوي بس، والإعدادي مش ثانوي.",
+     "ar": "بيطلبوا تقدير B أو أحسن من غير مواد راسبة، وده اللي بيتحسب في الفترة دي. وخد بالك إن الدورة دي بتقبل طلبة في ثانوي بس، والإعدادي مش ثانوي.",
      "en": "They ask for the equivalent of a B average with no failing grades, and that is what counts in this period. Note that this cycle takes secondary-school students only, and prep school isn't secondary school."
     }
    },
@@ -5351,6 +5479,10 @@
      "en": "15 September 2026."
     },
     "decision": null
+   },
+   "coverage": {
+    "ar": "منحة كاملة: تذاكر الطيران والسكن مع أسرة أمريكية ومصروف شهري بسيط والتأمين الصحي وتكاليف الأنشطة.",
+    "en": "Full award: flights, host family in the US, a small monthly allowance, health insurance and programme activities."
    }
   },
   {
@@ -5374,7 +5506,7 @@
     "birthTo": "2011-07-11"
    },
    "money": {
-    "ar": "برنامج تبادل تابع لوزارة الخارجية الأمريكية. الصفحات اللي اتقرت مش بتفصّل إيه المغطى وإيه لأ، فاسألوهم قبل ما تخططوا لأي تكلفة.",
+    "ar": "برنامج تبادل تابع لوزارة الخارجية الأمريكية. الصفحات اللي اتقرت مش بتفصّل إيه المغطى وإيه لأ، فاسألوهم قبل ما تخطط لأي تكلفة.",
     "en": "A US Department of State exchange program. The pages read don't spell out what is covered and what isn't, so ask them before planning for any cost."
    },
    "countries": [
@@ -5466,7 +5598,7 @@
      "en": "Not announced. The 2026 cycle closed, the 2027 cycle had not opened when this was read, and it is announced on the same eligibility and application page."
     },
     "now": {
-     "ar": "بيطلبوا إنجليزي متوسط متقدم على الأقل، ومشروع مجتمعي، ومقالات من كتابتك أنت من غير مساعدة ذكاء اصطناعي، دي الحاجات اللي بتاخد وقت وتقدروا تجهزوها في الفترة دي.",
+     "ar": "بيطلبوا إنجليزي متوسط متقدم على الأقل، ومشروع مجتمعي، ومقالات من كتابتك أنت من غير مساعدة ذكاء اصطناعي، دي الحاجات اللي بتاخد وقت وتقدر تجهزها في الفترة دي.",
      "en": "They ask for at least advanced intermediate English, a community project, and essays written by you without AI help. Those are the things that take time, and they can be prepared in this period."
     }
    },
@@ -5493,6 +5625,10 @@
      "ar": "منتصف أبريل 2026 لدورة 2026 اللي قفلت.",
      "en": "Mid-April 2026 for the 2026 cycle that closed."
     }
+   },
+   "coverage": {
+    "ar": "صفحتهم مش ناشرة قائمة بالتغطية.",
+    "en": "Their page does not publish a list of what the award covers."
    }
   },
   {
@@ -5652,7 +5788,7 @@
      "en": "Mid-November 2027, for August 2028 entry. The school says the first stage is the online form \"by mid-November\", and no exact day is published."
     },
     "now": {
-     "ar": "الفورم بيطلب تقارير المدرسة لآخر سنتين دراسيتين كاملتين وبيان شخصي، دول اللي بياخدوا وقت، فابدأوا تجميعها بدري.",
+     "ar": "الفورم بيطلب تقارير المدرسة لآخر سنتين دراسيتين كاملتين وبيان شخصي، دول اللي بياخدوا وقت، فابدأ تجميعها بدري.",
      "en": "The form asks for school reports from the last two full academic years and a personal statement, which are the parts that take time, so start collecting them early."
     }
    },
@@ -5679,6 +5815,10 @@
     },
     "deadline": null,
     "decision": null
+   },
+   "coverage": {
+    "ar": "منحة كاملة بتغطي المصاريف والسكن والأكل والكتب وامتحانات IB والتأمين والزي وبدل شخصي.",
+    "en": "Full award covering tuition, boarding, meals, books, IB exams, insurance, uniform and a personal allowance."
    }
   }
  ],
@@ -5692,7 +5832,7 @@
    "en": "Zero to submitted"
   },
   "intro": {
-   "ar": "الصفحة دي مسار مرتب: اللي تجمعوه، اللي تطلبوه، اللي تمتحنوه، اللي تبعته، وإزاي تقرأوا الديدلاين. كل معلومة مربوطة بمصدرها الرسمي زي باقي الموقع. آخر مراجعة كاملة: 27 ديسمبر 2026.",
+   "ar": "الصفحة دي مسار مرتب: اللي تجمعه، اللي تطلبه، اللي تمتحنه، اللي تبعته، وإزاي تقرا الديدلاين. كل معلومة مربوطة بمصدرها الرسمي زي باقي الموقع. آخر مراجعة كاملة: 27 ديسمبر 2026.",
    "en": "This page is the path in order: what to collect, what to ask for, what to sit, what to send, and how to read a deadline. Every claim is tied to its official source the way the rest of the site is. Last full review: 27 December 2026."
   },
   "sections": [
@@ -5708,7 +5848,7 @@
     },
     "detail": {
      "ar": [
-      "لو ورقة ناقصة: اطلبوا نسخة رسمية من المدرسة الأول، ولو مش موجودة اسألوا مكتب القبول قبل ما تملوا الفورم وقولوا له إيه الناقص بالظبط. مفيش قاعدة منشورة بتحدد البديل، فالرد منهم هو اللي بيحدد.",
+      "لو ورقة ناقصة: اطلب نسخة رسمية من المدرسة الأول، ولو مش موجودة اسأل مكتب القبول قبل ما تملا الفورم وقول له إيه الناقص بالظبط. مفيش قاعدة منشورة بتحدد البديل، فالرد منهم هو اللي بيحدد.",
       "رسوم التقديم بتختلف من مدرسة للتانية، وبعضها فيه إعفاء، وأول رسالة تحت بتسأل عنه."
      ],
      "en": [
@@ -5790,13 +5930,13 @@
      "en": "Recommendations"
     },
     "decision": {
-     "ar": "اطلبوا التوصيات بدري، واسألوا كل مدرس: «ممكن تبعتوها من الإيميل بتاعكم؟» قبل ما تطلبوا منه يكتب حاجة أصلًا.",
+     "ar": "اطلب التوصيات بدري، واسأل كل مدرس: «ممكن تبعتها من الإيميل بتاعك؟» قبل ما تطلب منه يكتب حاجة أصلًا.",
      "en": "Ask early, and ask each teacher: “Can you send it from your own email?” before you ask them to write anything."
     },
     "detail": {
      "ar": [
       "المدرس بيعمل حساب على Gateway من Recommender Registration، أو بيبعت من إيميل المدرسة.",
-      "St. Andrew’s بتقول التوصيات والترانسكريبت بين 1 ديسمبر و31 يناير، فاطلبوا قبل الديدلاين بشهر على الأقل."
+      "St. Andrew’s بتقول التوصيات والترانسكريبت بين 1 ديسمبر و31 يناير، فاطلب قبل الديدلاين بشهر على الأقل."
      ],
      "en": [
       "The teacher creates their own Gateway account from the Recommender Registration button, or sends from a school email address.",
@@ -5863,11 +6003,11 @@
    {
     "id": "english",
     "heading": {
-     "ar": "امتحان الإنجليزي",
+     "ar": "اختبار اللغة الإنجليزية",
      "en": "The English test"
     },
     "decision": {
-     "ar": "حددوا الإمتحان اللي المدرسة بتطلبه واحجزوه بدري، مش في آخر أسبوع.",
+     "ar": "حدد الإمتحان اللي المدرسة بتطلبه واحجزه بدري، مش في آخر أسبوع.",
      "en": "Find out which test your school asks for and book it early, not in the last week."
     },
     "detail": {
@@ -5944,7 +6084,7 @@
      "en": "Ready-to-send messages"
     },
     "decision": {
-     "ar": "الرسائل تحت بالإنجليزي: غيّروا اللي بين الأقواس المربعة، وشيلوا أي سطر مش مناسب، وابعتوا من إيميل باسمكم الكامل.",
+     "ar": "الرسائل تحت بالإنجليزي: غيّر اللي بين الأقواس المربعة، وشيل أي سطر مش مناسب، وابعت من إيميل باسمك الكامل.",
      "en": "The messages below are in English: replace what is in square brackets, delete any line that does not fit, and send from an email address with your full name on it."
     },
     "detail": {
@@ -5961,7 +6101,7 @@
      },
      {
       "when": {
-       "ar": "قبل ما تطلبوا من المدرس يكتب حاجة، عشان تعرفوا هو موافق يبعتها بنفسه ولا لأ.",
+       "ar": "قبل ما تطلب من المدرس يكتب حاجة، عشان تعرف هو موافق يبعتها بنفسه ولا لأ.",
        "en": "Before asking a teacher to write anything, so you know whether they can send it themselves."
       },
       "body": "Subject: Request for a teacher recommendation — [Full name]\n\nDear [Teacher's name],\n\nI hope you are well. I am applying to [school name] for entry in [year], and the application asks for a recommendation from my [subject] teacher.\n\nWould you be willing to write one for me? The school emails you the form once I add your name to my application, and you submit it yourself. I never see it.\n\nIf it helps, here are two things from your class I keep coming back to: [one or two specific things, a project, a competition, or how your work changed during the year].\n\nThe recommendation is due on [date]. If you are not able to do it, please tell me in time so I can ask someone else.\n\nThank you,\n[Full name]"
@@ -5989,14 +6129,14 @@
      },
      {
       "when": {
-       "ar": "لما رسوم SAT أو SSAT تكون مشكلة. الإعفاء بيتطلب من الجهة اللي بتنظم الإمتحان، مش من المدرسة، فاسألوا الأول إذا كان متاح لمصر.",
+       "ar": "لما رسوم SAT أو SSAT تكون مشكلة. الإعفاء بيتطلب من الجهة اللي بتنظم الإمتحان، مش من المدرسة، فاسأل الأول إذا كان متاح لمصر.",
        "en": "When the SAT or SSAT fee is the problem. The waiver comes from the body that runs the test, not the school, so ask first whether it is available in Egypt."
       },
       "body": "Subject: Fee waiver request — [SAT / SSAT], [test date]\n\nDear [College Board / SSAT office],\n\nMy name is [Full name], and I am a student in [city], Egypt, applying to schools outside Egypt.\n\nI would like to register for the [SAT / SSAT] on [test date]. The fee is more than my family can pay. Could you tell me whether I am eligible for a fee waiver, and how I apply for one? If the waiver is arranged through my school rather than directly, please tell me which office at the school should send the request.\n\nThank you for your help.\n\nSincerely,\n[Full name]\n[School name and grade]\n[Email address]"
      },
      {
       "when": {
-       "ar": "قبل ما تبعتوا الترانسكريبت المترجم، عشان تعرفوا إذا كان محتاج تصديق ومين اللي بيعمله.",
+       "ar": "قبل ما تبعت الترانسكريبت المترجم، عشان تعرف إذا كان محتاج تصديق ومين اللي بيعمله.",
        "en": "Before you send a translated transcript, so you know whether it needs certification and who does it."
       },
       "body": "Subject: Question about certified translation — [Full name], applying for [grade] entry\n\nDear Admissions Office,\n\nMy name is [Full name] and I am applying to [School] for [grade] entry in [year].\n\nMy school records are in Arabic, and I am having them translated into English. Could you confirm whether the translation needs to be certified, and if so, who is allowed to certify it — a licensed translator, a notary, or the Ministry of Education? If you accept a translation certified by a particular body, please tell me which one, so I send the version you need the first time.\n\nThank you for your time.\n\nSincerely,\n[Full name]\n[Email address]"
@@ -6006,11 +6146,11 @@
    {
     "id": "deadlines",
     "heading": {
-     "ar": "الديدلاين",
+     "ar": "مواعيد التقديم",
      "en": "Deadlines"
     },
     "decision": {
-     "ar": "الحالة والعدّ بيتحسبوا من التاريخ على جهازكم، والساعة الحقيقية والمنطقة الزمنية على موقع الجهة.",
+     "ar": "الحالة والعدّ بيتحسبوا من التاريخ على جهازك، والساعة الحقيقية والمنطقة الزمنية على موقع الجهة.",
      "en": "The status and the countdown are worked out from the date on your device. The real cutoff time and its time zone are on the institution’s site."
     },
     "detail": {
@@ -6061,12 +6201,12 @@
     },
     "list": {
      "ar": [
-      "اختاروا فرصتين أو تلاتة، مش كل اللي في القائمة.",
-      "اتأكدوا إن التوصيات اتبعتت فعلًا، مش إنكم طلبتوها بس.",
-      "لو محتاجين إعفاء رسوم، اطلبوه قبل الديدلاين بيومين، مش في نفس اليوم.",
-      "اكتبوا إجاباتكم بنفسكم؛ Camp Rising Sun بتقول إنها مش بتعمل إنترفيو للمتقدمين اللي كتابتهم شكلها مولّدة بالذكاء الاصطناعي.",
-      "ابعتوا بدري في اليوم، وسيبوا وقت للإنترنت وللدفع.",
-      "بعد الإرسال، خدوا سكرين شوت للتأكيد، وراجعوا إن كل المستندات ظاهرة في البوابة."
+      "اختار فرصتين أو تلاتة، مش كل اللي في القائمة.",
+      "اتأكد إن التوصيات اتبعتت فعلًا، مش إنك طلبتها بس.",
+      "لو محتاج إعفاء رسوم، اطلبه قبل الديدلاين بيومين، مش في نفس اليوم.",
+      "اكتب إجاباتك بنفسك؛ Camp Rising Sun بتقول إنها مش بتعمل إنترفيو للمتقدمين اللي كتابتهم شكلها مولّدة بالذكاء الاصطناعي.",
+      "ابعت بدري في اليوم، وسيب وقت للإنترنت وللدفع.",
+      "بعد الإرسال، خد سكرين شوت للتأكيد، وراجع إن كل المستندات ظاهرة في البوابة."
      ],
      "en": [
       "Pick two or three opportunities, not everything on the list.",
@@ -6085,11 +6225,11 @@
    {
     "id": "plan",
     "heading": {
-     "ar": "الخطة بالمقلوب",
-     "en": "The plan, backwards"
+     "ar": "الخطة الزمنية بالعكس",
+     "en": "The timeline, working backwards"
     },
     "decision": {
-     "ar": "امشوا من الديدلاين للورا: لو الديدلاين 15 يناير، يبقى إيه اللي لازم يكون خلص في كل شهر قبله.",
+     "ar": "امش من الديدلاين للورا: لو الديدلاين 15 يناير، يبقى إيه اللي لازم يكون خلص في كل شهر قبله.",
      "en": "Work backwards from the deadline: if it is 15 January, this is what has to be done in each month before it."
     },
     "detail": {
@@ -6104,12 +6244,12 @@
     },
     "list": {
      "ar": [
-      "قبل الديدلاين بـ6 شهور: تختاروا 3 إلى 5 فرص وتقروا صفحة كل واحدة، وتحددوا امتحان الإنجليزي وتحجزوه، وتبدأوا تسألوا المدرسين عن التوصيات.",
-      "قبل الديدلاين بـ4 شهور: تمتحنوا الإنجليزي، وتحجزوا SSAT أو ISEE لو المدرسة بتطلبه، وتطلبوا الترانسكريبت وتترجموه لو مطلوب.",
-      "قبل الديدلاين بـ3 شهور: تكتبوا المقالات بنفسكم، وتحجزوا الإنترفيو (Cate بتقول الإنترفيو مطلوب لكل المتقدمين)، وتسألوا عن إعفاء الرسوم لو محتاجين.",
-      "قبل الديدلاين بشهرين: تخلصوا طلب المساعدات على Clarity أو SSS، وتتابعوا التوصيات (St. Andrew’s: بين 1 ديسمبر و31 يناير). وMadeira المساعدات عندها 15 يناير، وEmma Willard وCate 1 فبراير.",
-      "الشهر الأخير: تتأكدوا إن كل حاجة وصلت — التوصيات والترانسكريبت والنتايج — وتراجعوا بوابة التقديم كل أسبوع. Exeter بتقول الإمتحان لازم يكون متعمل خلال سنة من الديدلاين.",
-      "آخر أسبوعين: تبعتوا بدري مش آخر يوم. Choate بتقول لو درجات الترم لسه مش نازلة، لازم يكون فيه سجل لأداء السنة الدراسية دي قبل 1 فبراير."
+      "قبل الديدلاين بـ6 شهور: تختار 3 إلى 5 فرص وتقرا صفحة كل واحدة، وتحدد امتحان الإنجليزي وتحجزه، وتبدأ تسأل المدرسين عن التوصيات.",
+      "قبل الديدلاين بـ4 شهور: تمتحن الإنجليزي، وتحجز SSAT أو ISEE لو المدرسة بتطلبه، وتطلب الترانسكريبت وتترجمه لو مطلوب.",
+      "قبل الديدلاين بـ3 شهور: تكتب المقالات بنفسك، وتحجز الإنترفيو (Cate بتقول الإنترفيو مطلوب لكل المتقدمين)، وتسأل عن إعفاء الرسوم لو محتاج.",
+      "قبل الديدلاين بشهرين: تخلص طلب المساعدات على Clarity أو SSS، وتتابع التوصيات (St. Andrew’s: بين 1 ديسمبر و31 يناير). وMadeira المساعدات عندها 15 يناير، وEmma Willard وCate 1 فبراير.",
+      "الشهر الأخير: تتأكد إن كل حاجة وصلت — التوصيات والترانسكريبت والنتايج — وراجع بوابة التقديم كل أسبوع. Exeter بتقول الإمتحان لازم يكون متعمل خلال سنة من الديدلاين.",
+      "آخر أسبوعين: تبعت بدري مش آخر يوم. Choate بتقول لو درجات الترم لسه مش نازلة، لازم يكون فيه سجل لأداء السنة الدراسية دي قبل 1 فبراير."
      ],
      "en": [
       "Six months before the deadline: pick three to five opportunities and read each page, choose your English test and book it, and start asking teachers about recommendations.",
@@ -6132,7 +6272,7 @@
   "en": "\"برّة\" isn't built so you see a deadline and say \"I missed it\". \"برّة\" is built so you find an opportunity that fits you, and find in yourself what makes you deserve it."
  },
  "aboutOpening": {
-  "ar": "مريم فتحي — مؤسسة موقع برّة.\n\nبرّة مش موقع تلاقي فيه منح وخلاص. هي مكان تجمع فيه معرفة عن منح أكتر، وتعرف إيه اللي يخليك تستاهلها.\n\nوأنا زيكم، طالبة بتقدم. ضيعت وقت كبير أدور على معلومات صحيحة.",
+  "ar": "مريم فتحي — مؤسسة موقع برّة.\n\nبرّة مش موقع تلاقي فيه منح وخلاص. هي مكان تجمع فيه معرفة عن منح أكتر، وتعرف إيه اللي يخليك تستاهلها.\n\nوأنا زيك، طالبة بتقدم. ضيعت وقت كبير أدور على معلومات صحيحة.",
   "en": "Mariam Fathy — founder of برّة.\n\nبرّة isn't a site where you find scholarships and that's it. It's a place where what people know about more scholarships comes together, and where you learn what makes you deserve them.\n\nI'm one of you, a student applying too. I wasted a lot of time looking for information I could trust."
  },
  "correction": {
@@ -6143,5 +6283,9 @@
  "aboutVoice": {
   "ar": "اللي مكتوب هنا كله بكلماتي أنا، مش نص جاهز ولا قالب.",
   "en": "Everything written here is in my own words, not a template."
+ },
+ "aidNote": {
+  "ar": "المساعدات على حسب الحاجة (need-based) مش منحة كاملة لكل واحد. المدارس بتقول إنها بتغطي الحاجة الكاملة للطلبة اللي بتقبلهم، بس القبول نفسه هو الصعب، ومفيش حاجة بتضمن إن كل متقدم بياخد 100%. إنك تقدم، أو إنك تكتب إن وضع البيت صعب، مش معناه إنك هتاخد منحة كاملة.\n\nوالمنحة الكاملة (full scholarship) غير الجزئية (partial). الكاملة بتغطي التكاليف اللي الجهة بتسميها: ساعات الدراسة بس، وساعات الدراسة مع السكن والأكل. الجزئية بتغطي جزء منها. الطيران والتأمين والفيزا والمصروف الشخصي مش مضمونين في أي من الاتنين إلا لو صفحة الجهة قالت كده، وكل فرصة هنا مكتوب تحتها بتغطي إيه.",
+  "en": "Need-based aid is not a full scholarship for every applicant. Schools say they meet the full need of the students they admit, but admission itself is the hard part, and nothing guarantees an applicant 100%. Applying, or saying your family situation is difficult, does not mean you will get a full award.\n\nA full scholarship is not a partial one. Full covers the costs the organisation names: sometimes tuition only, sometimes tuition with room and board. Partial covers part of it. Flights, insurance, visa and pocket money are not included in either unless the page says so, and every entry here states what its award covers."
  }
 }

@@ -6,7 +6,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "money": "«Camp Rising Sun is a full scholarship program»"
  },
  "afs-global-stem": {
   "age": "«Participant age: Must be 15-17.5 years old at the program start date» و«Birthdate: 1 September 2009 through 1 April 2012»",
@@ -15,7 +16,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "money": "«The program is available only via scholarship award»"
  },
  "aiglon": {
   "age": "«applicants for Year 11 must be at least 15 years old by September 1, while applicants for Year 12 must be at least 16 years and, at most 18 years old, by the same date.»",
@@ -24,7 +26,8 @@
   "changed": {
    "ar": "السن كان مش مسجل خالص على الموقع؛ بقى 15-18.",
    "en": "The age was missing from the site; it now reads 15-18."
-  }
+  },
+  "money": "«tuition fees, plus the extra costs»"
  },
  "andover": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -33,7 +36,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "money": "صفحتهم مش ناشرة تفاصيل تغطية المنحة."
  },
  "blair": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -42,7 +46,8 @@
   "changed": {
    "ar": "نطاق الصفوف 9-11 اتشال، لأنه مش منشور عندهم.",
    "en": "The 9-11 grade range was removed; their page publishes none."
-  }
+  },
+  "money": "«Yes, we provide financial aid to international students… we will commit to providing a need-based financial aid grant that meets the family's needs»"
  },
  "cate": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -51,7 +56,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "money": "«Cate School's financial assistance awards can cover up to 100% of tuition, and tuition includes room, board, and meals. Awards are based on each family's demonstrated financial need, regardless of citizenship.» «We offer need-based financial assistance for international families and not scholarships. There is limited funding available.»"
  },
  "choate": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -60,7 +66,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "money": "«there are instances when the overall financial need of the applicant pool exceeds our financial aid budget… financial need… may influence our admission decisions»"
  },
  "deerfield": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -69,7 +76,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "money": "«Yes. If admitted we meet the full demonstrated need of international students, up to 100% of tuition»"
  },
  "emma-willard": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -78,7 +86,8 @@
   "changed": {
    "ar": "نطاق الصفوف 9-12 اتشال، لأنه مش منشور عندهم.",
    "en": "The 9-12 grade range was removed; their pages publish none."
-  }
+  },
+  "money": "«Are international students eligible to receive financial aid? Yes.» «We seek to meet each family's demonstrated need as closely as we can»"
  },
  "exeter": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -87,7 +96,8 @@
   "changed": {
    "ar": "الصف 12 كان ناقص على الموقع؛ اتضاف.",
    "en": "Grade 12 was missing from the site; it was added."
-  }
+  },
+  "money": "«مصاريف مجانية تحت 150 ألف»"
  },
  "flex-global": {
   "age": "«Participant must be born between 15/8/2010 and 15/8/2012»",
@@ -96,7 +106,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "money": "صفحتهم مش ناشرة تفاصيل تغطية المنحة."
  },
  "groton": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -105,7 +116,8 @@
   "changed": {
    "ar": "الصف 12 اتشال، لأن صفحتهم بتتكلم عن الصفوف 8-11 بس.",
    "en": "Grade 12 was removed; their page stops at Fifth Form."
-  }
+  },
+  "money": "«Both domestic and international families are eligible for up to 100% of demonstrated need, including room and board» «Groton does not consider a family's financial circumstances in making admission decisions»"
  },
  "hotchkiss": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -115,7 +127,8 @@
    "ar": "",
    "en": ""
   },
-  "deadlineFrom": "2026-12-25"
+  "deadlineFrom": "2026-12-25",
+  "money": "صفحتهم مش ناشرة تفاصيل تغطية المنحة."
  },
  "kingswood": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -124,7 +137,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "money": "«Partial to full scholarship covering up to 100% tuition and boarding fees»"
  },
  "lawrenceville": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -133,7 +147,8 @@
   "changed": {
    "ar": "الصف 12 اتشال، لأن صفحتهم بتتكلم عن الصفوف 9-11 بس.",
    "en": "Grade 12 was removed; their page stops at Fourth Form."
-  }
+  },
+  "money": "صفحتهم مش ناشرة تفاصيل تغطية المنحة."
  },
  "loomis-chaffee": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -142,7 +157,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "money": "«committed to enrolling the most outstanding applicants… regardless of their ability to pay»"
  },
  "madeira": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -152,7 +168,8 @@
    "ar": "الصف 12 كان مسجل على الموقع غلط؛ اتشال.",
    "en": "Grade 12 was wrongly listed on the site; it was removed."
   },
-  "deadlineFrom": "2026-12-25"
+  "deadlineFrom": "2026-12-25",
+  "money": "«For students being offered admission to Madeira, we are committed to meeting 100% of their family's demonstrated need. We do not gap families» «Yes, we award financial aid to international students»"
  },
  "masters": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -161,7 +178,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "money": "«Yes, international students who demonstrate need are eligible for financial aid provided they submit all required financial aid documentation»"
  },
  "milton": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -170,7 +188,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "money": "«Financial aid is available to applicants who are not American citizens or legal permanent residents of the United States» «strives to meet 100 percent of the demonstrated need»"
  },
  "northfield-mount-hermon": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -180,7 +199,8 @@
    "ar": "نطاق الصفوف 9-12 اتشال، لأنه مش منشور عندهم.",
    "en": "The 9-12 grade range was removed; their page publishes none."
   },
-  "deadlineFrom": "2026-12-25"
+  "deadlineFrom": "2026-12-25",
+  "money": "صفحتهم مش ناشرة تفاصيل تغطية المنحة."
  },
  "st-andrews": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -190,7 +210,8 @@
    "ar": "",
    "en": ""
   },
-  "deadlineFrom": "2026-12-25"
+  "deadlineFrom": "2026-12-25",
+  "money": "«Yes, our financial aid program supports a limited number of international students» «limited to 50% of tuition in nearly all cases»"
  },
  "st-pauls": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -199,7 +220,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "money": "«Financial aid for international students is limited. While we do enroll international students that apply for aid, the majority of our support is directed towards domestic applicants»"
  },
  "storm-king": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -208,7 +230,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "money": "«Storm King financial aid is need-based: grants, never loans» «Families applying from outside the United States are welcome to apply for need-based aid through the same Clarity application»"
  },
  "thacher": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -218,7 +241,8 @@
    "ar": "",
    "en": ""
   },
-  "deadlineFrom": "2026-12-25"
+  "deadlineFrom": "2026-12-25",
+  "money": "«Yes. International students are welcome to apply for need-based financial aid at Thacher» «While we are not need blind…»"
  },
  "webb": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -227,7 +251,8 @@
   "changed": {
    "ar": "نطاق الصفوف 9-12 اتشال، لأنه مش منشور عندهم.",
    "en": "The 9-12 grade range was removed; their page publishes none."
-  }
+  },
+  "money": "صفحتهم مش ناشرة تفاصيل تغطية المنحة."
  },
  "westminster": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -237,7 +262,8 @@
    "ar": "",
    "en": ""
   },
-  "deadlineFrom": "2026-12-25"
+  "deadlineFrom": "2026-12-25",
+  "money": "«Awards range from modest assistance to full tuition»"
  },
  "african-leadership-academy": {
   "age": "«For admission in 2027, applicants must have been born on or after September 1, 2007.»",
@@ -247,7 +273,8 @@
    "ar": "شرط إتمام الصف 10 اتشال، والحالة بقت مفتوح، لأن صفحتهم بتقول إن السن هو العامل الوحيد للاستبعاد.",
    "en": "The Grade 10 condition was removed and the status opened: their page says age is the only excluding factor."
   },
-  "deadlineFrom": "2026-12-25"
+  "deadlineFrom": "2026-12-25",
+  "money": "«Everyone who applies and is then admitted to ALA, regardless of background or nationality, is eligible to receive significant financial assistance»"
  },
  "uwc-egypt": {
   "age": "«Applicants must be born between 1 January 2009 and 31 December 2011.»",
@@ -256,7 +283,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "money": "«may be fully or partially funded depending on demonstrated need»"
  },
  "think-global-school": {
   "age": "«All applicants must be 18 years old or younger while attending THINK Global School. If a student will be 19 years of age prior to their expected TGS graduation date, unfortunately they do not qualify.» من صفحة who should apply على نفس الموقع.",
@@ -265,7 +293,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "money": "«individualized, need-based sliding scale»"
  },
  "yes-egypt": {
   "age": "«Applicant’s date of birth must be between January 1, 2009, through January 1, 2012»",
@@ -275,7 +304,8 @@
    "ar": "",
    "en": ""
   },
-  "deadlineFrom": "2026-12-25"
+  "deadlineFrom": "2026-12-25",
+  "money": "صفحتهم مش ناشرة تفاصيل تغطية المنحة."
  },
  "techgirls": {
   "age": "«Are between the ages of 15 and 17 at the start of the exchange on July 11, 2026» و«Born on or between July 12, 2008 and July 11, 2011»",
@@ -285,6 +315,7 @@
    "ar": "",
    "en": ""
   },
-  "deadlineFrom": "2026-12-25"
+  "deadlineFrom": "2026-12-25",
+  "money": "صفحتهم مش ناشرة تفاصيل تغطية المنحة."
  }
 }
