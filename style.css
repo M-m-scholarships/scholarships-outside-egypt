@@ -399,7 +399,7 @@ html[lang="ar"] .admit-label{font-size:var(--fs-xs)}
 .case-fixes li{font-size:.92rem;line-height:1.75}
 
 /* Home: the line above the title, three mini cards, and a teaser of the problems page. */
-.hero-line{margin:0 0 10px;font-size:1.02rem;line-height:1.7;color:var(--ink);max-inline-size:46ch}
+.hero-line{margin:12px 0 0;font-size:1.02rem;line-height:1.7;color:var(--ink);max-inline-size:46ch}
 .mini-block{margin-block-start:26px}
 .mini-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-block-start:12px}
 .mini-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:13px 14px;display:grid;gap:6px;align-content:start;text-align:start;justify-items:start}
@@ -408,7 +408,7 @@ html[lang="ar"] .admit-label{font-size:var(--fs-xs)}
 .mini-country{margin:0;font-size:.8rem;color:var(--ink-soft)}
 .mini-deadline{margin:0;font-size:.84rem;line-height:1.55;color:var(--ink)}
 .mini-count{margin:4px 0 0;padding-block-start:6px;border-block-start:1px solid var(--line);font-size:.82rem;font-weight:700;color:var(--green)}
-.mini-all{margin:12px 0 0;font-size:.88rem}
+.mini-all{margin:14px 0 28px;font-size:.88rem}
 .mini-all a{color:var(--green)}
 .problem-teaser{margin-block-start:30px;padding:18px 16px;border:1px solid var(--line);border-radius:var(--r);background:var(--wash)}
 .teaser-story{margin:8px 0 10px;font-size:.95rem;line-height:1.75;color:var(--ink)}
