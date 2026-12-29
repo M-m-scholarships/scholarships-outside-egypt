@@ -8990,5 +8990,42 @@
    },
    "url": "https://www.kodewithklossy.com/camp"
   }
+ ],
+ "problems": [
+  {
+   "id": "school-refused-documents",
+   "title": {
+    "ar": "المدرسة رفضت تدّيها شهادة تالتة إعدادي وتمنع التوصيات",
+    "en": "The school refused her third-preparatory certificate and blocked the recommendations"
+   },
+   "from": {
+    "ar": "من صاحبة الطالبة، واتقالت زي ما هي.",
+    "en": "From the student’s mother, told as it happened."
+   },
+   "story": {
+    "ar": "مدرسة الطالبة رفضت تدّيها شهادة تالتة إعدادي، والمدرسين رفضوا يدّوا إيميلاتهم للتوصيات، والمديرة رفضت تختم الشهادة وقالت: «إحنا بندرس بكالوريوس مصري، ليه تدرسي دولي».",
+    "en": "The student’s school refused to issue her third-preparatory certificate, the teachers refused to give their emails for recommendations, and the principal refused to stamp the certificate, saying: “We teach an Egyptian bachelor’s here, why study internationally?”"
+   },
+   "solutions": {
+    "ar": [
+     "شهادة الدرجات والقيد: المدرسة ملزمة تدّيها. الطلب يبقى مكتوب (إيميل أو ورقة متسجلة في المكتب)، لأن الرفض الشفهي مش رفض رسمي. لو اترفض الطلب المكتوب، التصعيد للإدارة التعليمية التابعة للمدرسة.",
+     "إيميلات المدرسين: المدرس يقدر يكتب التوصية ويوقّعها بنفسه، وصورة موبايل للورقة الموقّعة تترفع لو المنصة بتقبل رفع ملفات. ولو رفض، التوصية تنفع من بالغ مش من العيلة: مدربة السباحة، المدرس الخصوصي، مشرف مبادرة.",
+     "«ليه تدرسي دولي»: ده رأي شخص، مش قاعدة ولا لائحة. اطلب الرفض مكتوب في ورقة رسمية، ولو مفيش ورقة، التصعيد للإدارة التعليمية."
+    ],
+    "en": [
+     "The grades and enrolment certificate: the school is obliged to issue it. Put the request in writing, by email or as a paper logged at the office, because a spoken refusal is not an official refusal. If the written request is refused, escalate to the school’s district education administration.",
+     "Teachers’ emails: a teacher can write the recommendation and sign it themselves, and a phone photo of the signed page can be uploaded where a platform accepts file uploads. If they still refuse, a recommendation from an adult who is not a relative works: a swimming coach, a private tutor, the supervisor of an initiative.",
+     "“Why study internationally”: that is one person’s opinion, not a rule or a regulation. Ask for the refusal in writing on official paper, and if there is no paper, escalate to the education administration."
+    ]
+   },
+   "who": {
+    "ar": "المدرسة مسؤولة عن الشهادة والختم والتوصيات (شؤون الطلبة والشؤون التعليمية)، والإدارة التعليمية التابعة هي جهة التصعيد لو الرفض استمر. والمديرة مسؤولة عن الختم: رأيها الشخصي مش قرار إداري.",
+    "en": "The school is responsible for the certificate, the stamp and the recommendations (student affairs and academic affairs), and the district education administration is where a continuing refusal is escalated. The principal is responsible for the stamp; a personal opinion is not an administrative decision."
+   },
+   "time": {
+    "ar": "مفيش ميعاد رسمي منشور لأي خطوة من دول. اللي بيحصل عادةً: الشهادة بتطلع في نفس اليوم أو خلال يوم لثلاثة لو الطلب مكتوب، والتوصية بتاخد أسبوع تقريبًا، والتصعيد بياخد من أسبوع لأسبوعين. دي تقديرات من حالات حصلت، مش قاعدة منشورة.",
+    "en": "No official timing is published for any of these steps. What usually happens: the certificate comes the same day or within one to three days when the request is in writing, a recommendation takes about a week, and an escalation takes one to two weeks. These are estimates from cases that happened, not a published rule."
+   }
+  }
  ]
 }

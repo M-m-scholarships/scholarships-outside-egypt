@@ -385,3 +385,15 @@ html[lang="ar"] .admit-label{font-size:var(--fs-xs)}
 .soon-where{font-size:.82rem;color:var(--ink-soft)}
 .soon-why{font-size:.85rem;line-height:1.6}
 .soon-block a{font-size:.76rem;color:var(--green);word-break:break-all}
+
+/* Real problems, each with its fix, who is responsible, and how long it takes. */
+.case{margin-block-start:24px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:18px 16px}
+.case h2{margin:0 0 6px;font-size:1.05rem;line-height:1.5;color:var(--green-deep)}
+.case-from{margin:0 0 14px;font-size:.8rem;color:var(--ink-soft)}
+.case-rows{display:grid;gap:14px;margin:0}
+.case-rows>div{display:grid;gap:5px;padding-block-start:14px;border-block-start:1px solid var(--line)}
+.case-rows>div:first-child{padding-block-start:0;border-block-start:0}
+.case-rows dt{font-size:.78rem;font-weight:700;letter-spacing:.01em;color:var(--green)}
+.case-rows dd{margin:0;font-size:.92rem;line-height:1.75;color:var(--ink)}
+.case-fixes{margin:0;padding-inline-start:22px;display:grid;gap:10px;list-style-type:arabic-indic}
+.case-fixes li{font-size:.92rem;line-height:1.75}
