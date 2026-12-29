@@ -571,6 +571,14 @@
   "switzerland": {
    "ar": "سويسرا",
    "en": "Switzerland"
+  },
+  "online": {
+   "ar": "أونلاين",
+   "en": "Online"
+  },
+  "worldwide": {
+   "ar": "عالمي",
+   "en": "Worldwide"
   }
  },
  "institutions": [
@@ -723,6 +731,26 @@
      "text": {
       "ar": "مفتوح.",
       "en": "Open."
+     }
+    },
+    {
+     "label": {
+      "ar": "تحذير",
+      "en": "Heads up"
+     },
+     "text": {
+      "ar": "ممنوع استخدام الذكاء الاصطناعي في الاستمارة: \"Do not use AI (e.g. ChatGPT) to write your answers.\" ولو حسّوا إن الإجابات مكتوبة بأداة ذكاء اصطناعي، مش بيعملوا مقابلة.",
+      "en": "No AI in the application: \"Do not use AI (e.g. ChatGPT) to write your answers.\" If they think the answers were written with an AI tool, they do not interview the applicant."
+     }
+    },
+    {
+     "label": {
+      "ar": "تحذير",
+      "en": "Heads up"
+     },
+     "text": {
+      "ar": "الكامب من غير موبايل: \"Campers are required to turn in their personal phones.\"",
+      "en": "No phones at camp: \"Campers are required to turn in their personal phones.\""
      }
     }
    ],
@@ -5333,7 +5361,7 @@
     "en": "YES Egypt (Kennedy-Lugar, US Department of State, through AFS Egypt)"
    },
    "url": "https://www.yesprograms.org/countries/egypt",
-   "status": "closed",
+   "status": "tba",
    "eligibility": {
     "birthFrom": "2009-01-01",
     "birthTo": "2012-01-01",
@@ -5432,18 +5460,18 @@
     }
    ],
    "calendar": {
-    "date": "2026-09-15",
+    "date": null,
     "name": {
      "ar": "YES Egypt",
      "en": "YES Egypt"
     },
     "text": {
-     "ar": "15 سبتمبر 2026. الدورة مقفولة.",
-     "en": "15 September 2026. This cycle is closed."
+     "ar": "الدورة الجديدة مش معلنة. آخر دورة سفرها يناير 2027، يعني التقديم عليها قفل.",
+     "en": "New cycle not announced. The last cycle travelled in January 2027, so its applications are closed."
     },
     "status": {
-     "ar": "مقفول",
-     "en": "Closed"
+     "ar": "مفتوح",
+     "en": "Open"
     }
    },
    "prepare": {
@@ -5481,8 +5509,8 @@
     "decision": null
    },
    "coverage": {
-    "ar": "منحة كاملة: تذاكر الطيران والسكن مع أسرة أمريكية ومصروف شهري بسيط والتأمين الصحي وتكاليف الأنشطة.",
-    "en": "Full award: flights, host family in the US, a small monthly allowance, health insurance and programme activities."
+    "ar": "مغطى بالكامل: تذاكر الطيران ذهاب وعودة، وتوجيه ما قبل السفر، والسكن مع عيلة، ومصروف شهري بسيط، والتأمين الصحي، ومصاريف الأنشطة. مش مغطى: الباسبور، والفحوصات والتطعيمات، ومصروف الجيب الزيادة.",
+    "en": "Fully covered: round-trip airfare, pre-departure orientation, host family, a modest monthly stipend, health insurance and programme activities. Not covered: passport, medical examinations and immunisations, extra pocket money."
    }
   },
   {
@@ -5494,7 +5522,7 @@
     "en": "TechGirls (US Department of State)"
    },
    "url": "https://techgirlsglobal.org/apply/eligibility-and-application-2/",
-   "status": "closed",
+   "status": "tba",
    "eligibility": {
     "basis": "none",
     "source": "https://techgirlsglobal.org/apply/eligibility-and-application-2/",
@@ -5575,6 +5603,16 @@
       "ar": "الأسئلة المقالية لازم تكون من كتابة المتقدم نفسه: الصفحة بتقول إن كل الإجابات لازم تكون شغل أصلي من غير مساعدة ذكاء اصطناعي.",
       "en": "The essays have to be the applicant's own work: the page says every answer must be original, without AI help."
      }
+    },
+    {
+     "label": {
+      "ar": "تحذير",
+      "en": "Heads up"
+     },
+     "text": {
+      "ar": "ممنوع الذكاء الاصطناعي: \"Candidates are prohibited from using any artificial intelligence (AI) tool, including but not limited to ChatGPT, to aid in their written responses.\"",
+      "en": "No AI: \"Candidates are prohibited from using any artificial intelligence (AI) tool, including but not limited to ChatGPT, to aid in their written responses.\""
+     }
     }
    ],
    "calendar": {
@@ -5584,12 +5622,12 @@
      "en": "TechGirls"
     },
     "text": {
-     "ar": "دورة 2026 قفلت. مفيش موعد منشور للدورة الجاية.",
-     "en": "The 2026 cycle is closed. No date is published for the next one."
+     "ar": "الدورة الجديدة مش معلنة. صفحة الوزارة بتقول التقديم من نوفمبر لـيناير كل سنة، وصفحة البرنامج لسه بتقول دورة 2026 مقفولة.",
+     "en": "New cycle not announced. The State Department page says applications run November to January each year; the programme page still shows the 2026 cycle as closed."
     },
     "status": {
-     "ar": "مقفول",
-     "en": "Closed"
+     "ar": "مفتوح",
+     "en": "Open"
     }
    },
    "prepare": {
@@ -5627,8 +5665,8 @@
     }
    },
    "coverage": {
-    "ar": "صفحتهم مش ناشرة قائمة بالتغطية.",
-    "en": "Their page does not publish a list of what the award covers."
+    "ar": "صفحة البرنامج مش ناشرة قائمة بالتغطية، فمفيش تأكيد إنها كاملة.",
+    "en": "The programme page does not publish a coverage list, so a full award is not confirmed."
    }
   },
   {
@@ -5819,6 +5857,1570 @@
    "coverage": {
     "ar": "منحة كاملة بتغطي المصاريف والسكن والأكل والكتب وامتحانات IB والتأمين والزي وبدل شخصي.",
     "en": "Full award covering tuition, boarding, meals, books, IB exams, insurance, uniform and a personal allowance."
+   }
+  },
+  {
+   "number": 32,
+   "award": "prize",
+   "type": "competition",
+   "slug": "earth-prize",
+   "name": {
+    "ar": "The Earth Prize",
+    "en": "The Earth Prize"
+   },
+   "url": "https://www.theearthprize.org/competition",
+   "status": "open",
+   "eligibility": {
+    "ageMin": 13,
+    "ageMax": 19,
+    "basis": "entry",
+    "source": "https://www.theearthprize.org/competition",
+    "note": {
+     "ar": "من 13 لـ19 سنة، ولازم يكون المتقدم بيتعلم في مدرسة أو تعليم منزلي أو برنامج تعليمي.",
+     "en": "Aged 13 to 19, and currently in education: a school, home school or another educational programme."
+    }
+   },
+   "money": {
+    "ar": "مجاني. الجوايز فلوس للمشروع، مش مصاريف دراسة.",
+    "en": "Free to enter. The prizes are money to run the project, not study funding."
+   },
+   "coverage": {
+    "ar": "مجاني. سبع جوايز إقليمية × 10 آلاف دولار، وإجمالي الجوايز أكتر من 100 ألف دولار.",
+    "en": "Free. Seven regional prizes of $10,000 each, and more than $100,000 in total prizes."
+   },
+   "who": {
+    "ar": "مفتوح لأي جنسية، ومصر بتقع في إقليم الشرق الأوسط.",
+    "en": "Open to any nationality; Egypt falls in the Middle East region."
+   },
+   "countries": [
+    "online"
+   ],
+   "costs": [
+    "free"
+   ],
+   "fields": [
+    {
+     "label": {
+      "ar": "البلد",
+      "en": "Country"
+     },
+     "text": {
+      "ar": "أونلاين (The Earth Foundation، جنيف).",
+      "en": "Online (The Earth Foundation, Geneva)."
+     }
+    },
+    {
+     "label": {
+      "ar": "الديدلاين",
+      "en": "Deadline"
+     },
+     "text": {
+      "ar": "التسجيل لحد 10 يناير 2027. تسليم المشروع 31 يناير 2027.",
+      "en": "Registration until 10 January 2027. Project submission 31 January 2027."
+     }
+    },
+    {
+     "label": {
+      "ar": "الفلوس في سطر",
+      "en": "Cost at a glance"
+     },
+     "text": {
+      "ar": "مجاني. مفيش رسوم تقديم.",
+      "en": "Free. No entry fee."
+     }
+    },
+    {
+     "label": {
+      "ar": "المطلوب",
+      "en": "What you need"
+     },
+     "text": {
+      "ar": "فرد أو فريق لحد 5 طلبة، من نفس المدرسة أو مدارس مختلفة.",
+      "en": "One student or a team of up to five, from the same school or different schools."
+     }
+    },
+    {
+     "label": {
+      "ar": "الحالة",
+      "en": "Status"
+     },
+     "text": {
+      "ar": "مفتوح.",
+      "en": "Open."
+     }
+    }
+   ],
+   "calendar": {
+    "date": "2027-01-10",
+    "name": {
+     "ar": "The Earth Prize",
+     "en": "The Earth Prize"
+    },
+    "text": {
+     "ar": "التسجيل لحد 10 يناير 2027، وتسليم المشروع 31 يناير 2027",
+     "en": "Registration until 10 January 2027; project submission 31 January 2027"
+    },
+    "status": {
+     "ar": "مفتوح",
+     "en": "Open"
+    },
+    "endsAt": "2027-01-10T23:59:00+02:00"
+   },
+   "fit": {
+    "suits": {
+     "ar": "لو عندك فكرة مشروع بيحل مشكلة بيئية حقيقية، وبتقدر تشتغل في فريق.",
+     "en": "If you have a project idea that solves a real environmental problem and can work in a team."
+    },
+    "weighs": {
+     "ar": "المسابقة بتدور على مشروع بيئة عملي، مش على درجات.",
+     "en": "The competition looks for a practical environmental project, not for grades."
+    },
+    "step": {
+     "ar": "اكتب في صفحة واحدة المشكلة البيئية اللي في مكانك، وإيه اللي فريقك هيعمله فيها.",
+     "en": "Write one page on the environmental problem where you live and what your team would do about it."
+    }
+   },
+   "timeline": {
+    "opens": null,
+    "deadline": {
+     "ar": "10 يناير 2027 للتسجيل، و31 يناير 2027 للمشروع.",
+     "en": "10 January 2027 to register, 31 January 2027 for the project."
+    },
+    "decision": {
+     "ar": "المايو 2027.",
+     "en": "May 2027."
+    }
+   }
+  },
+  {
+   "number": 33,
+   "award": "prize",
+   "type": "competition",
+   "slug": "diamond-challenge",
+   "name": {
+    "ar": "Diamond Challenge",
+    "en": "Diamond Challenge"
+   },
+   "url": "https://diamondchallenge.org/competition/",
+   "status": "open",
+   "eligibility": {
+    "ageMin": 14,
+    "ageMax": 18,
+    "basis": "entry",
+    "source": "https://diamondchallenge.org/competition/",
+    "note": {
+     "ar": "فريق من 2 لـ4 طلبة، من 14 لـ18 سنة، ومعاهم مشرف بالغ 21 سنة أو أكبر. والصفحة بتقول high school students من غير ما تحدد صف، فالأحسن تسألهم قبل التقديم.",
+     "en": "A team of two to four students aged 14 to 18, plus an adult advisor aged 21 or over. The page says high school students without naming a grade, so ask them before you spend time applying."
+    }
+   },
+   "money": {
+    "ar": "مجاني، مفيش رسوم تقديم.",
+    "en": "Free to enter, no application fee."
+   },
+   "coverage": {
+    "ar": "مجاني. إجمالي الجوايز 100 ألف دولار.",
+    "en": "Free. $100,000 in total prizes."
+   },
+   "countries": [
+    "us",
+    "online"
+   ],
+   "costs": [
+    "free"
+   ],
+   "fields": [
+    {
+     "label": {
+      "ar": "البلد",
+      "en": "Country"
+     },
+     "text": {
+      "ar": "أمريكا (Horn Entrepreneurship، جامعة ديلاوير)، أونلاين أو فعاليات محلية.",
+      "en": "United States (Horn Entrepreneurship, University of Delaware); online or local events."
+     }
+    },
+    {
+     "label": {
+      "ar": "الديدلاين",
+      "en": "Deadline"
+     },
+     "text": {
+      "ar": "14 يناير 2027، 5 مساءً بتوقيت الساحل الشرقي = 12 بالليل بتوقيت القاهرة، بداية 15 يناير.",
+      "en": "14 January 2027, 5 pm Eastern = midnight in Cairo, the start of 15 January."
+     }
+    },
+    {
+     "label": {
+      "ar": "الفلوس في سطر",
+      "en": "Cost at a glance"
+     },
+     "text": {
+      "ar": "مجاني، ومفيش رسوم تقديم.",
+      "en": "Free, no application fee."
+     }
+    },
+    {
+     "label": {
+      "ar": "المطلوب",
+      "en": "What you need"
+     },
+     "text": {
+      "ar": "فكرة مكتوبة وفيديو، وبعدين عرض تقديمي. فريق من 2 لـ4 ومشرف بالغ.",
+      "en": "A written idea and a video, then a pitch. A team of two to four and an adult advisor."
+     }
+    },
+    {
+     "label": {
+      "ar": "الحالة",
+      "en": "Status"
+     },
+     "text": {
+      "ar": "مفتوح.",
+      "en": "Open."
+     }
+    }
+   ],
+   "calendar": {
+    "date": "2027-01-14",
+    "name": {
+     "ar": "Diamond Challenge",
+     "en": "Diamond Challenge"
+    },
+    "text": {
+     "ar": "14 يناير 2027، 5 مساءً EST = 12 بالليل بتوقيت القاهرة (بداية 15 يناير)",
+     "en": "14 January 2027, 5 pm EST = midnight in Cairo (the start of 15 January)"
+    },
+    "status": {
+     "ar": "مفتوح",
+     "en": "Open"
+    },
+    "endsAt": "2027-01-15T00:00:00+02:00"
+   },
+   "fit": {
+    "suits": {
+     "ar": "لو عندك فكرة مشروع صغير وتقدر تعرضها في فيديو وتشتغل مع فريق.",
+     "en": "If you have a small business idea, can pitch it on video and work in a team."
+    },
+    "weighs": {
+     "ar": "بيقيّموا الفكرة والتنفيذ والعرض، مش الدرجات.",
+     "en": "They judge the idea, the execution and the pitch, not grades."
+    },
+    "step": {
+     "ar": "اكتب فكرة مشروع في صفحة: المشكلة، الحل، ومين هيدفع.",
+     "en": "Write a one-page venture idea: the problem, the solution and who pays."
+    }
+   },
+   "timeline": {
+    "opens": null,
+    "deadline": {
+     "ar": "14 يناير 2027، 5 مساءً EST.",
+     "en": "14 January 2027, 5 pm EST."
+    },
+    "decision": {
+     "ar": "أبريل 2027.",
+     "en": "April 2027."
+    }
+   }
+  },
+  {
+   "number": 34,
+   "award": "prize",
+   "type": "competition",
+   "slug": "technovation",
+   "name": {
+    "ar": "Technovation Challenge",
+    "en": "Technovation Challenge"
+   },
+   "url": "https://technovationchallenge.org/",
+   "status": "open",
+   "eligibility": {
+    "ageMin": 8,
+    "ageMax": 18,
+    "basis": "entry",
+    "source": "https://technovationchallenge.org/",
+    "note": {
+     "ar": "من 8 لـ18 سنة، وفئة Junior من 13 لـ15. الفريق من طالب واحد لحد 5.",
+     "en": "Ages 8 to 18, with a Junior division for 13 to 15. Teams run from one to five students."
+    }
+   },
+   "money": {
+    "ar": "مجاني.",
+    "en": "Free."
+   },
+   "coverage": {
+    "ar": "مجاني. جوايز ومنح تعليمية للفرق الفايزة.",
+    "en": "Free. Prizes and education grants for the winning teams."
+   },
+   "who": {
+    "ar": "مفتوح لأي جنسية، والتقديم أونلاين.",
+    "en": "Open to any nationality, applied for online."
+   },
+   "countries": [
+    "worldwide",
+    "online"
+   ],
+   "costs": [
+    "free"
+   ],
+   "fields": [
+    {
+     "label": {
+      "ar": "البلد",
+      "en": "Country"
+     },
+     "text": {
+      "ar": "عالمي، أونلاين.",
+      "en": "Worldwide, online."
+     }
+    },
+    {
+     "label": {
+      "ar": "الديدلاين",
+      "en": "Deadline"
+     },
+     "text": {
+      "ar": "التسجيل لحد 11 مارس 2027. التسليم 5 مايو 2027.",
+      "en": "Registration until 11 March 2027. Submission 5 May 2027."
+     }
+    },
+    {
+     "label": {
+      "ar": "الفلوس في سطر",
+      "en": "Cost at a glance"
+     },
+     "text": {
+      "ar": "مجاني.",
+      "en": "Free."
+     }
+    },
+    {
+     "label": {
+      "ar": "المطلوب",
+      "en": "What you need"
+     },
+     "text": {
+      "ar": "تطبيق أو موقع بيحل مشكلة في مجتمعك، وفيديو قصير عن الفكرة.",
+      "en": "An app or a website that solves a problem in your community, plus a short video about it."
+     }
+    },
+    {
+     "label": {
+      "ar": "الحالة",
+      "en": "Status"
+     },
+     "text": {
+      "ar": "مفتوح.",
+      "en": "Open."
+     }
+    }
+   ],
+   "calendar": {
+    "date": "2027-03-11",
+    "name": {
+     "ar": "Technovation",
+     "en": "Technovation"
+    },
+    "text": {
+     "ar": "التسجيل لحد 11 مارس 2027، والتسليم 5 مايو 2027",
+     "en": "Registration until 11 March 2027; submission 5 May 2027"
+    },
+    "status": {
+     "ar": "مفتوح",
+     "en": "Open"
+    },
+    "endsAt": "2027-03-11T23:59:00+02:00"
+   },
+   "fit": {
+    "suits": {
+     "ar": "لو بتعرف تعمل موقع أو تطبيق وعندك فكرة لمشكلة في مدرستك أو شارعك.",
+     "en": "If you can build a site or an app and have an idea about a problem in your school or street."
+    },
+    "weighs": {
+     "ar": "بيقيّموا المشروع التقني وأثره في المجتمع، مش الدرجات.",
+     "en": "They judge the technical project and its community impact, not grades."
+    },
+    "step": {
+     "ar": "اختار مشكلة واحدة في مكانك واكتب إزاي تطبيق هيحلها، وابدأ شاشة واحدة منه.",
+     "en": "Pick one problem where you live, write how an app would solve it, and build one screen of it."
+    }
+   },
+   "timeline": {
+    "opens": {
+     "ar": "12 أكتوبر 2026.",
+     "en": "12 October 2026."
+    },
+    "deadline": {
+     "ar": "التسجيل 11 مارس 2027، والتسليم 5 مايو 2027.",
+     "en": "Registration 11 March 2027; submission 5 May 2027."
+    },
+    "decision": {
+     "ar": "بعد مايو 2027.",
+     "en": "After May 2027."
+    }
+   }
+  },
+  {
+   "number": 35,
+   "award": "prize",
+   "type": "competition",
+   "slug": "ten-years-from-now",
+   "name": {
+    "ar": "Ten Years From Now",
+    "en": "Ten Years From Now"
+   },
+   "url": "https://www.tenyearsfromnow.org/",
+   "status": "open",
+   "eligibility": {
+    "ageMin": 14,
+    "ageMax": 18,
+    "basis": "entry",
+    "source": "https://www.tenyearsfromnow.org/",
+    "note": {
+     "ar": "من 14 لـ18 سنة يوم الإغلاق.",
+     "en": "Aged 14 to 18 on the closing date."
+    }
+   },
+   "money": {
+    "ar": "مجاني.",
+    "en": "Free."
+   },
+   "coverage": {
+    "ar": "مجاني. الجايزة الكبرى 6,000 دولار (Education Award)، و650 دولار لكل فايز في المسار، و300 دولار لتصويت الطلبة.",
+    "en": "Free. The grand prize is a $6,000 Education Award, plus $650 for each track winner and $300 for the student vote."
+   },
+   "countries": [
+    "worldwide",
+    "online"
+   ],
+   "costs": [
+    "free"
+   ],
+   "fields": [
+    {
+     "label": {
+      "ar": "البلد",
+      "en": "Country"
+     },
+     "text": {
+      "ar": "عالمي، أونلاين.",
+      "en": "Worldwide, online."
+     }
+    },
+    {
+     "label": {
+      "ar": "الديدلاين",
+      "en": "Deadline"
+     },
+     "text": {
+      "ar": "الجولة الأولى 28 فبراير 2027، 23:59 UTC = 1:59 صباح 1 مارس بتوقيت القاهرة. الجولة التانية 15 يونيو 2027.",
+      "en": "Round one 28 February 2027, 23:59 UTC = 1:59 am on 1 March in Cairo. Round two 15 June 2027."
+     }
+    },
+    {
+     "label": {
+      "ar": "الفلوس في سطر",
+      "en": "Cost at a glance"
+     },
+     "text": {
+      "ar": "مجاني.",
+      "en": "Free."
+     }
+    },
+    {
+     "label": {
+      "ar": "المطلوب",
+      "en": "What you need"
+     },
+     "text": {
+      "ar": "مقال واحد لحد 1000 كلمة. الذكاء الاصطناعي مسموح للعصف الذهني والبحث والتصحيح، مش للكتابة.",
+      "en": "One essay of up to 1,000 words. AI is allowed for brainstorming, research and editing, not for the writing."
+     }
+    },
+    {
+     "label": {
+      "ar": "الحالة",
+      "en": "Status"
+     },
+     "text": {
+      "ar": "مفتوح.",
+      "en": "Open."
+     }
+    }
+   ],
+   "calendar": {
+    "date": "2027-02-28",
+    "name": {
+     "ar": "Ten Years From Now",
+     "en": "Ten Years From Now"
+    },
+    "text": {
+     "ar": "28 فبراير 2027، 23:59 UTC = 1:59 صباح 1 مارس بتوقيت القاهرة",
+     "en": "28 February 2027, 23:59 UTC = 1:59 am on 1 March in Cairo"
+    },
+    "status": {
+     "ar": "مفتوح",
+     "en": "Open"
+    },
+    "endsAt": "2027-03-01T01:59:00+02:00"
+   },
+   "fit": {
+    "suits": {
+     "ar": "لو بتحب تكتب مقال، ومحتاج مسابقة بمقال واحد بس من غير مشروع ولا فريق.",
+     "en": "If you like writing essays and want a competition that is one essay, with no project and no team."
+    },
+    "weighs": {
+     "ar": "بيقيّموا المقال نفسه وأسلوب التفكير، مش الدرجات.",
+     "en": "They judge the essay and the thinking in it, not grades."
+    },
+    "step": {
+     "ar": "اكتب مقال 600 كلمة عن حياتك بعد عشر سنين، وراجعه بنفسك قبل ما تبعت.",
+     "en": "Write a 600-word essay about your life ten years from now and edit it yourself before sending."
+    }
+   },
+   "timeline": {
+    "opens": null,
+    "deadline": {
+     "ar": "الجولة الأولى 28 فبراير 2027.",
+     "en": "Round one 28 February 2027."
+    },
+    "decision": null
+   }
+  },
+  {
+   "number": 36,
+   "award": "prize",
+   "type": "competition",
+   "slug": "write-the-world",
+   "name": {
+    "ar": "Write the World",
+    "en": "Write the World"
+   },
+   "url": "https://writetheworld.org/competitions",
+   "status": "open",
+   "eligibility": {
+    "ageMin": 13,
+    "ageMax": 19,
+    "basis": "entry",
+    "source": "https://writetheworld.org/competitions",
+    "note": {
+     "ar": "من 13 لـ19 سنة.",
+     "en": "Aged 13 to 19."
+    }
+   },
+   "money": {
+    "ar": "مجاني.",
+    "en": "Free."
+   },
+   "coverage": {
+    "ar": "مجاني. الأول 100 دولار، والتاني 50، وأحسن مراجعة من زميل 50.",
+    "en": "Free. $100 for first place, $50 for second, and $50 for the best peer review."
+   },
+   "countries": [
+    "worldwide",
+    "online"
+   ],
+   "costs": [
+    "free"
+   ],
+   "fields": [
+    {
+     "label": {
+      "ar": "البلد",
+      "en": "Country"
+     },
+     "text": {
+      "ar": "عالمي، أونلاين (كامبريدج، ماساتشوستس).",
+      "en": "Worldwide, online (Cambridge, Massachusetts)."
+     }
+    },
+    {
+     "label": {
+      "ar": "الديدلاين",
+      "en": "Deadline"
+     },
+     "text": {
+      "ar": "مسابقة يناير 2027: من 4 لـ25 يناير. مقال رأي (Op-Ed) من 400 لـ1000 كلمة.",
+      "en": "The January 2027 competition runs 4 to 25 January: an op-ed of 400 to 1,000 words."
+     }
+    },
+    {
+     "label": {
+      "ar": "الفلوس في سطر",
+      "en": "Cost at a glance"
+     },
+     "text": {
+      "ar": "مجاني.",
+      "en": "Free."
+     }
+    },
+    {
+     "label": {
+      "ar": "المطلوب",
+      "en": "What you need"
+     },
+     "text": {
+      "ar": "نوع كتابة مختلف كل شهر، ومسابقة جديدة كل شهر.",
+      "en": "A different kind of writing each month, with a new competition each month."
+     }
+    },
+    {
+     "label": {
+      "ar": "الحالة",
+      "en": "Status"
+     },
+     "text": {
+      "ar": "مفتوح.",
+      "en": "Open."
+     }
+    }
+   ],
+   "calendar": {
+    "date": "2027-01-25",
+    "name": {
+     "ar": "Write the World",
+     "en": "Write the World"
+    },
+    "text": {
+     "ar": "مسابقة يناير: من 4 لـ25 يناير 2027",
+     "en": "January competition: 4 to 25 January 2027"
+    },
+    "status": {
+     "ar": "مفتوح",
+     "en": "Open"
+    },
+    "endsAt": "2027-01-25T23:59:00+02:00"
+   },
+   "fit": {
+    "suits": {
+     "ar": "لو بتكتب شعر أو مقالات أصلًا، ومسابقة شهرية أسهل من مشروع طويل.",
+     "en": "If you already write poems or essays, and a monthly competition suits you better than a long project."
+    },
+    "weighs": {
+     "ar": "بيقيّموا الكتابة نفسها، وفيه مراجعة من زميل.",
+     "en": "They judge the writing itself, and there is peer review."
+    },
+    "step": {
+     "ar": "اكتب مقال رأي 400 كلمة عن حاجة بتشوفها غلط حواليك.",
+     "en": "Write a 400-word op-ed about something you see going wrong around you."
+    }
+   },
+   "timeline": {
+    "opens": {
+     "ar": "4 يناير 2027.",
+     "en": "4 January 2027."
+    },
+    "deadline": {
+     "ar": "25 يناير 2027.",
+     "en": "25 January 2027."
+    },
+    "decision": null
+   }
+  },
+  {
+   "number": 37,
+   "award": "free",
+   "type": "course",
+   "slug": "auc-open-english",
+   "name": {
+    "ar": "AUC Road to College — Open English Access",
+    "en": "AUC Road to College — Open English Access"
+   },
+   "url": "https://www.aucegypt.edu/academics/free-english-courses",
+   "status": "open",
+   "eligibility": {
+    "ageMin": 13,
+    "ageMax": 18,
+    "basis": "entry",
+    "source": "https://www.aucegypt.edu/academics/free-english-courses",
+    "note": {
+     "ar": "مصمم لـ13–18 سنة، وبيقبلوا أعمار وجنسيات تانية.",
+     "en": "Mainly directed at ages 13 to 18, and they accept other ages and nationalities."
+    }
+   },
+   "money": {
+    "ar": "مجاني بالكامل.",
+    "en": "Completely free."
+   },
+   "coverage": {
+    "ar": "مجاني: 12 مستوى، اختبار تحديد مستوى، وبادج بعد كل كورس.",
+    "en": "Free: 12 levels, a placement test, and a badge after each course."
+   },
+   "who": {
+    "ar": "مصمم لطلبة من 13 لـ18 سنة، ومفتوح لأعمار وجنسيات تانية.",
+    "en": "Designed for students aged 13 to 18, open to other ages and nationalities."
+   },
+   "countries": [
+    "egypt",
+    "online"
+   ],
+   "costs": [
+    "free"
+   ],
+   "fields": [
+    {
+     "label": {
+      "ar": "البلد",
+      "en": "Country"
+     },
+     "text": {
+      "ar": "مصر، أونلاين.",
+      "en": "Egypt, online."
+     }
+    },
+    {
+     "label": {
+      "ar": "الديدلاين",
+      "en": "Deadline"
+     },
+     "text": {
+      "ar": "مفتوح، مفيش ديدلاين.",
+      "en": "Open, with no deadline."
+     }
+    },
+    {
+     "label": {
+      "ar": "الفلوس في سطر",
+      "en": "Cost at a glance"
+     },
+     "text": {
+      "ar": "مجاني بالكامل.",
+      "en": "Completely free."
+     }
+    },
+    {
+     "label": {
+      "ar": "المطلوب",
+      "en": "What you need"
+     },
+     "text": {
+      "ar": "اختبار تحديد مستوى، بعدين كورسات بالسرعة اللي تناسبك.",
+      "en": "A placement test, then courses at your own pace."
+     }
+    },
+    {
+     "label": {
+      "ar": "الحالة",
+      "en": "Status"
+     },
+     "text": {
+      "ar": "مفتوح.",
+      "en": "Open."
+     }
+    }
+   ],
+   "calendar": {
+    "date": null,
+    "name": {
+     "ar": "AUC Road to College — Open English Access",
+     "en": "AUC Road to College — Open English Access"
+    },
+    "text": {
+     "ar": "مفتوح، مفيش ديدلاين.",
+     "en": "Open, with no deadline."
+    },
+    "status": {
+     "ar": "مفتوح",
+     "en": "Open"
+    }
+   },
+   "fit": {
+    "suits": {
+     "ar": "لو الإنجليزي أضعف نقطة عندك، وده اللي بيمنعك من التقديم.",
+     "en": "If English is your weakest point and the thing that stops you applying."
+    },
+    "weighs": {
+     "ar": "مفيش اختيار ولا رفض، بتعمل اختبار تحديد مستوى وتبدأ.",
+     "en": "Nothing to be accepted or rejected for: you take a placement test and start."
+    },
+    "step": {
+     "ar": "اعمل اختبار تحديد المستوى، وابدأ من المستوى اللي طلعلك.",
+     "en": "Take the placement test and start at the level it gives you."
+    }
+   },
+   "timeline": {
+    "opens": null,
+    "deadline": {
+     "ar": "مفتوح.",
+     "en": "Open."
+    },
+    "decision": null
+   }
+  },
+  {
+   "number": 38,
+   "award": "prize",
+   "type": "competition",
+   "slug": "blue-planet-awareness",
+   "name": {
+    "ar": "Blue Planet Awareness Contest",
+    "en": "Blue Planet Awareness Contest"
+   },
+   "url": "https://bowseat.org/programs/blue-planet-awareness-contest/how-to-enter/",
+   "status": "open",
+   "eligibility": {
+    "ageMin": 11,
+    "ageMax": 18,
+    "basis": "entry",
+    "source": "https://bowseat.org/programs/blue-planet-awareness-contest/how-to-enter/",
+    "note": {
+     "ar": "من 11 لـ18 سنة، ولازم يكون المتقدم مقيد في إعدادي أو ثانوي أو تعليم منزلي. قسم Junior من 11 لـ14، وقسم Senior من 15 لـ18. طلبة الجامعة مش مؤهلين.",
+     "en": "Ages 11 to 18, enrolled in middle school, high school or home school. Junior division 11 to 14, Senior 15 to 18. Students who have started college are not eligible."
+    }
+   },
+   "money": {
+    "ar": "مجاني بالكامل، مفيش رسوم اشتراك.",
+    "en": "Completely free, no entry fee."
+   },
+   "coverage": {
+    "ar": "جوايز كاش لكل الفئات: 1000 دولار (Gold)، 750 دولار (Silver)، 500 دولار (Bronze)، 250 دولار (Pearl)، 100 دولار (Distinguished Honorable Mention)، 50 دولار (Honorable Mention). مفيش سفر ومفيش منحة دراسة.",
+    "en": "Cash awards in every category: $1,000 Gold, $750 Silver, $500 Bronze, $250 Pearl, $100 Distinguished Honorable Mention, $50 Honorable Mention. No travel and no study scholarship."
+   },
+   "countries": [
+    "online"
+   ],
+   "costs": [
+    "free"
+   ],
+   "fields": [
+    {
+     "label": {
+      "ar": "البلد",
+      "en": "Country"
+     },
+     "text": {
+      "ar": "أونلاين (Bow Seat، بوسطن، أمريكا).",
+      "en": "Online (Bow Seat, Boston, USA)."
+     }
+    },
+    {
+     "label": {
+      "ar": "الديدلاين",
+      "en": "Deadline"
+     },
+     "text": {
+      "ar": "7 يونيو 2027، 11:59 مساءً بتوقيت الساحل الشرقي = 6:59 صباح 8 يونيو بتوقيت القاهرة.",
+      "en": "7 June 2027, 11:59 pm Eastern = 6:59 am on 8 June in Cairo."
+     }
+    },
+    {
+     "label": {
+      "ar": "الفلوس في سطر",
+      "en": "Cost at a glance"
+     },
+     "text": {
+      "ar": "مجاني بالكامل.",
+      "en": "Completely free."
+     }
+    },
+    {
+     "label": {
+      "ar": "المطلوب",
+      "en": "What you need"
+     },
+     "text": {
+      "ar": "عمل فني أو كتابة أو فيلم أو موسيقى أو أداء أو مالتيميديا، وسبع فئات. موضوع 2027 هو Nature of Truth عن التضليل البيئي.",
+      "en": "An artwork, piece of writing, film, music, performance or multimedia piece, in seven categories. The 2027 theme is Nature of Truth, about environmental disinformation."
+     }
+    },
+    {
+     "label": {
+      "ar": "تحذير",
+      "en": "Heads up"
+     },
+     "text": {
+      "ar": "ممنوع الذكاء الاصطناعي: \"The use of AI-generators, like ChatGPT or DALL-E, is considered plagiarism.\" ولازم Adult Sponsor ببياناته.",
+      "en": "No AI: \"The use of AI-generators, like ChatGPT or DALL-E, is considered plagiarism.\" An adult sponsor with their details is required."
+     }
+    },
+    {
+     "label": {
+      "ar": "الحالة",
+      "en": "Status"
+     },
+     "text": {
+      "ar": "مفتوح.",
+      "en": "Open."
+     }
+    }
+   ],
+   "calendar": {
+    "date": "2027-06-07",
+    "name": {
+     "ar": "Blue Planet Awareness Contest",
+     "en": "Blue Planet Awareness Contest"
+    },
+    "text": {
+     "ar": "7 يونيو 2027، 11:59 مساءً EST = 6:59 صباح 8 يونيو بالقاهرة",
+     "en": "7 June 2027, 11:59 pm EST = 6:59 am on 8 June in Cairo"
+    },
+    "status": {
+     "ar": "مفتوح",
+     "en": "Open"
+    },
+    "endsAt": "2027-06-08T06:59:00+02:00"
+   },
+   "fit": {
+    "suits": {
+     "ar": "لو بتحب ترسم أو تكتب أو تعمل فيديو، والموضوع البيئي يهمك.",
+     "en": "If you like drawing, writing or making films, and environmental issues matter to you."
+    },
+    "weighs": {
+     "ar": "بيقيّموا العمل نفسه وأصالته، مش الدرجات.",
+     "en": "They judge the work itself and its originality, not grades."
+    },
+    "step": {
+     "ar": "اعمل عمل واحد عن حقيقة بيئية مزيفة شوفتها، واكتب جنبه مصدرك.",
+     "en": "Make one piece about a false environmental claim you have seen, and write your source next to it."
+    }
+   },
+   "timeline": {
+    "opens": null,
+    "deadline": {
+     "ar": "7 يونيو 2027.",
+     "en": "7 June 2027."
+    },
+    "decision": null
+   }
+  },
+  {
+   "number": 39,
+   "award": "prize",
+   "type": "competition",
+   "slug": "breakthrough-junior",
+   "name": {
+    "ar": "Breakthrough Junior Challenge",
+    "en": "Breakthrough Junior Challenge"
+   },
+   "url": "https://breakthroughjuniorchallenge.org/",
+   "status": "upcoming",
+   "statusLabel": {
+    "ar": "بيفتح 11 مايو 2027",
+    "en": "Opens 11 May 2027"
+   },
+   "eligibility": {
+    "ageMin": 13,
+    "ageMax": 18,
+    "basis": "entry",
+    "source": "https://breakthroughjuniorchallenge.org/",
+    "note": {
+     "ar": "من 13 لـ18 سنة: لازم تكمل 13 يوم 11 مايو، ومتكونش 19 يوم 1 أكتوبر. الصفحة بتقول high school students، بس قواعد المسابقة بتحدد السن بس، فالأحسن تسألهم في إيميل قبل ما تصور.",
+     "en": "Ages 13 to 18: you must be 13 by 11 May and not yet 19 by 1 October. The page says high-school students, but the rules set only the age, so email them before you film."
+    }
+   },
+   "money": {
+    "ar": "مجاني، مفيش رسوم.",
+    "en": "Free, no fee."
+   },
+   "coverage": {
+    "ar": "منحة دراسية 250 ألف دولار للجامعة، و50 ألف للمدرس، و100 ألف لمعمل علوم في مدرستك. الجايزة للجامعة، مش كاش في إيدك، ومش بتغطي سفر.",
+    "en": "A $250,000 post-secondary scholarship, $50,000 for your teacher and $100,000 for a science lab at your school. The prize is a scholarship, not cash in hand, and does not cover travel."
+   },
+   "countries": [
+    "online"
+   ],
+   "costs": [
+    "free"
+   ],
+   "fields": [
+    {
+     "label": {
+      "ar": "البلد",
+      "en": "Country"
+     },
+     "text": {
+      "ar": "أونلاين (Breakthrough Prize Foundation، أمريكا).",
+      "en": "Online (Breakthrough Prize Foundation, USA)."
+     }
+    },
+    {
+     "label": {
+      "ar": "الديدلاين",
+      "en": "Deadline"
+     },
+     "text": {
+      "ar": "التسجيل بيفتح 11 مايو 2027، والتسليم 15 سبتمبر 2027، 11:59 مساءً بتوقيت الساحل الغربي = 9:59 صباح اليوم اللي بعده بالقاهرة. المواعيد دي بتتكرر كل سنة، ودورة 2026 قفلت.",
+      "en": "Registration opens 11 May 2027; submission 15 September 2027, 11:59 pm Pacific = 9:59 am the next day in Cairo. These dates repeat yearly, and the 2026 cycle has closed."
+     }
+    },
+    {
+     "label": {
+      "ar": "الفلوس في سطر",
+      "en": "Cost at a glance"
+     },
+     "text": {
+      "ar": "مجاني.",
+      "en": "Free."
+     }
+    },
+    {
+     "label": {
+      "ar": "المطلوب",
+      "en": "What you need"
+     },
+     "text": {
+      "ar": "فيديو علمي قصير بيشرح فكرة، ومراجعة فيديوهات ناس تانية مشاركة.",
+      "en": "A short science video explaining an idea, plus reviewing other entrants’ videos."
+     }
+    },
+    {
+     "label": {
+      "ar": "الحالة",
+      "en": "Status"
+     },
+     "text": {
+      "ar": "بيفتح 11 مايو 2027.",
+      "en": "Opens 11 May 2027."
+     }
+    }
+   ],
+   "calendar": {
+    "date": "2027-05-11",
+    "name": {
+     "ar": "Breakthrough Junior Challenge",
+     "en": "Breakthrough Junior Challenge"
+    },
+    "text": {
+     "ar": "بيفتح 11 مايو 2027، والتسليم 15 سبتمبر 2027",
+     "en": "Opens 11 May 2027; submission 15 September 2027"
+    },
+    "status": {
+     "ar": "مفتوح",
+     "en": "Open"
+    }
+   },
+   "fit": {
+    "suits": {
+     "ar": "لو بتفهم فكرة علمية وتقدر تشرحها في 3 دقايق قدام كاميرا.",
+     "en": "If you understand a science idea and can explain it in three minutes on camera."
+    },
+    "weighs": {
+     "ar": "بيقيّموا الشرح والوضوح والخيال، مش الدرجات.",
+     "en": "They judge the explanation, clarity and imagination, not grades."
+    },
+    "step": {
+     "ar": "اختار فكرة من منهجك وصور 3 دقايق تشرحها من غير كلام محفوظ.",
+     "en": "Pick an idea from your curriculum and film three minutes explaining it without a script."
+    }
+   },
+   "timeline": {
+    "opens": {
+     "ar": "11 مايو 2027.",
+     "en": "11 May 2027."
+    },
+    "deadline": {
+     "ar": "15 سبتمبر 2027.",
+     "en": "15 September 2027."
+    },
+    "decision": null
+   }
+  },
+  {
+   "number": 40,
+   "award": "full",
+   "type": "program",
+   "slug": "afs-stem-accelerators",
+   "name": {
+    "ar": "AFS Global STEM Accelerators",
+    "en": "AFS Global STEM Accelerators"
+   },
+   "url": "https://afs.org/global-stem/accelerators/",
+   "status": "tba",
+   "eligibility": {
+    "ageMin": 15,
+    "ageMax": 17.5,
+    "basis": "entry",
+    "source": "https://afs.org/global-stem/accelerators/",
+    "note": {
+     "ar": "بنات من 15 لـ17.5 سنة وقت بداية البرنامج، ومفيش شرط صف. الأرقام من آخر دورة منشورة، والدورة الجديدة لسه مش معلنة.",
+     "en": "Girls aged 15 to 17.5 when the programme starts, with no grade requirement. The numbers come from the last published cycle; the new cycle is not announced."
+    }
+   },
+   "money": {
+    "ar": "منحة كاملة، والبرنامج أونلاين من غير سفر.",
+    "en": "Full scholarship; the programme is online with no travel."
+   },
+   "coverage": {
+    "ar": "منحة كاملة 100%، و300 منحة. البرنامج أونلاين، فمفيش سفر ولا سكن.",
+    "en": "A full scholarship, with 300 places. The programme is online, so there is no travel or housing."
+   },
+   "countries": [
+    "online"
+   ],
+   "costs": [
+    "free"
+   ],
+   "fields": [
+    {
+     "label": {
+      "ar": "البلد",
+      "en": "Country"
+     },
+     "text": {
+      "ar": "أونلاين (AFS مع جامعة بنسلفانيا).",
+      "en": "Online (AFS with the University of Pennsylvania)."
+     }
+    },
+    {
+     "label": {
+      "ar": "الديدلاين",
+      "en": "Deadline"
+     },
+     "text": {
+      "ar": "آخر دورة منشورة: التقديم من 13 فبراير لـ15 أبريل، والبرنامج من 30 مايو لـ30 أغسطس. دورة 2027 لسه مش معلنة.",
+      "en": "Last published cycle: applications 13 February to 15 April, programme 30 May to 30 August. The 2027 cycle is not announced."
+     }
+    },
+    {
+     "label": {
+      "ar": "الفلوس في سطر",
+      "en": "Cost at a glance"
+     },
+     "text": {
+      "ar": "منحة كاملة، مفيش رسوم على الطالب.",
+      "en": "Full scholarship, no cost to the student."
+     }
+    },
+    {
+     "label": {
+      "ar": "المطلوب",
+      "en": "What you need"
+     },
+     "text": {
+      "ar": "12 أسبوع أونلاين، حوالي 3–4 ساعات في الأسبوع، ومشروع اجتماعي بتعمله بنفسك.",
+      "en": "Twelve online weeks, about three to four hours a week, and a social project you build yourself."
+     }
+    },
+    {
+     "label": {
+      "ar": "الحالة",
+      "en": "Status"
+     },
+     "text": {
+      "ar": "الدورة الجديدة مش معلنة.",
+      "en": "The new cycle is not announced."
+     }
+    }
+   ],
+   "calendar": {
+    "date": null,
+    "name": {
+     "ar": "AFS Global STEM Accelerators",
+     "en": "AFS Global STEM Accelerators"
+    },
+    "text": {
+     "ar": "الدورة الجديدة مش معلنة. آخر دورة: التقديم من 13 فبراير لـ15 أبريل.",
+     "en": "New cycle not announced. Last cycle: applications 13 February to 15 April."
+    },
+    "status": {
+     "ar": "مفتوح",
+     "en": "Open"
+    }
+   },
+   "fit": {
+    "suits": {
+     "ar": "لو إنجليزيك كويس، وعايزة شهادة من جامعة بنسلفانيا من غير سفر ولا فلوس.",
+     "en": "If your English is solid and you want a University of Pennsylvania certificate with no travel and no cost."
+    },
+    "weighs": {
+     "ar": "بيختاروا بنات عندها اهتمام حقيقي بـ STEM ومشروع مجتمعي.",
+     "en": "They pick girls with a real interest in STEM and a community project."
+    },
+    "step": {
+     "ar": "اكتب مشروع اجتماعي واحد تقدري تعمليه في مدرستك، في صفحة.",
+     "en": "Write one page on a social project you could run in your school."
+    }
+   },
+   "timeline": {
+    "opens": null,
+    "deadline": {
+     "ar": "الدورة الجديدة مش معلنة.",
+     "en": "New cycle not announced."
+    },
+    "decision": null
+   }
+  },
+  {
+   "number": 41,
+   "award": "free",
+   "type": "program",
+   "slug": "experiment-digital",
+   "name": {
+    "ar": "The Experiment Digital — Leadership in STEM",
+    "en": "The Experiment Digital — Leadership in STEM"
+   },
+   "url": "https://www.experiment.org/apply/",
+   "status": "tba",
+   "eligibility": {
+    "ageMin": 14,
+    "ageMax": 19,
+    "basis": "entry",
+    "source": "https://www.experiment.org/apply/",
+    "note": {
+     "ar": "من 14 لـ19 سنة، ومفيش شرط صف. مصر مذكورة بالاسم في منطقة MENA المؤهلة. الأرقام من آخر دورة منشورة.",
+     "en": "Ages 14 to 19, with no grade requirement. Egypt is named in the eligible MENA region. The numbers come from the last published cycle."
+    }
+   },
+   "money": {
+    "ar": "مجاني بالكامل، والبرنامج أونلاين.",
+    "en": "Fully funded, and the programme is online."
+   },
+   "coverage": {
+    "ar": "\"fully funded\" — مجاني بالكامل. مفيش سفر، ومفيش سكن.",
+    "en": "\"Fully funded\". No travel and no housing."
+   },
+   "countries": [
+    "online"
+   ],
+   "costs": [
+    "free"
+   ],
+   "fields": [
+    {
+     "label": {
+      "ar": "البلد",
+      "en": "Country"
+     },
+     "text": {
+      "ar": "أونلاين (World Learning، أمريكا).",
+      "en": "Online (World Learning, USA)."
+     }
+    },
+    {
+     "label": {
+      "ar": "الديدلاين",
+      "en": "Deadline"
+     },
+     "text": {
+      "ar": "آخر دورة على صفحتهم 2025، ومفيش مواعيد 2027 منشورة.",
+      "en": "The last cycle on their page is 2025, and no 2027 dates are published."
+     }
+    },
+    {
+     "label": {
+      "ar": "الفلوس في سطر",
+      "en": "Cost at a glance"
+     },
+     "text": {
+      "ar": "مجاني بالكامل.",
+      "en": "Fully funded."
+     }
+    },
+    {
+     "label": {
+      "ar": "المطلوب",
+      "en": "What you need"
+     },
+     "text": {
+      "ar": "6 أسابيع في الصيف، 2–4 ساعات في الأسبوع، وإنجليزي أساسي وإنترنت.",
+      "en": "Six summer weeks, two to four hours a week, basic English and internet."
+     }
+    },
+    {
+     "label": {
+      "ar": "الحالة",
+      "en": "Status"
+     },
+     "text": {
+      "ar": "الدورة الجديدة مش معلنة.",
+      "en": "The new cycle is not announced."
+     }
+    }
+   ],
+   "calendar": {
+    "date": null,
+    "name": {
+     "ar": "The Experiment Digital",
+     "en": "The Experiment Digital"
+    },
+    "text": {
+     "ar": "الدورة الجديدة مش معلنة. آخر دورة منشورة 2025.",
+     "en": "New cycle not announced. The last published cycle was 2025."
+    },
+    "status": {
+     "ar": "مفتوح",
+     "en": "Open"
+    }
+   },
+   "fit": {
+    "suits": {
+     "ar": "لو عايز تتعلم قيادة ومشروع STEM من غير سفر، وبإنجليزي أساسي.",
+     "en": "If you want leadership and a STEM project without travel, with basic English."
+    },
+    "weighs": {
+     "ar": "بيختاروا طلبة عندهم وقت يلتزموا بيه ومشروع مجتمعي.",
+     "en": "They pick students who can commit the time and have a community project."
+    },
+    "step": {
+     "ar": "اكتب مشروع STEM صغير تقدري تعمليه في مدرستك في 6 أسابيع.",
+     "en": "Write a small STEM project you could run in your school in six weeks."
+    }
+   },
+   "timeline": {
+    "opens": null,
+    "deadline": {
+     "ar": "الدورة الجديدة مش معلنة.",
+     "en": "New cycle not announced."
+    },
+    "decision": null
+   }
+  },
+  {
+   "number": 42,
+   "award": "free",
+   "type": "program",
+   "slug": "yyas",
+   "name": {
+    "ar": "Yale Young African Scholars (YYAS)",
+    "en": "Yale Young African Scholars (YYAS)"
+   },
+   "url": "https://africanscholars.yale.edu/admissions/how-apply",
+   "status": "open",
+   "eligibility": {
+    "ageMin": 14,
+    "ageMax": 18,
+    "basis": "entry",
+    "source": "https://africanscholars.yale.edu/admissions/how-apply",
+    "note": {
+     "ar": "من 14 لـ18 سنة يوم 15 يوليو 2027، ولازم تكون في الصف 10 أو 11 (أولى أو تانية ثانوي)، ومش في آخر سنة ثانوي. ومواطن أو مقيم دائم في دولة أفريقية وبتدرس فيها.",
+     "en": "Aged 14 to 18 on 15 July 2027, in grade 10 or 11, and not in your final year of secondary school. A citizen or permanent resident of an African country, studying there."
+    }
+   },
+   "money": {
+    "ar": "مجاني: \"there is no tuition cost to participate in the Program. YYAS is free for all admitted students.\"",
+    "en": "Free: \"there is no tuition cost to participate in the Program. YYAS is free for all admitted students.\""
+   },
+   "coverage": {
+    "ar": "مجاني بالكامل لكل اللي بيتقبلوا. ورشة أونلاين 6 أيام، وسوميت 9 أيام في رواندا.",
+    "en": "Free for everyone admitted: a six-day online workshop and a nine-day summit in Rwanda."
+   },
+   "who": {
+    "ar": "مواطن أو مقيم دائم في دولة أفريقية، وبتدرس فيها. مصر دولة أفريقية.",
+    "en": "A citizen or permanent resident of an African country, studying there. Egypt is an African country."
+   },
+   "countries": [
+    "multiple"
+   ],
+   "costs": [
+    "free"
+   ],
+   "fields": [
+    {
+     "label": {
+      "ar": "البلد",
+      "en": "Country"
+     },
+     "text": {
+      "ar": "أونلاين 6 أيام + سوميت في رواندا 9 أيام.",
+      "en": "Six days online plus a nine-day summit in Rwanda."
+     }
+    },
+    {
+     "label": {
+      "ar": "الديدلاين",
+      "en": "Deadline"
+     },
+     "text": {
+      "ar": "20 يناير 2027، 11:59 مساءً بتوقيت الساحل الشرقي = 6:59 صباح 21 يناير بتوقيت القاهرة.",
+      "en": "20 January 2027, 11:59 pm Eastern = 6:59 am on 21 January in Cairo."
+     }
+    },
+    {
+     "label": {
+      "ar": "الفلوس في سطر",
+      "en": "Cost at a glance"
+     },
+     "text": {
+      "ar": "مجاني بالكامل.",
+      "en": "Free for everyone admitted."
+     }
+    },
+    {
+     "label": {
+      "ar": "المطلوب",
+      "en": "What you need"
+     },
+     "text": {
+      "ar": "الورشة 15–20 يوليو 2027، والسوميت 7–15 أغسطس 2027.",
+      "en": "The workshop runs 15 to 20 July 2027; the summit 7 to 15 August 2027."
+     }
+    },
+    {
+     "label": {
+      "ar": "الحالة",
+      "en": "Status"
+     },
+     "text": {
+      "ar": "مفتوح.",
+      "en": "Open."
+     }
+    }
+   ],
+   "calendar": {
+    "date": "2027-01-20",
+    "name": {
+     "ar": "Yale Young African Scholars",
+     "en": "Yale Young African Scholars"
+    },
+    "text": {
+     "ar": "20 يناير 2027، 11:59 مساءً EST = 6:59 صباح 21 يناير بالقاهرة",
+     "en": "20 January 2027, 11:59 pm EST = 6:59 am on 21 January in Cairo"
+    },
+    "status": {
+     "ar": "مفتوح",
+     "en": "Open"
+    },
+    "endsAt": "2027-01-21T06:59:00+02:00"
+   },
+   "fit": {
+    "suits": {
+     "ar": "لو في أولى أو تانية ثانوي وعندك إنجليزي وتفكير في التقديم لجامعة برة.",
+     "en": "If you are in grade 10 or 11 with solid English and are thinking about university abroad."
+    },
+    "weighs": {
+     "ar": "بيختاروا طلبة عندهم دافع أكاديمي واضح.",
+     "en": "They pick students with clear academic drive."
+    },
+    "step": {
+     "ar": "اكتب صفحة عن نشاط عملته في مدرستك وإيه اللي اتعلمته منه.",
+     "en": "Write one page about an activity you ran at school and what you learned from it."
+    }
+   },
+   "timeline": {
+    "opens": {
+     "ar": "الدورة العادية بتبدأ بعد قفل Early Action في 20 أكتوبر 2026.",
+     "en": "Regular decision opens after the Early Action deadline of 20 October 2026."
+    },
+    "deadline": {
+     "ar": "20 يناير 2027.",
+     "en": "20 January 2027."
+    },
+    "decision": null
+   }
+  },
+  {
+   "number": 43,
+   "award": "prize",
+   "type": "competition",
+   "slug": "blue-ocean",
+   "name": {
+    "ar": "Blue Ocean Student Entrepreneur Competition",
+    "en": "Blue Ocean Student Entrepreneur Competition"
+   },
+   "url": "https://blueoceancompetition.org/register/",
+   "status": "open",
+   "eligibility": {
+    "ageMin": 14,
+    "ageMax": 18,
+    "basis": "entry",
+    "source": "https://blueoceancompetition.org/register/",
+    "note": {
+     "ar": "طالب ثانوي وقت التسجيل. ولو بتتعلم في البيت، من 14 لـ18 سنة. إعدادي مش داخل في وصفهم، فتنفع من أولى ثانوي.",
+     "en": "A high-school student when registering. If you are home schooled, ages 14 to 18. Preparatory stage is not covered by their wording, so it starts at grade 10."
+    }
+   },
+   "money": {
+    "ar": "مجاني: \"The competition is completely free.\"",
+    "en": "Free: \"The competition is completely free.\""
+   },
+   "coverage": {
+    "ar": "جوايز بقيمة 1000 دولار، 750 دولار، 500 دولار، وجايزة تصويت الجمهور (Popular Choice) بقيمة 750 دولار، وست جوايز إقليمية بقيمة 500 دولار، منها جايزة لأفريقيا والشرق الأوسط.",
+    "en": "Prizes of $1,000, $750 and $500, a $750 Popular Choice award, and six regional prizes of $500, including Africa and the Middle East."
+   },
+   "countries": [
+    "online"
+   ],
+   "costs": [
+    "free"
+   ],
+   "fields": [
+    {
+     "label": {
+      "ar": "البلد",
+      "en": "Country"
+     },
+     "text": {
+      "ar": "أونلاين، عالمي.",
+      "en": "Online, worldwide."
+     }
+    },
+    {
+     "label": {
+      "ar": "الديدلاين",
+      "en": "Deadline"
+     },
+     "text": {
+      "ar": "21 فبراير 2027، منتصف الليل بتوقيت القاهرة.",
+      "en": "21 February 2027, midnight Cairo time."
+     }
+    },
+    {
+     "label": {
+      "ar": "الفلوس في سطر",
+      "en": "Cost at a glance"
+     },
+     "text": {
+      "ar": "مجاني.",
+      "en": "Free."
+     }
+    },
+    {
+     "label": {
+      "ar": "المطلوب",
+      "en": "What you need"
+     },
+     "text": {
+      "ar": "كورس مجاني صغير + فيديو بيزنس 5 دقايق. فردي أو فريق لحد 5، وكل واحد في الفريق بيسجل لوحده.",
+      "en": "A short free course plus a five-minute business video. Alone or in a team of up to five, and each member registers separately."
+     }
+    },
+    {
+     "label": {
+      "ar": "الحالة",
+      "en": "Status"
+     },
+     "text": {
+      "ar": "مفتوح.",
+      "en": "Open."
+     }
+    }
+   ],
+   "calendar": {
+    "date": "2027-02-21",
+    "name": {
+     "ar": "Blue Ocean",
+     "en": "Blue Ocean"
+    },
+    "text": {
+     "ar": "21 فبراير 2027، منتصف الليل بتوقيت القاهرة",
+     "en": "21 February 2027, midnight Cairo time"
+    },
+    "status": {
+     "ar": "مفتوح",
+     "en": "Open"
+    },
+    "endsAt": "2027-02-21T23:59:00+02:00"
+   },
+   "fit": {
+    "suits": {
+     "ar": "لو عندك فكرة مشروع بيحل مشكلة في البحر أو البيئة، وتقدر تعرضها في 5 دقايق.",
+     "en": "If you have a venture idea that helps the ocean or the environment and can pitch it in five minutes."
+    },
+    "weighs": {
+     "ar": "بيقيّموا الفكرة والجدوى والعرض، مش الدرجات.",
+     "en": "They judge the idea, its viability and the pitch, not grades."
+    },
+    "step": {
+     "ar": "اكتب فكرة في صفحة: المشكلة البحرية، الحل، ومين هيدفع.",
+     "en": "Write a one-page idea: the ocean problem, the solution and who pays."
+    }
+   },
+   "timeline": {
+    "opens": null,
+    "deadline": {
+     "ar": "21 فبراير 2027.",
+     "en": "21 February 2027."
+    },
+    "decision": null
    }
   }
  ],
@@ -6287,5 +7889,63 @@
  "aidNote": {
   "ar": "المساعدات على حسب الحاجة (need-based) مش منحة كاملة لكل واحد. المدارس بتقول إنها بتغطي الحاجة الكاملة للطلبة اللي بتقبلهم، بس القبول نفسه هو الصعب، ومفيش حاجة بتضمن إن كل متقدم بياخد 100%. إنك تقدم، أو إنك تكتب إن وضع البيت صعب، مش معناه إنك هتاخد منحة كاملة.\n\nوالمنحة الكاملة (full scholarship) غير الجزئية (partial). الكاملة بتغطي التكاليف اللي الجهة بتسميها: ساعات الدراسة بس، وساعات الدراسة مع السكن والأكل. الجزئية بتغطي جزء منها. الطيران والتأمين والفيزا والمصروف الشخصي مش مضمونين في أي من الاتنين إلا لو صفحة الجهة قالت كده، وكل فرصة هنا مكتوب تحتها بتغطي إيه.",
   "en": "Need-based aid is not a full scholarship for every applicant. Schools say they meet the full need of the students they admit, but admission itself is the hard part, and nothing guarantees an applicant 100%. Applying, or saying your family situation is difficult, does not mean you will get a full award.\n\nA full scholarship is not a partial one. Full covers the costs the organisation names: sometimes tuition only, sometimes tuition with room and board. Partial covers part of it. Flights, insurance, visa and pocket money are not included in either unless the page says so, and every entry here states what its award covers."
- }
+ },
+ "rejected": [
+  {
+   "name": "International Essay Contest for Young People (Goi Peace Foundation)",
+   "reason": {
+    "ar": "اتلغت خلاص: \"we are hereby ending the International Essay Contest for Young People, with 2024 being the final year of the program.\"",
+    "en": "Ended: \"we are hereby ending the International Essay Contest for Young People, with 2024 being the final year of the program.\""
+   }
+  },
+  {
+   "name": "English Access Microscholarship (AMIDEAST مصر)",
+   "reason": {
+    "ar": "مجانية لـ13–20 سنة، بس مقفولة دلوقتي: \"We are not currently accepting applications.\"",
+    "en": "Free for ages 13 to 20, but closed right now: \"We are not currently accepting applications.\""
+   }
+  },
+  {
+   "name": "African Science Academy (غانا)",
+   "reason": {
+    "ar": "منحها حسب دخل الأسرة مش مضمونة: \"Means-tested scholarships and bursaries are available to all students\"، والرسوم مش متنازل عنها لكل حد.",
+    "en": "Its awards are means-tested, not guaranteed: \"Means-tested scholarships and bursaries are available to all students\", and fees are not waived for everyone."
+   }
+  },
+  {
+   "name": "Yale Young Global Scholars (YYGS)",
+   "reason": {
+    "ar": "فيها مصاريف، والمساعدة المالية مش مضمونة لكل حد.",
+    "en": "It has fees, and financial aid is not guaranteed for everyone."
+   }
+  },
+  {
+   "name": "Rise (Schmidt Futures + Rhodes Trust)",
+   "reason": {
+    "ar": "مفيش مواعيد دورة 2027 على الموقع الرسمي، والمساعدة فيها need-based مش مضمونة.",
+    "en": "No 2027 dates on the official site, and its help is need-based, not guaranteed."
+   }
+  },
+  {
+   "name": "Zayed Sustainability Prize — Global High Schools",
+   "reason": {
+    "ar": "المدرسة هي اللي بتقدم، مش الطالب.",
+    "en": "The school applies, not the student."
+   }
+  },
+  {
+   "name": "UWC (لجنة مصر الوطنية)",
+   "reason": {
+    "ar": "ميعاد التقديم في نوفمبر عدّى، والدورة الجاية نوفمبر 2027.",
+    "en": "The November application window has passed; the next is November 2027."
+   }
+  },
+  {
+   "name": "Kode With Klossy / Girls Who Code / Congressional App Challenge",
+   "reason": {
+    "ar": "أمريكا بس.",
+    "en": "United States only."
+   }
+  }
+ ]
 }

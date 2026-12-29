@@ -305,7 +305,7 @@
    "en": ""
   },
   "deadlineFrom": "2026-12-25",
-  "money": "صفحتهم مش ناشرة تفاصيل تغطية المنحة."
+  "money": "«The YES program provides: round-trip airfare from your home country to the United States; the cost of a Pre-Departure Orientation; placement with a U.S. host family; a modest monthly stipend; health insurance; and the cost of program activities and materials.»"
  },
  "techgirls": {
   "age": "«Are between the ages of 15 and 17 at the start of the exchange on July 11, 2026» و«Born on or between July 12, 2008 and July 11, 2011»",
@@ -316,6 +316,126 @@
    "en": ""
   },
   "deadlineFrom": "2026-12-25",
-  "money": "صفحتهم مش ناشرة تفاصيل تغطية المنحة."
+  "money": "صفحة البرنامج مش ناشرة قائمة تغطية."
+ },
+ "earth-prize": {
+  "age": "«Participants must be between the ages of 13 and 19 at the time of competition, and be currently receiving education through a school, homeschool arrangement, or other educational programme.»",
+  "grades": "صفحتهم مش ناشرة شرط صف.",
+  "deadline": "«Registration for The Earth Prize 2027 is open until 10th of January 2027.»",
+  "money": "«Each of the seven Regional Winners is awarded USD 10,000 to implement their project.»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "diamond-challenge": {
+  "age": "«Teams must consist of 2-4 high school students aged 14-18 at the submission deadline.»",
+  "grades": "صفحتهم مش ناشرة شرط صف بالاسم، ومكتوب high school students بس.",
+  "deadline": "«January 14 | Submission Deadline (5PM EST)»",
+  "money": "«$100K prize pool»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "technovation": {
+  "age": "«The Technovation Challenge competition is free and open to all students ages 8-18.»",
+  "grades": "صفحتهم مش ناشرة شرط صف.",
+  "deadline": "«Students and Mentors may register between October 12, 2026 and March 11, 2027.»",
+  "money": "«All teams must submit by May 5, 2027 5pm PDT»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "ten-years-from-now": {
+  "age": "«Free to enter · Worldwide · Ages 14–18»",
+  "grades": "صفحتهم مش ناشرة شرط صف.",
+  "deadline": "«Deadline Round 1: 28 February 2027, 23:59 UTC.»",
+  "money": "«Grand Prize ... $6,000 Ten Years From Now Education Award»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "write-the-world": {
+  "age": "«Write the World’s free monthly competitions for teen writers (ages 13-19)»",
+  "grades": "صفحتهم مش ناشرة شرط صف.",
+  "deadline": "«Competition Opens: Mon, Jan 4, 2027 ... Competition Closes: Mon, Jan 25, 2027»",
+  "money": "صفحتهم مش ناشرة تفاصيل تغطية الجوايز في الصفحة اللي اتقرت.",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "auc-open-english": {
+  "age": "«The courses are mainly directed to students aged 13-18»",
+  "grades": "صفحتهم مش ناشرة شرط صف.",
+  "deadline": "مفتوح، مفيش ديدلاين منشور.",
+  "money": "«AUC Road to College program is your free online gateway to independent English-language learning»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "blue-planet-awareness": {
+  "age": "«This is an international Contest and is open to students ages 11-18 who are enrolled in middle school or high school (or the homeschool equivalent) worldwide.»",
+  "grades": "«Students ages 11-14 may enter the Junior Division. Students ages 15-18 may enter the Senior Division.»",
+  "deadline": "«All submissions must be received by June 7, 2027, at 11:59 PM Eastern Time (ET).»",
+  "money": "«Cash awards are presented to winners in all of the categories at both the Junior and Senior Division levels.»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "breakthrough-junior": {
+  "age": "«individuals between the ages of 13 and 18 may participate.»",
+  "grades": "صفحتهم مش ناشرة شرط صف، ومكتوب high-school students بس.",
+  "deadline": "«Application Submission Deadline September 15 ... 11:59 PM Pacific Daylight Time»",
+  "money": "«$250,000 Post-secondary scholarship» + «$50,000 Prize for your teacher» + «$100,000 Breakthrough Science Lab»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "afs-stem-accelerators": {
+  "age": "«Over 12 weeks, girls worldwide (ages 15-17.5) engage in a hands-on curriculum»",
+  "grades": "صفحتهم مش ناشرة شرط صف.",
+  "deadline": "«13 February, 2026: Application opens» و «15 April, 2026: Application closes»",
+  "money": "«An extraordinary, full scholarship program» و «The program is available only via scholarship award.»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "experiment-digital": {
+  "age": "«Are between the ages of 14–19 years old»",
+  "grades": "صفحتهم مش ناشرة شرط صف.",
+  "deadline": "مفيش مواعيد 2027 منشورة؛ آخر دورة على الصفحة 2025.",
+  "money": "«This fully funded six-week summer virtual experience»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "yyas": {
+  "age": "«You must be between the ages of 14-18 years old on the first day of the program (July 15) in 2027»",
+  "grades": "«You must be a current 10th or 11th grade student (or the international equivalents).»",
+  "deadline": "«Application Deadline | 11:59 PM ET on 20 January 2027»",
+  "money": "«there is no tuition cost to participate in the Program. YYAS is free for all admitted students.»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
+ },
+ "blue-ocean": {
+  "age": "«open to students around the world who are at the high school or equivalent pre-university level»",
+  "grades": "«If you’re homeschooled, you’re welcome too. You can compete if you’re between 14 and 18 years old.»",
+  "deadline": "«Submit your pitch by February 21, 2027 at midnight in the time zone where you are located.»",
+  "money": "«The competition is completely free.»",
+  "changed": {
+   "ar": "",
+   "en": ""
+  }
  }
 }

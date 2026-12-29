@@ -82,6 +82,13 @@ html[lang="ar"] .kicker{letter-spacing:0;text-transform:none;font-size:.86rem}
 .why-text p{margin:0 0 12px;font-size:clamp(1rem,1.7vw,1.16rem)}
 .why-text p:first-child{font-weight:700;margin-block-end:14px}
 .epigraph-by{margin:12px 0 0;font-size:.84rem;font-weight:400;color:var(--muted);letter-spacing:.01em}
+.rejected{margin-block-start:36px;padding-block-start:22px;border-block-start:1px solid var(--line)}
+.rejected h2{font-size:var(--fs-h3);margin:0 0 6px}
+.rejected-intro{margin:0 0 14px;font-size:var(--fs-sm);color:var(--muted);max-inline-size:60ch;line-height:1.7}
+.rejected ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.rejected li{display:grid;gap:3px;padding:10px 12px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.rejected li b{font-size:.92rem}
+.rejected li span{font-size:.85rem;color:var(--muted);line-height:1.6}
 .sources{display:grid;gap:14px;margin-block-start:18px}
 .src{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
 .src h2{margin:0;font-size:1.02rem;line-height:1.4}
@@ -235,6 +242,8 @@ html[lang="ar"] .timeline-rows dt{letter-spacing:0;font-size:.83rem}
 .badge::before{content:"";inline-size:6px;block-size:6px;border-radius:50%;background:currentColor;flex:none}
 .badge.open{color:var(--green);background:var(--wash)}
 .badge.ineligible{color:var(--amber);background:var(--amber-wash);border-color:var(--amber-line)}
+.badge.upcoming{background:var(--amber-wash);border-color:var(--amber-line);color:var(--amber)}
+.badge.tba{background:var(--sand);border-color:var(--line);color:var(--grey)}
 .badge.closed{color:var(--grey);background:var(--sand)}
 .school-card h2{font-size:var(--fs-h3);margin-block:14px 4px;text-wrap:wrap;line-height:1.35}
 .country{font-size:var(--fs-xs);color:var(--muted);padding-block:0 14px;line-height:1.45;margin:0}
