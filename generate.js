@@ -171,7 +171,7 @@ const desc = {
   calendar:b(clip(db.calendarIntro.ar),clip(db.calendarIntro.en)),
   about:b('مين عمل الموقع، ومصدر كل رقم فيه، وطريقة التصحيح.','Who made the site, where every figure comes from, and how to send a correction.'),
   start:b(clip(db.startHere.intro.ar),clip(db.startHere.intro.en)),
-  help:b('مشاكل حصلت فعلًا مع ناس بنقدّم معاهم، وكل واحدة وحلها: مين المسؤول والوقت اللي بتاخده.','Real problems that happened to people applying, each with its fix, who is responsible and how long it takes.')
+  help:b('مشاكل حصلت فعلًا مع ناس بنقدّم معاهم، وكل واحدة وحلها ومين المسؤول.','Real problems that happened to people applying, each with its fix and who is responsible.')
 };
 // One complete opportunity card straight under the numbers, so a first-time reader
 // meets a real entry before the filters. Same card component as the list page.
@@ -377,7 +377,7 @@ const stepBody = (step,l) => `<div class="readable">${step.decision?`<p class="g
 save('start.html','start',sections.start,'',desc.start,l=>`${titleBlock(db.startHere.kicker[l],db.startHere.title[l],db.startHere.intro[l])}${start(l)}<ol class="steps">${db.startHere.sections.map((step,i)=>`<li class="step${i===0?' is-first':''}" id="step-${step.id}-${l}"><h2><span class="step-no" aria-hidden="true">${i+1}</span>${esc(step.heading[l])}</h2>${stepBody(step,l)}${step.templates?`<div class="templates">${step.templates.map((t,j)=>`<figure class="template"><figcaption>${esc(t.when[l])}</figcaption><pre dir="ltr" lang="en">${esc(t.body)}</pre><button type="button" class="button secondary copy" data-copy data-label="${esc(b('انسخ الرسالة','Copy message')[l])}" data-copied="${esc(b('اتنسخت','Copied')[l])}">${b('انسخ الرسالة','Copy message')[l]}</button></figure>`).join('')}</div>`:''}</li>`).join('')}</ol>${note(l)}`);
 
 // Real cases only: a problem as it happened, its fix, who is responsible, and how long it takes.
-const problemCard = (p,l) => `<article class="case" id="case-${esc(p.id)}"><h2>${esc(p.title[l])}</h2><p class="case-from">${esc(p.from[l])}</p><dl class="case-rows"><div><dt>${b('المشكلة زي ما حصلت بالظبط','The problem, exactly as it happened')[l]}</dt><dd>${esc(p.story[l])}</dd></div><div><dt>${b('الحل','The fix')[l]}</dt><dd><ol class="case-fixes">${p.solutions[l].map(t=>`<li>${esc(t)}</li>`).join('')}</ol></dd></div><div><dt>${b('مين المسؤول','Who is responsible')[l]}</dt><dd>${esc(p.who[l])}</dd></div><div><dt>${b('الوقت اللي بتاخده','How long it takes')[l]}</dt><dd>${esc(p.time[l])}</dd></div></dl></article>`;
+const problemCard = (p,l) => `<article class="case" id="case-${esc(p.id)}"><h2>${esc(p.title[l])}</h2><p class="case-from">${esc(p.from[l])}</p><dl class="case-rows"><div><dt>${b('المشكلة زي ما حصلت بالظبط','The problem, exactly as it happened')[l]}</dt><dd>${esc(p.story[l])}</dd></div><div><dt>${b('الحل','The fix')[l]}</dt><dd><ol class="case-fixes">${p.solutions[l].map(t=>`<li>${esc(t)}</li>`).join('')}</ol></dd></div><div><dt>${b('مين المسؤول','Who is responsible')[l]}</dt><dd>${esc(p.who[l])}</dd></div></dl></article>`;
 const problemForm = l => {
   const cfg = db.correction;
   if (!cfg || !cfg.enabled || !cfg.endpoint) return '';
