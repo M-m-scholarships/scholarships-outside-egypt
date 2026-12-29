@@ -150,15 +150,17 @@ const startRef = t => String(t).replace(/\{\{([a-z0-9-]+)\}\}/g, (m, slug) => {
   if (!hit) throw new Error(`startHere cites an unknown entry: {{${slug}}}`);
   return hit.url;
 });
-const freeCount = schools.filter(s => (s.costs||[]).includes('free')).length;
-const countryCount = new Set(schools.flatMap(s => s.countries||[])).size;
-function factsStrip(l) {
-  const rows = [
-    [`${schools.length}`, b('فرصة','opportunities')[l]],
-    [`${freeCount}`, b('من غير رسوم ولا امتحان مدفوع','with no fees and no paid test')[l]],
-    [`${countryCount}`, b('بلد','countries')[l]]
-  ];
-  return `<section class="facts" aria-label="${esc(b('أرقام الموقع','The site in numbers')[l])}">${rows.map(([v,k])=>`<div class="fact"><span class="fact-value">${esc(v)}</span><span class="fact-label">${esc(k)}</span></div>`).join('')}</section>`;
+// The nearest deadline that is actually still ahead, instead of a count of entries.
+function nextDeadline(l) {
+  const now = new Date();
+  const ahead = schools
+    .filter(s => s.calendar && s.calendar.date && s.status !== 'closed')
+    .map(s => ({s, at: new Date(s.calendar.endsAt || `${s.calendar.date}T23:59:00`)}))
+    .filter(x => x.at > now)
+    .sort((a, b) => a.at - b.at);
+  if (!ahead.length) return '';
+  const s = ahead[0].s;
+  return `<section class="next-deadline" data-next-deadline aria-label="${esc(b('أقرب ديدلاين','Next deadline')[l])}"><p class="nd-kicker">${b('أقرب ديدلاين','Next deadline')[l]}</p><p class="nd-name">${local(schoolHref('', s.slug), esc(s.calendar.name[l]))}</p><p class="nd-date">${esc(s.calendar.text[l])}</p><p class="nd-count">${countdown(s)}</p></section>`;
 }
 const desc = {
   index:b(clip(db.tagline.ar),clip(db.tagline.en)),
@@ -170,7 +172,7 @@ const desc = {
 };
 // One complete opportunity card straight under the numbers, so a first-time reader
 // meets a real entry before the filters. Same card component as the list page.
-save('index.html','index',db.title,'',desc.index,l=>`<section class="hero"><div class="hero-copy"><div class="hero-head"><span class="hero-mark" aria-hidden="true">${MARK_SVG.replaceAll('b-knob','b-knob-hero')}</span><p class="kicker">${b(`دليل التقديم · ${schools.length} فرصة`,`Application guide · ${schools.length} opportunities`)[l]}</p></div><h1 class="brand-h1">${esc(NAME[l])}</h1><p class="hero-lead">${rich(db.tagline[l])}</p></div><div class="actions hero-actions">${local('start.html',`${b('ابدأ من هنا','Start here')[l]}${ARROW}`,'button cta')}${local('opportunities.html',b('شوف الفرص','Explore all opportunities')[l],'button secondary')}${local('calendar.html',b('شوف الديدلاينز','View deadlines')[l],'button secondary')}</div></section><div class="front">${factsStrip(l)}</div><section class="epigraph"><p class="statement">${esc(db.statement[l])}</p>${db.aboutOpening?`<p class="epigraph-by">${esc(db.aboutOpening[l].split('\n\n')[0])}</p>`:''}</section><p class="inside-line">${b('جوه كمان: الفلوس، والشروط، والخطة، والرسايل.','Also inside: the money, the requirements, the plan, and the ready-to-send emails.')[l]} ${local('guides.html',b('دليل التقديم','Application guide')[l],'inside-link')}</p>`);
+save('index.html','index',db.title,'',desc.index,l=>`<section class="hero"><div class="hero-copy"><div class="hero-head"><span class="hero-mark" aria-hidden="true">${MARK_SVG.replaceAll('b-knob','b-knob-hero')}</span><p class="kicker">${b(`دليل التقديم · ${schools.length} فرصة`,`Application guide · ${schools.length} opportunities`)[l]}</p></div><h1 class="brand-h1">${esc(NAME[l])}</h1><p class="hero-lead">${rich(db.tagline[l])}</p></div><div class="actions hero-actions">${local('start.html',`${b('ابدأ من هنا','Start here')[l]}${ARROW}`,'button cta')}${local('opportunities.html',b('شوف الفرص','Explore all opportunities')[l],'button secondary')}${local('calendar.html',b('شوف الديدلاينز','View deadlines')[l],'button secondary')}</div></section><div class="front">${nextDeadline(l)}</div><section class="epigraph"><p class="statement">${esc(db.statement[l])}</p>${db.aboutOpening?`<p class="epigraph-by">${esc(db.aboutOpening[l].split('\n\n')[0])}</p>`:''}</section><p class="inside-line">${b('جوه كمان: الفلوس، والشروط، والخطة، والرسايل.','Also inside: the money, the requirements, the plan, and the ready-to-send emails.')[l]} ${local('guides.html',b('دليل التقديم','Application guide')[l],'inside-link')}</p>`);
 function pick(k,label,items,l) {
   return `<label>${esc(label[l])}<select name="${k}"><option value="">${b('الكل','All')[l]}</option>${Object.entries(items).map(([key,v])=>`<option value="${key}">${esc(v[l])}</option>`).join('')}</select></label>`;
 }

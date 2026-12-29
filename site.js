@@ -81,6 +81,57 @@
     });
     const clean = x => x.normalize('NFKD').toLowerCase().replace(/\p{M}|\u0640/gu,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/[’‘]/g,"'").trim();
     for (const card of document.querySelectorAll('[data-school]')) card.searchText = clean(card.dataset.search);
+    const counts = [...document.querySelectorAll('[data-countdown]')];
+    const badges = [...document.querySelectorAll('[data-status-badge]')];
+    const paintDeadlines = () => {
+      for (const el of counts) {
+        if (!el.dataset.date) continue;
+        const lang = el.closest('[data-language]').lang === 'en' ? 'en' : 'ar';
+        const state = deadlineState(el.dataset.date, el.dataset.ends);
+        // A passed deadline already reads closed in its badge, so the countdown line goes
+        // quiet rather than repeating the state in the same row.
+        const wrap = el.closest('.card-count, .deadline-count');
+        el.hidden = state.passed;
+        if (wrap) wrap.hidden = state.passed;
+        const nd = el.closest('[data-next-deadline]');
+        if (nd) nd.hidden = state.passed;
+        el.textContent = state.passed ? '' : countText(state, lang);
+        el.classList.toggle('passed', state.passed);
+        const soon = !state.passed && state.days <= 7;
+        el.classList.toggle('soon', soon);
+        const block = el.closest('.card-deadline, .detail-deadline');
+        if (block) block.classList.toggle('soon', soon);
+        const row = el.closest('li');
+        if (row) row.classList.toggle('past', state.passed);
+      }
+      for (const el of badges) {
+        // A badge and a countdown in the same block are one deadline. The badge reads the
+        // countdown's own date, so the two can never show different states.
+        const scope = el.closest('.detail-head') || el.closest('.school-card') || el.closest('.date-state') || el.closest('.date-detail') || el.parentElement;
+        const ref = scope ? scope.querySelector('[data-countdown]') : null;
+        const date = (ref && ref.dataset.date) || el.dataset.date;
+        const ends = ref ? ref.dataset.ends : el.dataset.ends;
+        if (!date) continue;
+        const state = deadlineState(date, ends);
+        const autoClosed = el.dataset.status === 'open' && state.passed;
+        const effective = autoClosed ? 'closed' : el.dataset.status;
+        el.textContent = autoClosed ? el.dataset.closedLabel : el.dataset.label;
+        el.classList.toggle('closed', effective === 'closed');
+        el.classList.toggle('open', effective === 'open');
+        el.classList.toggle('ineligible', effective === 'ineligible');
+        const card = el.closest('[data-school]');
+        if (card) card.dataset.status = effective;
+        const page = el.closest('.detail');
+        const prep = page && page.querySelector('[data-prepare-auto]');
+        if (prep) prep.hidden = effective !== 'closed';
+      }
+    };
+    // The "start with these" list follows the calendar: a card whose entry has closed
+    // drops out, and the remaining ones renumber themselves.
+    for (const item of document.querySelectorAll('.start-grid li[data-until]')) {
+      const state = deadlineState(item.dataset.until, item.dataset.ends);
+      if (state.passed) item.hidden = true;
+    }
     // Two rows of plain buttons narrow the list: an age, a grade, or both. Tapping the
     // same button again clears it. A card whose own page publishes nothing for the row
     // that was tapped stays in the list: its silence is not a no. A card that publishes
