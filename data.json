@@ -5885,8 +5885,8 @@
     "en": "Free to enter. The prizes are money to run the project, not study funding."
    },
    "coverage": {
-    "ar": "مجاني. سبع جوايز إقليمية × 10 آلاف دولار، وإجمالي الجوايز أكتر من 100 ألف دولار.",
-    "en": "Free. Seven regional prizes of $10,000 each, and more than $100,000 in total prizes."
+    "ar": "سبع جوايز إقليمية × 10 آلاف دولار، وإجمالي الجوايز أكتر من 100 ألف دولار.",
+    "en": "Seven regional prizes of $10,000 each; total prizes over $100,000."
    },
    "who": {
     "ar": "مفتوح لأي جنسية، ومصر بتقع في إقليم الشرق الأوسط.",
@@ -6018,8 +6018,8 @@
     "en": "Free to enter, no application fee."
    },
    "coverage": {
-    "ar": "مجاني. إجمالي الجوايز 100 ألف دولار.",
-    "en": "Free. $100,000 in total prizes."
+    "ar": "إجمالي الجوايز 100 ألف دولار.",
+    "en": "Total prizes of $100,000."
    },
    "countries": [
     "us",
@@ -6148,8 +6148,8 @@
     "en": "Free."
    },
    "coverage": {
-    "ar": "مجاني. جوايز ومنح تعليمية للفرق الفايزة.",
-    "en": "Free. Prizes and education grants for the winning teams."
+    "ar": "جوايز ومنح تعليمية للفرق الفايزة.",
+    "en": "Prizes and education grants for winning teams."
    },
    "who": {
     "ar": "مفتوح لأي جنسية، والتقديم أونلاين.",
@@ -6285,8 +6285,8 @@
     "en": "Free."
    },
    "coverage": {
-    "ar": "مجاني. الجايزة الكبرى 6,000 دولار (Education Award)، و650 دولار لكل فايز في المسار، و300 دولار لتصويت الطلبة.",
-    "en": "Free. The grand prize is a $6,000 Education Award, plus $650 for each track winner and $300 for the student vote."
+    "ar": "الجايزة الكبرى 6,000 دولار (Education Award)، و650 دولار لكل فايز في المسار، و300 دولار لتصويت الطلبة.",
+    "en": "Grand prize $6,000 (Education Award), $650 for each track winner, $300 for the student vote."
    },
    "countries": [
     "worldwide",
@@ -6412,8 +6412,8 @@
     "en": "Free."
    },
    "coverage": {
-    "ar": "مجاني. الأول 100 دولار، والتاني 50، وأحسن مراجعة من زميل 50.",
-    "en": "Free. $100 for first place, $50 for second, and $50 for the best peer review."
+    "ar": "الأول 100 دولار، والتاني 50، وأحسن مراجعة من زميل 50.",
+    "en": "First prize $100, second $50, best peer review $50."
    },
    "countries": [
     "worldwide",
@@ -6535,19 +6535,20 @@
     "note": {
      "ar": "مصمم لـ13–18 سنة، وبيقبلوا أعمار وجنسيات تانية.",
      "en": "Mainly directed at ages 13 to 18, and they accept other ages and nationalities."
-    }
+    },
+    "who": "طلبة المدارس أساسًا، وبيرحبوا بأعمار وجنسيات تانية."
    },
    "money": {
     "ar": "مجاني بالكامل.",
     "en": "Completely free."
    },
    "coverage": {
-    "ar": "مجاني: 12 مستوى، اختبار تحديد مستوى، وبادج بعد كل كورس.",
-    "en": "Free: 12 levels, a placement test, and a badge after each course."
+    "ar": "12 مستوى، اختبار تحديد مستوى، وبادج بعد كل كورس.",
+    "en": "12 levels, a placement test, and a badge after each course."
    },
    "who": {
-    "ar": "مصمم لطلبة من 13 لـ18 سنة، ومفتوح لأعمار وجنسيات تانية.",
-    "en": "Designed for students aged 13 to 18, open to other ages and nationalities."
+    "ar": "طلبة المدارس أساسًا، وبيرحبوا بأعمار وجنسيات تانية.",
+    "en": "Mainly school students, and they welcome other ages and nationalities."
    },
    "countries": [
     "egypt",
@@ -7065,8 +7066,8 @@
     "en": "Fully funded, and the programme is online."
    },
    "coverage": {
-    "ar": "\"fully funded\" — مجاني بالكامل. مفيش سفر، ومفيش سكن.",
-    "en": "\"Fully funded\". No travel and no housing."
+    "ar": "\"fully funded\" على صفحتهم. مفيش سفر ومفيش سكن.",
+    "en": "\"Fully funded\" on their page. No travel and no housing."
    },
    "countries": [
     "online"
@@ -7190,8 +7191,8 @@
     "en": "Free: \"there is no tuition cost to participate in the Program. YYAS is free for all admitted students.\""
    },
    "coverage": {
-    "ar": "مجاني بالكامل لكل اللي بيتقبلوا. ورشة أونلاين 6 أيام، وسوميت 9 أيام في رواندا.",
-    "en": "Free for everyone admitted: a six-day online workshop and a nine-day summit in Rwanda."
+    "ar": "\"free for all admitted students\". ورشة أونلاين 6 أيام، وسوميت 9 أيام في رواندا.",
+    "en": "\"Free for all admitted students.\" Six-day online workshop, and a nine-day summit in Rwanda."
    },
    "who": {
     "ar": "مواطن أو مقيم دائم في دولة أفريقية، وبتدرس فيها. مصر دولة أفريقية.",
