@@ -161,6 +161,20 @@
       if (minG) return g >= minG;
       return true;
     };
+    // A typed name narrows the same list the pills narrow, and the two work together.
+    // Arabic is matched without hamza, tashkeel or ta marbuta, Latin without case, so
+    // "الاهلي" finds "الأهلي" and "camp" finds "Camp Rising Sun". Every typed word counts.
+    const fold = text => (text || '').toLowerCase().normalize('NFKD')
+      .replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640]/g, '')
+      .replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه')
+      .replace(/[^0-9a-z\u0600-\u06ff]+/g, ' ').trim();
+    let typed = [];
+    const folded = new Map();
+    const nameFits = card => {
+      if (!folded.has(card)) folded.set(card, fold(card.dataset.search));
+      const text = folded.get(card);
+      return typed.every(word => text.includes(word));
+    };
     const applyPicks = () => {
       for (const btn of document.querySelectorAll('[data-age],[data-grade]')) {
         const on = btn.dataset.age ? Number(btn.dataset.age) === pickedAge : Number(btn.dataset.grade) === pickedGrade;
@@ -168,13 +182,38 @@
         btn.setAttribute('aria-pressed', on ? 'true' : 'false');
       }
       for (const card of document.querySelectorAll('[data-school]')) {
-        card.hidden = Boolean((pickedAge && !ageFits(card, pickedAge)) || (pickedGrade && !gradeFits(card, pickedGrade)));
+        card.hidden = Boolean((pickedAge && !ageFits(card, pickedAge)) || (pickedGrade && !gradeFits(card, pickedGrade)) || (typed.length && !nameFits(card)));
       }
       for (const block of document.querySelectorAll('[data-section-block]')) {
         const cards = [...block.querySelectorAll('[data-school]')];
-        block.hidden = Boolean((pickedAge || pickedGrade) && cards.length > 0 && cards.every(c => c.hidden));
+        block.hidden = Boolean((pickedAge || pickedGrade || typed.length) && cards.length > 0 && cards.every(c => c.hidden));
       }
+      const all = [...document.querySelectorAll('[data-school]')];
+      const none = typed.length > 0 && all.length > 0 && all.every(c => c.hidden);
+      for (const note of document.querySelectorAll('[data-search-empty]')) note.hidden = !none;
     };
+    // The home page carries the same box: it hands the word to this page as ?q=.
+    const searchInputs = [...document.querySelectorAll('[data-search-input]')];
+    for (const input of searchInputs) input.addEventListener('input', () => {
+      typed = fold(input.value).split(' ').filter(Boolean);
+      applyPicks();
+    });
+    for (const form of document.querySelectorAll('[data-search-form]')) form.addEventListener('submit', event => {
+      event.preventDefault();
+      const field = form.querySelector('input[name="q"]');
+      const value = (field ? field.value : '').trim();
+      const params = new URLSearchParams();
+      if (value) params.set('q', value);
+      if (chosen() === 'en') params.set('lang', 'en');
+      location.href = disk
+        ? `opportunities.html${params.size ? `#view:${params}` : ''}`
+        : `opportunities.html${params.size ? `?${params}` : ''}`;
+    });
+    const typedOnArrival = state().get('q');
+    if (typedOnArrival && searchInputs.length) {
+      for (const input of searchInputs) input.value = typedOnArrival;
+      typed = fold(typedOnArrival).split(' ').filter(Boolean);
+    }
     document.addEventListener('click', event => {
       const btn = event.target.closest('[data-age],[data-grade]');
       if (!btn) return;
