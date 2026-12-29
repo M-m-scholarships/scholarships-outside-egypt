@@ -153,15 +153,18 @@ const startRef = t => String(t).replace(/\{\{([a-z0-9-]+)\}\}/g, (m, slug) => {
   return hit.url;
 });
 // The nearest deadline that is actually still ahead, instead of a count of entries.
-function nextDeadline(l) {
+function nextDeadlineEntry() {
   const now = new Date();
   const ahead = schools
     .filter(s => s.calendar && s.calendar.date && s.status !== 'closed')
     .map(s => ({s, at: new Date(s.calendar.endsAt || `${s.calendar.date}T23:59:00`)}))
     .filter(x => x.at > now)
     .sort((a, b) => a.at - b.at);
-  if (!ahead.length) return '';
-  const s = ahead[0].s;
+  return ahead.length ? ahead[0].s : null;
+}
+function nextDeadline(l) {
+  const s = nextDeadlineEntry();
+  if (!s) return '';
   return `<section class="next-deadline" data-next-deadline aria-label="${esc(b('أقرب ديدلاين','Next deadline')[l])}"><p class="nd-kicker">${b('أقرب ديدلاين','Next deadline')[l]}</p><p class="nd-name">${local(schoolHref('', s.slug), esc(s.calendar.name[l]))}</p><p class="nd-date">${esc(s.calendar.text[l])}</p><p class="nd-count">${countdown(s)}</p></section>`;
 }
 const desc = {
@@ -176,11 +179,14 @@ const desc = {
 // One complete opportunity card straight under the numbers, so a first-time reader
 // meets a real entry before the filters. Same card component as the list page.
 save('index.html','index',db.title,'',desc.index,l=>{
-  const soon = schools.filter(s=>s.status==='open'&&s.calendar.date).sort((a,b)=>a.calendar.date.localeCompare(b.calendar.date)||a.number-b.number).slice(0,3);
+  // The nearest deadline keeps its own block, so it is left out of the three cards
+  // under it: a first-time reader should never meet the same opportunity twice.
+  const nearest = nextDeadlineEntry();
+  const soon = schools.filter(s=>s.status==='open'&&s.calendar.date).sort((a,b)=>a.calendar.date.localeCompare(b.calendar.date)||a.number-b.number).filter(s=>!nearest||s.slug!==nearest.slug).slice(0,3);
   const mini = s => `<article class="mini-card"><p class="mini-name">${local(schoolHref('',s.slug),`<bdi>${esc(s.name[l])}</bdi>`)}</p><p class="mini-country">${rich(field(s,'Country')[l])}</p><p class="mini-deadline">${esc(dateLabel(s.calendar.date,l))}</p>${countdown(s)?`<p class="mini-count">${countdown(s)}</p>`:''}</article>`;
   const prob = (db.problems||[])[0];
   const homeSearch = l => `<form class="home-search" data-search-form role="search" action="opportunities.html" method="get"><label class="home-search-label" for="home-q-${l}">${b('دوّر على فرصة','Find an opportunity')[l]}</label><div class="home-search-row"><input type="search" name="q" id="home-q-${l}" class="home-search-input" placeholder="${esc(b('اسم المدرسة أو البرنامج','A school or programme name')[l])}" autocomplete="off"><button type="submit" class="button cta">${b('ابحث','Search')[l]}</button></div></form>`;
-  return `<section class="hero"><div class="hero-copy"><h1 class="hero-line">${esc(b('كل فرصة مفتوحة لمصريين، بميعادها ومستنداتها، وحل المشاكل اللي بتوقفك — في مكان واحد.','Every opportunity open to Egyptians, with its deadline and its documents, and the fix for whatever is stopping you, in one place.')[l])}</h1></div><div class="actions hero-actions two">${local('opportunities.html',b('شوف الفرص','See the opportunities')[l],'button cta')}${local('calendar.html',b('شوف الديدلاينز','See the deadlines')[l],'button secondary')}</div></section>${homeSearch(l)}<section class="mini-block"><h2 class="section-head">${b('أقرب ثلاث فرص مفتوحة','The three nearest open opportunities')[l]}</h2><div class="mini-grid">${soon.map(mini).join('')}</div><p class="mini-all">${local('opportunities.html',b('كل الفرص','All opportunities')[l])}</p></section><div class="front">${nextDeadline(l)}</div>${prob?`<section class="problem-teaser"><h2 class="section-head">${b('شكاوى وحلول','Problems and fixes')[l]}</h2><p class="teaser-story">${esc(prob.teaser[l])}</p>${local('help.html',b('اقرا الباقي','Read the rest')[l],'inside-link')}</section>`:''}`;
+  return `<section class="hero"><div class="hero-copy"><h1 class="hero-line">${esc(b('كل فرصة مفتوحة لمصريين، بميعادها ومستنداتها، وحل المشاكل اللي بتوقفك — في مكان واحد.','Every opportunity open to Egyptians, with its deadline and its documents, and the fix for whatever is stopping you, in one place.')[l])}</h1></div><div class="actions hero-actions two">${local('opportunities.html',b('شوف الفرص','See the opportunities')[l],'button cta')}${local('calendar.html',b('شوف الديدلاينز','See the deadlines')[l],'button secondary')}<p class="hero-count">${schools.length} ${b('فرصة','opportunities')[l]}</p></div></section>${homeSearch(l)}<div class="front">${nextDeadline(l)}</div><section class="mini-block"><h2 class="section-head">${b('فرص مفتوحة كمان','More open opportunities')[l]}</h2><div class="mini-grid">${soon.map(mini).join('')}</div><p class="mini-all">${local('opportunities.html',b('كل الفرص','All opportunities')[l])}</p></section>${prob?`<section class="problem-teaser"><h2 class="section-head">${b('شكاوى وحلول','Problems and fixes')[l]}</h2><p class="teaser-story">${esc(prob.teaser[l])}</p>${local('help.html',b('اقرا الباقي','Read the rest')[l],'inside-link')}</section>`:''}`;
 });
 function pick(k,label,items,l) {
   return `<label>${esc(label[l])}<select name="${k}"><option value="">${b('الكل','All')[l]}</option>${Object.entries(items).map(([key,v])=>`<option value="${key}">${esc(v[l])}</option>`).join('')}</select></label>`;
