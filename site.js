@@ -170,10 +170,37 @@
       .replace(/[^0-9a-z\u0600-\u06ff]+/g, ' ').trim();
     let typed = [];
     const folded = new Map();
-    const nameFits = card => {
-      if (!folded.has(card)) folded.set(card, fold(card.dataset.search));
-      const text = folded.get(card);
-      return typed.every(word => text.includes(word));
+    const foldOf = text => {
+      if (!folded.has(text)) folded.set(text, fold(text));
+      return folded.get(text);
+    };
+    // Three letters or fewer match a whole word only, so "csc" never finds "cscs"
+    // inside a sentence. Longer words match anywhere in the text.
+    const wordIn = (text, word) => word.length <= 3 ? ` ${text} `.includes(` ${word} `) : text.includes(word);
+    const nameHits = card => typed.filter(word => wordIn(foldOf(card.dataset.name || ''), word)).length;
+    const textHits = card => typed.filter(word => wordIn(foldOf(card.dataset.search || ''), word)).length;
+    const nameFits = card => textHits(card) === typed.length;
+    // A name that carries the word outranks a mention buried in a description, so
+    // "camp" puts Camp Rising Sun above a school that only says "campus".
+    const grids = [...document.querySelectorAll('.school-grid')].map(grid => ({grid, order: [...grid.querySelectorAll('[data-school]')]}));
+    const blocks = [...document.querySelectorAll('[data-section-block]')];
+    const bestNameHits = block => Math.max(0, ...[...block.querySelectorAll('[data-school]')].filter(c => !c.hidden).map(nameHits));
+    const arrange = () => {
+      for (const {grid, order} of grids) {
+        const sorted = typed.length
+          ? [...order].sort((a, b) => nameHits(b) - nameHits(a) || textHits(b) - textHits(a) || order.indexOf(a) - order.indexOf(b))
+          : order;
+        for (const card of sorted) grid.appendChild(card);
+      }
+      // A section holding a matching name rises above the sections that only mention
+      // the word in a description, so the first card on screen is the closest match.
+      const ordered = typed.length
+        ? [...blocks].sort((a, b) => bestNameHits(b) - bestNameHits(a) || blocks.indexOf(a) - blocks.indexOf(b))
+        : blocks;
+      for (const block of ordered) {
+        const parent = block.parentElement;
+        parent.insertBefore(block, parent.querySelector('[data-search-empty]'));
+      }
     };
     const applyPicks = () => {
       for (const btn of document.querySelectorAll('[data-age],[data-grade]')) {
@@ -191,6 +218,7 @@
       const all = [...document.querySelectorAll('[data-school]')];
       const none = typed.length > 0 && all.length > 0 && all.every(c => c.hidden);
       for (const note of document.querySelectorAll('[data-search-empty]')) note.hidden = !none;
+      arrange();
     };
     // The home page carries the same box: it hands the word to this page as ?q=.
     const searchInputs = [...document.querySelectorAll('[data-search-input]')];
