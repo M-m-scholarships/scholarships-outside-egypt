@@ -334,7 +334,7 @@ save('calendar.html','calendar',sections.calendar,'',desc.calendar,l=>`${titleBl
 const rejectedBlock = l => {
   const rows = (db.rejected || []).map(r => `<li><b>${esc(r.name)}</b><span>${esc(r.reason[l])}</span></li>`).join('');
   if (!rows) return '';
-  return `<section class="rejected"><h2>${b('شوفناها ورفضناها','Checked and left out')[l]}</h2><p class="rejected-intro">${b('كل واحدة من دول اتقرت صفحتها الرسمية، واترفضت لسبب مكتوب هنا. مش هتلاقيها في القائمة، ومش محتاج تدور عليها تاني.','Each of these was read on its official page and left out for the reason written here. They are not in the list, and you do not need to check them again.')[l]}</p><ul>${rows}</ul></section>`;
+  return `<section class="rejected"><h2>${b('فرص استبعدناها — وليه','Opportunities we left out, and why')[l]}</h2><p class="rejected-intro">${b('كل واحدة من دول اتقرت صفحتها الرسمية، واستبعدناها لسبب مكتوب هنا. مش هتلاقيها في القائمة، ومش محتاج تدور عليها تاني.','Each of these was read on its official page and left out for the reason written here. They are not in the list, and you do not need to check them again.')[l]}</p><ul>${rows}</ul></section>`;
 };
 const sourcesPage = l => {
   const rows = schools.map(s => {
