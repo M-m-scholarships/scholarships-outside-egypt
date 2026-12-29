@@ -7,7 +7,8 @@
    "ar": "",
    "en": ""
   },
-  "money": "«Camp Rising Sun is a full scholarship program»"
+  "money": "«Camp Rising Sun is a full scholarship program»",
+  "docs": "\"You will have to submit the following materials by the application deadline for your region. 1) A completed CRS application. 2) One (1) reference.\" — و: \"To request a letter of recommendation, provide your recommender's name and email in the 'Candidate Reference' section of your application.\" — https://www.lajf.org/apply · https://www.lajf.org/faq-crs"
  },
  "afs-global-stem": {
   "age": "«Participant age: Must be 15-17.5 years old at the program start date» و«Birthdate: 1 September 2009 through 1 April 2012»",
@@ -17,7 +18,8 @@
    "ar": "",
    "en": ""
   },
-  "money": "«The program is available only via scholarship award»"
+  "money": "«The program is available only via scholarship award»",
+  "docs": "\"In addition to filling out your online application you will also be asked to submit the following forms: Academic History Form (OR unofficial transcript, latest report card, or screenshot of grades) / Health Certificate / Parent/Guardian Permission Form / Recommendation Letter\" — https://afs.org/global-stem/academies/"
  },
  "aiglon": {
   "age": "«applicants for Year 11 must be at least 15 years old by September 1, while applicants for Year 12 must be at least 16 years and, at most 18 years old, by the same date.»",
@@ -27,7 +29,8 @@
    "ar": "السن كان مش مسجل خالص على الموقع؛ بقى 15-18.",
    "en": "The age was missing from the site; it now reads 15-18."
   },
-  "money": "«tuition fees, plus the extra costs»"
+  "money": "«tuition fees, plus the extra costs»",
+  "docs": "\"the first stage of an application is to complete our online application form by mid-November. Applicants will use the form to submit personal information, details about their home and educational background, interest[s]...\" — https://www.aiglon.ch/admissions/scholarships"
  },
  "andover": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -37,17 +40,19 @@
    "ar": "",
    "en": ""
   },
-  "money": "صفحتهم مش ناشرة تفاصيل تغطية المنحة."
+  "money": "صفحتهم مش ناشرة تفاصيل تغطية المنحة.",
+  "docs": "\"Submit the remaining application documents: Essay Response (Gateway to Prep Schools) / Short Video Response (Andover Application Portal) / Principal/Counselor Recommendation (Gateway to Prep Schools) / Current English Teacher Recommendation ... / Personal Recommendation ...\" — https://www.andover.edu/admission/apply"
  },
  "blair": {
   "age": "صفحتهم مش ناشرة شرط سن.",
   "grades": "صفحة التقديم بتفصل المتقدمين للصف 9 والصف 10، ومفيش جملة ناشرة لنطاق.",
   "deadline": "«Your teachers should submit their recommendations to Blair by our deadline of January 15.»",
   "changed": {
-   "ar": "نطاق الصفوف 9-11 اتشال، لأنه مش منشور عندهم.",
-   "en": "The 9-11 grade range was removed; their page publishes none."
+   "ar": "شال «امتحانين مدفوعين» من الكارت: صفحتهم بتقول الامتحان مش إلزامي بس منصوح بيه.",
+   "en": "Removed “two paid tests” from the card: their page says testing is not required but preferred."
   },
-  "money": "«Yes, we provide financial aid to international students… we will commit to providing a need-based financial aid grant that meets the family's needs»"
+  "money": "«Yes, we provide financial aid to international students… we will commit to providing a need-based financial aid grant that meets the family's needs»",
+  "docs": "\"A completed application includes the following: student profile, admission interview, student questionnaire, official school transcript, and teacher recommendations (English and mathematics).\" و: \"Standardized testing is not required, but preferred.\" — https://www.blair.edu/admission/application-process"
  },
  "cate": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -57,7 +62,8 @@
    "ar": "",
    "en": ""
   },
-  "money": "«Cate School's financial assistance awards can cover up to 100% of tuition, and tuition includes room, board, and meals. Awards are based on each family's demonstrated financial need, regardless of citizenship.» «We offer need-based financial assistance for international families and not scholarships. There is limited funding available.»"
+  "money": "«Cate School's financial assistance awards can cover up to 100% of tuition, and tuition includes room, board, and meals. Awards are based on each family's demonstrated financial need, regardless of citizenship.» «We offer need-based financial assistance for international families and not scholarships. There is limited funding available.»",
+  "docs": "\"An admission interview is required for all applicants to Cate. Interviews are conducted virtually via Zoom.\" و: \"Before scheduling a virtual interview, applicants must: Pay the application fee... Submit an English Proficiency Test if your first language is not English.\" — https://www.cate.org/admission/apply/"
  },
  "choate": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -67,7 +73,8 @@
    "ar": "",
    "en": ""
   },
-  "money": "«there are instances when the overall financial need of the applicant pool exceeds our financial aid budget… financial need… may influence our admission decisions»"
+  "money": "«there are instances when the overall financial need of the applicant pool exceeds our financial aid budget… financial need… may influence our admission decisions»",
+  "docs": "\"Through Gateway to Prep Schools, request that a school official complete the Principal/Counselor Recommendation as well as the Transcript Report. Your transcript should include your current grades alongside your academic record from the last 2 years.\" — https://www.choate.edu/admission/admission-process · https://www.choate.edu/admission/frequently-asked-questions"
  },
  "deerfield": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -77,7 +84,8 @@
    "ar": "",
    "en": ""
   },
-  "money": "«Yes. If admitted we meet the full demonstrated need of international students, up to 100% of tuition»"
+  "money": "«Yes. If admitted we meet the full demonstrated need of international students, up to 100% of tuition»",
+  "docs": "\"Part II is comprised of three essay requirements... Your graded essay should include teacher comments and be a product of one of your current academic courses.\" و: \"Deerfield requires a Math, English, and third Academic teacher recommendation.\" — https://deerfield.edu/admission/start-your-application"
  },
  "emma-willard": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -87,7 +95,8 @@
    "ar": "نطاق الصفوف 9-12 اتشال، لأنه مش منشور عندهم.",
    "en": "The 9-12 grade range was removed; their pages publish none."
   },
-  "money": "«Are international students eligible to receive financial aid? Yes.» «We seek to meet each family's demonstrated need as closely as we can»"
+  "money": "«Are international students eligible to receive financial aid? Yes.» «We seek to meet each family's demonstrated need as closely as we can»",
+  "docs": "\"We kindly request a total of three (3) completed recommendation forms from: 1) your English teacher, 2) your math teacher and 3) your [third recommender]\" و: \"All transcripts submitted to Emma Willard must be in English. If your transcripts are in another language, please provide us with the official translation along with the original copy.\" — https://www.emmawillard.org/admissions/application-process"
  },
  "exeter": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -97,7 +106,8 @@
    "ar": "الصف 12 كان ناقص على الموقع؛ اتضاف.",
    "en": "Grade 12 was missing from the site; it was added."
   },
-  "money": "«مصاريف مجانية تحت 150 ألف»"
+  "money": "«مصاريف مجانية تحت 150 ألف»",
+  "docs": "\"Request recommendations through Gateway to Prep Schools. Recommendations should come from a current principal or guidance counselor; your current English and math teachers; and a personal recommendation highlighting your character and community impact from an adult who knows you well.\" — https://exeter.edu/admissions/apply/"
  },
  "flex-global": {
   "age": "«Participant must be born between 15/8/2010 and 15/8/2012»",
@@ -107,7 +117,8 @@
    "ar": "",
    "en": ""
   },
-  "money": "صفحتهم مش ناشرة تفاصيل تغطية المنحة."
+  "money": "صفحتهم مش ناشرة تفاصيل تغطية المنحة.",
+  "docs": "\"Participant must maintain grades of 80% or higher in the past year 2024/2025 and 2025/2026\" و: \"providing all relevant information regarding your child's personal health and family history on the requested application forms\" — https://egypt.afs.org/flexglobal/"
  },
  "groton": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -117,7 +128,8 @@
    "ar": "الصف 12 اتشال، لأن صفحتهم بتتكلم عن الصفوف 8-11 بس.",
    "en": "Grade 12 was removed; their page stops at Fifth Form."
   },
-  "money": "«Both domestic and international families are eligible for up to 100% of demonstrated need, including room and board» «Groton does not consider a family's financial circumstances in making admission decisions»"
+  "money": "«Both domestic and international families are eligible for up to 100% of demonstrated need, including room and board» «Groton does not consider a family's financial circumstances in making admission decisions»",
+  "docs": "\"To complete an application, you must submit all forms to the Admission Office by January 15, 2027.\" و: \"No application can be considered complete without a transcript that includes grades from the first marking period of the current school year and grades from the past two school years.\" — https://www.groton.org/admission/how-to-visit-interview-and-apply"
  },
  "hotchkiss": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -128,7 +140,8 @@
    "en": ""
   },
   "deadlineFrom": "2026-12-25",
-  "money": "صفحتهم مش ناشرة تفاصيل تغطية المنحة."
+  "money": "صفحتهم مش ناشرة تفاصيل تغطية المنحة.",
+  "docs": "\"Required Steps and Materials Checklist ... Principal/Counselor Recommendation Form (sent directly by your school) / Transcript Report Form (official transcript)/report card copies (must contain current and past grades and be sent directly by your school) / English and Math Recommendation Forms (completed by last year's or this year's teachers) / Personal Recommendation Form (written by an adult who knows you well)\" — https://www.hotchkiss.org/admission/how-to-apply"
  },
  "kingswood": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -138,7 +151,8 @@
    "ar": "",
    "en": ""
   },
-  "money": "«Partial to full scholarship covering up to 100% tuition and boarding fees»"
+  "money": "«Partial to full scholarship covering up to 100% tuition and boarding fees»",
+  "docs": "\"You must have all the following supporting documents ready to upload on the online form: Birth certificate / Latest school report / CV and references / Handwritten motivation letter from the pupil / Parent's/Guardian's ID\" — https://kingswoodcollege.com/admissions/scholarships/"
  },
  "lawrenceville": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -148,7 +162,8 @@
    "ar": "الصف 12 اتشال، لأن صفحتهم بتتكلم عن الصفوف 9-11 بس.",
    "en": "Grade 12 was removed; their page stops at Fourth Form."
   },
-  "money": "صفحتهم مش ناشرة تفاصيل تغطية المنحة."
+  "money": "صفحتهم مش ناشرة تفاصيل تغطية المنحة.",
+  "docs": "\"Request your grade report(s) from your school at the conclusion of your first marking period (quarter, trimester, or semester). International applicants: You must translate the report(s) to English.\" — https://www.lawrenceville.org/admission/application-process"
  },
  "loomis-chaffee": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -158,7 +173,8 @@
    "ar": "",
    "en": ""
   },
-  "money": "«committed to enrolling the most outstanding applicants… regardless of their ability to pay»"
+  "money": "«committed to enrolling the most outstanding applicants… regardless of their ability to pay»",
+  "docs": "\"Loomis requires three recommendations: the current English teacher, the current Mathematics teacher, and the current Principal/Guidance Counselor (typically submitted with the transcript).\" و: \"In addition, we require the submission of the Parent/Guardian Statement for all candidates.\" — https://www.loomischaffee.org/admission/application-process"
  },
  "madeira": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -169,7 +185,8 @@
    "en": "Grade 12 was wrongly listed on the site; it was removed."
   },
   "deadlineFrom": "2026-12-25",
-  "money": "«For students being offered admission to Madeira, we are committed to meeting 100% of their family's demonstrated need. We do not gap families» «Yes, we award financial aid to international students»"
+  "money": "«For students being offered admission to Madeira, we are committed to meeting 100% of their family's demonstrated need. We do not gap families» «Yes, we award financial aid to international students»",
+  "docs": "\"Standardized test scores are required as part of your application to Madeira.\" و: \"Current English & Math Teacher Recommendations / Principal/Guidance Counselor Recommendation\" — https://www.madeira.org/admissions/how-to-apply"
  },
  "masters": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -179,7 +196,8 @@
    "ar": "",
    "en": ""
   },
-  "money": "«Yes, international students who demonstrate need are eligible for financial aid provided they submit all required financial aid documentation»"
+  "money": "«Yes, international students who demonstrate need are eligible for financial aid provided they submit all required financial aid documentation»",
+  "docs": "\"Students applying for the 2027-2028 school year are required to submit a graded writing sample. This piece of writing should have been produced for an English, history or humanities class and should include teacher comments and the final grade or rubric (if applicable).\" — https://www.mastersny.org/admission/application-procedures · https://www.mastersny.org/admission/faq"
  },
  "milton": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -189,7 +207,8 @@
    "ar": "",
    "en": ""
   },
-  "money": "«Financial aid is available to applicants who are not American citizens or legal permanent residents of the United States» «strives to meet 100 percent of the demonstrated need»"
+  "money": "«Financial aid is available to applicants who are not American citizens or legal permanent residents of the United States» «strives to meet 100 percent of the demonstrated need»",
+  "docs": "\"All applications must include an official school transcript/grades. We cannot accept personal copies of grades or reports. We require the current year's fall term or semester grades, as well as final grades for the past two years.\" — https://www.milton.edu/admission/how-to-apply · https://www.milton.edu/admission/faqs"
  },
  "northfield-mount-hermon": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -200,7 +219,8 @@
    "en": "The 9-12 grade range was removed; their page publishes none."
   },
   "deadlineFrom": "2026-12-25",
-  "money": "صفحتهم مش ناشرة تفاصيل تغطية المنحة."
+  "money": "صفحتهم مش ناشرة تفاصيل تغطية المنحة.",
+  "docs": "\"The TOEFL is still required for non-native English speakers.\" و: \"English and math teacher recommendations must be from your current instructors.\" — https://www.nmhschool.org/admission/how-to-apply"
  },
  "st-andrews": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -211,7 +231,8 @@
    "en": ""
   },
   "deadlineFrom": "2026-12-25",
-  "money": "«Yes, our financial aid program supports a limited number of international students» «limited to 50% of tuition in nearly all cases»"
+  "money": "«Yes, our financial aid program supports a limited number of international students» «limited to 50% of tuition in nearly all cases»",
+  "docs": "\"Your complete application must include recommendation forms from your current English and math teachers, as well as a school administrator.\" و: \"Submit recommendations, transcripts, and optional forms between December 1 and January 31.\" — https://www.standrews-de.org/admission/how-to-apply"
  },
  "st-pauls": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -221,7 +242,8 @@
    "ar": "",
    "en": ""
   },
-  "money": "«Financial aid for international students is limited. While we do enroll international students that apply for aid, the majority of our support is directed towards domestic applicants»"
+  "money": "«Financial aid for international students is limited. While we do enroll international students that apply for aid, the majority of our support is directed towards domestic applicants»",
+  "docs": "\"A complete application consists of the following: Current grades and official transcript from previous two years / Current English Teacher Recommendation / Special Interest Recommendation (optional) / Official copy of standardized test results\" — https://www.sps.edu/admissions/applying"
  },
  "storm-king": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -231,7 +253,8 @@
    "ar": "",
    "en": ""
   },
-  "money": "«Storm King financial aid is need-based: grants, never loans» «Families applying from outside the United States are welcome to apply for need-based aid through the same Clarity application»"
+  "money": "«Storm King financial aid is need-based: grants, never loans» «Families applying from outside the United States are welcome to apply for need-based aid through the same Clarity application»",
+  "docs": "\"Create your account and complete the online application through our secure portal. Alongside the basics, you'll answer a few short questions about yourself and write one short essay.\" — https://sks.org/admissions/application-process/"
  },
  "thacher": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -242,7 +265,8 @@
    "en": ""
   },
   "deadlineFrom": "2026-12-25",
-  "money": "«Yes. International students are welcome to apply for need-based financial aid at Thacher» «While we are not need blind…»"
+  "money": "«Yes. International students are welcome to apply for need-based financial aid at Thacher» «While we are not need blind…»",
+  "docs": "\"Thacher requires all applicants to submit scores from either the SSAT or ISEE.\" و: \"Current and Previous Year Transcripts (required) / Current Year English Teacher Recommendation (required) / Current Year Mathematics Teacher Recommendation (required)\" — https://www.thacher.org/admission/how-to-apply"
  },
  "webb": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -252,7 +276,8 @@
    "ar": "نطاق الصفوف 9-12 اتشال، لأنه مش منشور عندهم.",
    "en": "The 9-12 grade range was removed; their page publishes none."
   },
-  "money": "صفحتهم مش ناشرة تفاصيل تغطية المنحة."
+  "money": "صفحتهم مش ناشرة تفاصيل تغطية المنحة.",
+  "docs": "\"Webb is test-blind and does not consider standardized tests like the SSAT (Secondary School Admission Test) or the Independent School Entrance Exam (ISEE) in its application process.\" — https://www.webb.org/admission/how-to-apply"
  },
  "westminster": {
   "age": "صفحتهم مش ناشرة شرط سن.",
@@ -263,7 +288,8 @@
    "en": ""
   },
   "deadlineFrom": "2026-12-25",
-  "money": "«Awards range from modest assistance to full tuition»"
+  "money": "«Awards range from modest assistance to full tuition»",
+  "docs": "\"Submit a graded writing assignment completed in the academic year during which the applicant is applying... Please be sure the applicant's name and the grade and comments received are on the [assignment].\" — https://www.westminster-school.org/admissions/applying"
  },
  "african-leadership-academy": {
   "age": "«For admission in 2027, applicants must have been born on or after September 1, 2007.»",
@@ -274,7 +300,8 @@
    "en": "The Grade 10 condition was removed and the status opened: their page says age is the only excluding factor."
   },
   "deadlineFrom": "2026-12-25",
-  "money": "«Everyone who applies and is then admitted to ALA, regardless of background or nationality, is eligible to receive significant financial assistance»"
+  "money": "«Everyone who applies and is then admitted to ALA, regardless of background or nationality, is eligible to receive significant financial assistance»",
+  "docs": "\"Submit financial aid documents and letters of recommendation.\" و: \"Attach a piece of work (academic or non-academic) that you have completed over the past year and a half to this application.\" — https://www.africanleadershipacademy.org/apply/ · دليل التقديم: https://www.africanleadershipacademy.org/wp-content/uploads/2026/07/2026-Application-Guide.pdf"
  },
  "uwc-egypt": {
   "age": "«Applicants must be born between 1 January 2009 and 31 December 2011.»",
@@ -284,7 +311,8 @@
    "ar": "",
    "en": ""
   },
-  "money": "«may be fully or partially funded depending on demonstrated need»"
+  "money": "«may be fully or partially funded depending on demonstrated need»",
+  "docs": "\"Completing an eligibility profile, then the UWC Egypt eligibility task, which requires a clear scan of your birth certificate and your school enrolment certificate for the current year (showing your name, enrolment date and school grade).\" — https://eg.uwc.org/how-to-apply/"
  },
  "think-global-school": {
   "age": "«All applicants must be 18 years old or younger while attending THINK Global School. If a student will be 19 years of age prior to their expected TGS graduation date, unfortunately they do not qualify.» من صفحة who should apply على نفس الموقع.",
@@ -294,7 +322,8 @@
    "ar": "",
    "en": ""
   },
-  "money": "«individualized, need-based sliding scale»"
+  "money": "«individualized, need-based sliding scale»",
+  "docs": "\"Step 1: Initial Application — Student questions / Most recent grade report / A project-based learning challenge / Parent questions / $100 (US) non-refundable application fee (waivers are available for families able to contribute less than $5,000 USD toward tuition)\" — https://thinkglobalschool.org/admissions/the-admissions-process/"
  },
  "yes-egypt": {
   "age": "«Applicant’s date of birth must be between January 1, 2009, through January 1, 2012»",
@@ -305,7 +334,8 @@
    "en": ""
   },
   "deadlineFrom": "2026-12-25",
-  "money": "«The YES program provides: round-trip airfare from your home country to the United States; the cost of a Pre-Departure Orientation; placement with a U.S. host family; a modest monthly stipend; health insurance; and the cost of program activities and materials.»"
+  "money": "«The YES program provides: round-trip airfare from your home country to the United States; the cost of a Pre-Departure Orientation; placement with a U.S. host family; a modest monthly stipend; health insurance; and the cost of program activities and materials.»",
+  "docs": "\"All applicants are required to take an English proficiency exam, write a proctored essay, complete a YES program application, and participate in an interview.\" — https://www.yesprograms.org/countries/egypt"
  },
  "techgirls": {
   "age": "«Are between the ages of 15 and 17 at the start of the exchange on July 11, 2026» و«Born on or between July 12, 2008 and July 11, 2011»",
@@ -316,7 +346,8 @@
    "en": ""
   },
   "deadlineFrom": "2026-12-25",
-  "money": "صفحة البرنامج مش ناشرة قائمة تغطية."
+  "money": "صفحة البرنامج مش ناشرة قائمة تغطية.",
+  "docs": "\"All answers in the application, including written responses to essays, must be your own original work, based on your own creativity and effort, without any aid or assistance from others or from any technological tools (including, but not limited to, translation services and editing software tools).\" — https://techgirlsglobal.org/apply/eligibility-and-application-2/"
  },
  "earth-prize": {
   "age": "«Participants must be between the ages of 13 and 19 at the time of competition, and be currently receiving education through a school, homeschool arrangement, or other educational programme.»",
@@ -326,7 +357,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "docs": "\"Submit your Earth Prize Blueprint — a validation-first framework that guides you through seven building blocks, from proving your problem is real to pitching your solution on video.\" — https://www.theearthprize.org/competition · https://www.theearthprize.org/rules"
  },
  "diamond-challenge": {
   "age": "«Teams must consist of 2-4 high school students aged 14-18 at the submission deadline.»",
@@ -336,7 +368,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "docs": "\"Teams must consist of 2-4 high school students aged 14-18 at the submission deadline. Each team is required to have one adult advisor aged 21 or older.\" و: \"The video is strictly limited to 60 seconds. Videos must be submitted as a publicly accessible URL link.\" — https://diamondchallenge.org/competition/"
  },
  "technovation": {
   "age": "«The Technovation Challenge competition is free and open to all students ages 8-18.»",
@@ -346,7 +379,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "docs": "\"Each team member will need to complete their own profile, which includes: Name / Parental consent form / Age the member will be on August 1, 2027 / Location / Media consent form (optional)\" — https://technovationchallenge.org/submission-guidelines/ · https://technovationchallenge.org/competition/"
  },
  "ten-years-from-now": {
   "age": "«Free to enter · Worldwide · Ages 14–18»",
@@ -356,7 +390,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "docs": "\"What to submit One individual written essay responding to one challenge question.\" و: \"No video, application or fee required.\" — https://www.tenyearsfromnow.org/"
  },
  "write-the-world": {
   "age": "«Write the World’s free monthly competitions for teen writers (ages 13-19)»",
@@ -366,7 +401,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "docs": "\"Piece Length: 400-1000 words\" و: \"If you haven't yet, sign up for a free account for Write the World as a young writer here.\" — https://writetheworld.org/competition-page/5400 · https://info.writetheworld.org/faqs"
  },
  "auc-open-english": {
   "age": "«The courses are mainly directed to students aged 13-18»",
@@ -380,7 +416,8 @@
   "who": {
    "ar": "طلبة المدارس أساسًا، وبيرحبوا بأعمار وجنسيات تانية.",
    "en": "Mainly directed to students aged 13-18; other ages and nationalities are also accepted."
-  }
+  },
+  "docs": "\"Create a free account to access the courses.\" و: \"Take a short placement test to determine the appropriate level for you.\" — https://www.aucegypt.edu/academics/free-english-courses"
  },
  "blue-planet-awareness": {
   "age": "«This is an international Contest and is open to students ages 11-18 who are enrolled in middle school or high school (or the homeschool equivalent) worldwide.»",
@@ -390,7 +427,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "docs": "\"Reflection (required): All submissions must include a written reflection (artist's statement) of 100-300 words.\" و: \"Contact information for an adult sponsor (required for all participants)\" — https://bowseat.org/programs/blue-planet-awareness-contest/how-to-enter/"
  },
  "breakthrough-junior": {
   "age": "«individuals between the ages of 13 and 18 may participate.»",
@@ -400,7 +438,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "docs": "\"Your video must be 2 minutes (2:00) in length or shorter to qualify for the Challenge.\" — https://breakthroughjuniorchallenge.org/faq · https://breakthroughjuniorchallenge.org/rules"
  },
  "afs-stem-accelerators": {
   "age": "«Over 12 weeks, girls worldwide (ages 15-17.5) engage in a hands-on curriculum»",
@@ -410,7 +449,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "docs": "\"In addition to filling out your online application you will also be asked to submit the following forms: Academic History / Parent/Guardian Permission Form / Recommendation Letter\" — https://afs.org/global-stem/accelerators/"
  },
  "experiment-digital": {
   "age": "«Are between the ages of 14–19 years old»",
@@ -418,9 +458,10 @@
   "deadline": "مفيش مواعيد 2027 منشورة؛ آخر دورة على الصفحة 2025.",
   "money": "«This fully funded six-week summer virtual experience»",
   "changed": {
-   "ar": "",
-   "en": ""
-  }
+   "ar": "اللينك اتغير لصفحة البرنامج: اللينك القديم كان بيوّدي على استمارة برامج مدفوعة.",
+   "en": "The link now goes to the programme page; the old one led to a paid programme application."
+  },
+  "docs": "\"This fully funded six-week summer virtual experience teaches high school students to formulate and implement STEM projects in their local communities.\" — https://www.experiment.org/program/the-experiment-digital-leadership-in-stem/"
  },
  "yyas": {
   "age": "«You must be between the ages of 14-18 years old on the first day of the program (July 15) in 2027»",
@@ -430,7 +471,8 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "docs": "\"The following three (3) components are required of all applicants: Completed application form ... Official transcript or grade report(s) ... One (1) teacher recommendation\" — https://africanscholars.yale.edu/admissions/application-requirements"
  },
  "blue-ocean": {
   "age": "«open to students around the world who are at the high school or equivalent pre-university level»",
@@ -440,6 +482,31 @@
   "changed": {
    "ar": "",
    "en": ""
-  }
+  },
+  "docs": "\"Your video is 3-5 minutes long. Shorter or longer pitches get disqualified.\" و: \"Upload your pitch video to YouTube with the hashtag #blueoceancompetition. Then go to the pitch submission form and submit both your YouTube link and your video file.\" — https://blueoceancompetition.org/faqs/ · https://blueoceancompetition.org/register/"
+ },
+ "girls-make": {
+  "age": "«14–18 سنة» من صفحة الاستمارة. — https://academy.san3atech.com/girlsmake27application",
+  "docs": "«منحة مجانية بالكامل يُقدم البرنامج مجاناً للمشاركات المقبولات» + «نطلب من الفتيات المقبولات نهائياً … دفع رسوم تأمين بقيمة 1000 جنيه مصري. هذا المبلغ يُسترد فوراً وبالكامل بمجرد تخرجك». — https://academy.san3atech.com/girlsmake27application"
+ },
+ "mbzuai-ai-reach": {
+  "age": "«Currently enrolled high school students, typically aged 16-18.» — https://mbzuai.ac.ae/academics/pathway-programs/ai-reach-advance-summer-research",
+  "docs": "«Travel support: Full travel assistance, including visa support, round-trip airfare, and airport transfers». — https://mbzuai.ac.ae/academics/pathway-programs/ai-reach-advance-summer-research"
+ },
+ "european-space-camp": {
+  "age": "«born between 1st of January 2007 and 31st of December 2010» — https://spacecamp.no/apply/",
+  "docs": "«it is not possible to pay for your participation at ESC instead of applying for a scholarship» + «Depending on the scholarship, transportation to camp might not be covered». — https://spacecamp.no/apply/"
+ },
+ "peace-journey": {
+  "age": "«Young people aged 13–30 (as of January 12, 2027) regardless of nationality or country of residence.» — https://www.youth-peaceambassadors.jp/peace-journey-application-guidelines",
+  "docs": "«Free of charge» + «Application Deadline: Tuesday, January 12, 2027, 11:59pm (your local time)». — https://www.youth-peaceambassadors.jp/peace-journey-application-guidelines"
+ },
+ "non-trivial": {
+  "age": "«Aged 14-20 · Not yet in university» — https://www.non-trivial.org/faqs",
+  "docs": "«it's 100% free to apply. Our program is 100% free, too» + «The final deadline is January 4, 2027». — https://www.non-trivial.org/faqs"
+ },
+ "junior-academy": {
+  "age": "«Age: 13–17 years old.» — https://www.nyas.org/programs/the-junior-academy/",
+  "docs": "«The Junior Academy is completely free for participating students» + «open on November 11, 2026 and close on January 6, 2027». — https://www.nyas.org/programs/the-junior-academy/"
  }
 }

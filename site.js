@@ -170,6 +170,10 @@
       for (const card of document.querySelectorAll('[data-school]')) {
         card.hidden = Boolean((pickedAge && !ageFits(card, pickedAge)) || (pickedGrade && !gradeFits(card, pickedGrade)));
       }
+      for (const block of document.querySelectorAll('[data-section-block]')) {
+        const cards = [...block.querySelectorAll('[data-school]')];
+        block.hidden = Boolean((pickedAge || pickedGrade) && cards.length > 0 && cards.every(c => c.hidden));
+      }
     };
     document.addEventListener('click', event => {
       const btn = event.target.closest('[data-age],[data-grade]');

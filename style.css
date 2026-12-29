@@ -366,3 +366,22 @@ html[lang="ar"] .admit-label{font-size:var(--fs-xs)}
 .state-legend .badge{flex:0 0 auto}
 .legend-gloss{font-size:var(--fs-xs);color:var(--muted);line-height:1.4}
 @media(max-width:620px){.state-legend{gap:5px 14px;margin-block-end:14px}.legend-gloss{font-size:var(--fs-xs)}}
+
+/* Four sections on the opportunities page: a heading, an optional one-line note, then the grid. */
+.opp-section{margin-block-start:34px}
+.opp-section:first-of-type{margin-block-start:22px}
+.section-head{font-size:var(--fs-h3);margin:0 0 4px;color:var(--green);letter-spacing:0}
+.section-intro{margin:0 0 16px;color:var(--ink-soft);font-size:.92rem;line-height:1.6}
+.opp-section .school-grid{margin-block-start:14px}
+.card-docs{background:var(--cream-deep);border:1px solid var(--line);border-radius:var(--r);padding:11px 13px;margin:0 0 12px}
+.card-docs>p{margin:3px 0 0;font-size:.85rem;line-height:1.6;color:var(--ink)}
+.soon-block{margin-block-start:26px;padding:16px 16px 4px;border:1px dashed var(--line);border-radius:var(--r);background:var(--wash)}
+.soon-block h3{margin:0 0 6px;font-size:.98rem;color:var(--green)}
+.soon-intro{margin:0 0 12px;font-size:.85rem;line-height:1.6;color:var(--ink-soft)}
+.soon-block ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.soon-block li{display:grid;gap:3px;padding-block-end:12px;border-block-end:1px solid var(--line)}
+.soon-block li:last-child{border-block-end:0}
+.soon-block b{font-size:.9rem}
+.soon-where{font-size:.82rem;color:var(--ink-soft)}
+.soon-why{font-size:.85rem;line-height:1.6}
+.soon-block a{font-size:.76rem;color:var(--green);word-break:break-all}
