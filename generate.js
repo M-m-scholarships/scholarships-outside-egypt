@@ -168,13 +168,13 @@ function nextDeadline(l) {
   return `<section class="next-deadline" data-next-deadline aria-label="${esc(b('أقرب ديدلاين','Next deadline')[l])}"><p class="nd-kicker">${b('أقرب ديدلاين','Next deadline')[l]}</p><p class="nd-name">${local(schoolHref('', s.slug), esc(s.calendar.name[l]))}</p><p class="nd-date">${esc(s.calendar.text[l])}</p><p class="nd-count">${countdown(s)}</p></section>`;
 }
 const desc = {
-  index:b(clip(db.tagline.ar),clip(db.tagline.en)),
-  opportunities:b(`دليل التقديم: ${schools.length} فرصة برّة مصر، بالديدلاين والرسوم والمتطلبات، ومكتوب جنب كل حاجة لينكها الرسمي.`,`Application guide: ${schools.length} opportunities outside Egypt, with deadlines, fees and requirements, and the official link next to each one.`),
-  guides:b(`${db.guide.length} خطوات عملية لتحسين فرص القبول: درجة الإنجليزي، العلاقة بالمدرسين، بروفايل واحد لأكتر من مدرسة، وديدلاين المساعدات.`,`${db.guide.length} practical steps to improve your chances: your English score, your teachers, one profile for several schools, and the aid deadline.`),
-  calendar:b(clip(db.calendarIntro.ar),clip(db.calendarIntro.en)),
-  about:b('مين عمل الموقع، ومصدر كل رقم فيه، وطريقة التصحيح.','Who made the site, where every figure comes from, and how to send a correction.'),
-  start:b(clip(db.startHere.intro.ar),clip(db.startHere.intro.en)),
-  help:b('مشاكل حصلت فعلًا مع ناس بنقدّم معاهم، وكل واحدة وحلها ومين المسؤول.','Real problems that happened to people applying, each with its fix and who is responsible.')
+  index:b('دليل للطلبة المصريين اللي بيدوّروا على منح ومدارس وبرامج برّة مصر: كل فرصة بميعادها ومستنداتها ولينكها الرسمي، وحلول للمشاكل اللي بتوقفك في التقديم.','A guide for Egyptian students looking for scholarships, schools and programmes outside Egypt: every opportunity with its deadline, documents and official link, plus fixes for what stops you applying.'),
+  opportunities:b('مدارس ومنح وبرامج صيفية ومسابقات وكورسات أونلاين برّة مصر، كل واحدة بالسن والصف والديدلاين والفلوس والمستندات، ولينك التقديم الرسمي.','Schools, scholarships, summer programmes, competitions and free online courses outside Egypt, each with its age, grade, deadline, cost and documents, and the official application link.'),
+  guides:b('سبع خطوات عملية ترفع بيها فرصك في القبول: درجة الإنجليزي، العلاقة بالمدرسين، بروفايل واحد لأكتر من مدرسة، وديدلاين المساعدات.','Seven practical steps that improve your chances of admission: your English score, your relationship with your teachers, one profile for several schools, and the aid deadline.'),
+  calendar:b('كل ديدلاينات الموقع في جدول واحد مرتب بالتاريخ، ومعاها حالة كل فرصة: مفتوحة، قفلت، أو بشرط مش أي حد بيحققه.','Every deadline on the site in one table ordered by date, with each opportunity’s status: open, closed, or a condition not everyone meets.'),
+  about:b('مين عمل برّة، ومنين كل رقم ومعلومة على الموقع، وإزاي تبعت تصحيح لو لقيت حاجة غلط.','Who made Barra, where every figure and fact on the site comes from, and how to send a correction.'),
+  start:b('مسار مرتب من أول ما تجمع أوراقك لحد ما تبعت التقديم: اللي تجمعه، اللي تطلبه، اللي تمتحنه، واللي تبعته، وإزاي تقرا الديدلاين.','An ordered path from gathering your papers to sending the application: what to collect, what to ask for, what to sit for, what to send, and how to read a deadline.'),
+  help:b('مشاكل حصلت فعلًا لناس بتقدّم، وكل واحدة بحلها ومين المسؤول عنها، وإزاي تبعت مشكلتك لو حصل معاك نفس الموقف.','Real problems people hit while applying, each with its fix and who is responsible, and how to send yours if it happened to you.')
 };
 // One complete opportunity card straight under the numbers, so a first-time reader
 // meets a real entry before the filters. Same card component as the list page.
@@ -328,8 +328,27 @@ const correction = l => {
   return `<section class="correction" id="correction"><h2>${b('لقيت معلومة غلط؟ ابعتلي','Found something wrong? Tell me')[l]}</h2><p>${b('لو لقيت رقم أو شرط أو لينك غلط، اكتب الغلط فين وإيه الصح، ولو معاك لينك من موقع الجهة حطه. مش لازم تكتب إيميل، بس لو عايزين رد سيبه.','If a figure, a condition or a link is wrong, say where it is and what it should be, and add a link from the institution’s site if you have one. You don’t have to leave an email, but if you want a reply, add one.')[l]}</p><form class="correction-form" action="${esc(cfg.endpoint)}" method="POST"><input type="hidden" name="access_key" value="${esc(cfg.key||'')}"><input type="hidden" name="subject" value="Bara — correction"><input type="hidden" name="redirect" value="${SITE}about.html?sent=1#correction"><input type="hidden" name="page" value="" data-correction-page><label>${b('المعلومة فين؟','Where is it?')[l]}<select name="where">${places.map(o=>`<option>${esc(o)}</option>`).join('')}</select></label><label>${b('إيه الغلط؟','What’s wrong?')[l]}<textarea name="message" rows="4" required></textarea></label><label>${b('لينك المصدر (لو موجود)','Source link (if you have one)')[l]}<input type="url" name="source" inputmode="url"></label><label>${b('إيميلك (اختياري، لو عايزين رد)','Your email (optional, if you want a reply)')[l]}<input type="email" name="email" autocomplete="email"></label><input type="text" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit" class="button">${b('ابعت التصحيح','Send the correction')[l]}</button></form><p class="correction-sent" data-correction-sent hidden>${b('وصل، شكرًا. لو حطيت إيميل، الرد هيجيلكم عليه.','Sent, thank you. If you left an email, the reply will come there.')[l]}</p></section>`;
 };
 
+// One sentence that says what this opportunity is, for the search result and the
+// link preview: type, place and what the award covers. No dates, so it cannot age.
+function instSummary(s,l){
+  const keys = s.countries || [];
+  const online = keys.includes('online') || keys.includes('worldwide');
+  const place = keys.filter(k => k !== 'online' && k !== 'worldwide').map(k => (db.countries[k] || {})[l]).filter(Boolean).join(l === 'ar' ? ' و' : ' and ');
+  const where = online ? b('أونلاين','online')[l] : b(`في ${place}`, `in ${place}`)[l];
+  const a = s.award || 'unpublished';
+  const awardText = a === 'free' && s.type === 'course' ? ''
+    : a === 'unpublished' ? b('المنحة مش منشورة على صفحتهم.','Award not published on their page.')[l]
+    : s.type === 'competition' ? b('فيها جوايز.','It carries prizes.')[l]
+    : a === 'free' ? b('مجاني.','Free.')[l]
+    : a === 'fullpartial' ? b('المنحة كاملة أو جزئية.','Full or partial award.')[l]
+    : a === 'full' ? b('المنحة كاملة.','Full award.')[l]
+    : b('المنحة جزئية.','Partial award.')[l];
+  return l === 'ar'
+    ? `${s.name.ar} — ${typeLabel(s,'ar')} ${where}. ${awardText} السن والصف والمستندات ولينك التقديم الرسمي.`
+    : `${s.name.en} — ${typeLabel(s,'en').toLowerCase()} ${where}. ${awardText} Age, grade, documents and the official application link.`;
+}
 for (const [i,s] of schools.entries()) {
-  const instDesc=b(clip(`${s.name.ar} · ${field(s,'Country').ar} · ${field(s,'Deadline').ar}`),clip(`${s.name.en} · ${field(s,'Country').en} · ${field(s,'Deadline').en}`));
+  const instDesc=b(clip(instSummary(s,'ar')),clip(instSummary(s,'en')));
   save(`institutions/${s.slug}.html`,'institution',s.name,'../',instDesc,l=>{
     const neighbor=(n,label)=>n?local(schoolHref('../',n.slug),`<span>${esc(label)}</span><strong><bdi>${esc(n.name[l])}</bdi></strong>`):'';
     const grouped = detailGroups.map(g=>s.fields.filter(f=>g.labels.includes(f.label.en)));
@@ -383,7 +402,7 @@ const sourcesPage = l => {
   }).join('');
   return `${titleBlock(b('المصادر','Sources')[l],b('كل جملة ومنين جت','Every sentence and where it came from')[l],b('دي الجمل اللي اتاخدت منها قرارات الأهلية والتغطية على الموقع، مقتبسة زي ما هي من صفحة الجهة نفسها. آخر مراجعة كاملة: 27 ديسمبر 2026. تسع فرص ديدلاينها لسه من مراجعة 25 ديسمبر، ومعلّمة تحت. لو حاجة على الموقع مش مدعومة بجملة هنا، يبقى مش المفروض تبقى على الموقع.','These are the sentences the eligibility and coverage decisions on the site rest on, quoted as written on the organisation\u2019s own page. Last full review: 27 December 2026. Nine opportunities still carry a deadline from the 25 December review, and are marked below. If something on the site is not backed by a sentence here, it should not be on the site.')[l])}<div class="sources">${rows}</div>${rejectedBlock(l)}`;
 };
-save('sources.html','sources',b('المصادر','Sources'),'',b('الجمل الرسمية اللي قرارات الأهلية على الموقع مبنية عليها، لكل فرصة.','The official sentences the site\u2019s eligibility decisions rest on, for every opportunity.'),sourcesPage);
+save('sources.html','sources',b('المصادر','Sources'),'',b('الجمل الرسمية اللي قرارات الأهلية على الموقع مبنية عليها، منقولة زي ما هي من صفحة كل جهة، ومعاها الفرص اللي استبعدناها وليه.','The official sentences the site\u2019s eligibility decisions rest on, quoted word for word from each organisation\u2019s page, with the opportunities left out and why.'),sourcesPage);
 save('about.html','about',sections.about,'',desc.about,l=>`${titleBlock(sections.about[l],b('المقدمة','Introduction')[l])}<article class="readable about">${db.aboutOpening?`<p class="about-byline">${esc(db.aboutOpening[l].split('\n\n')[0])}</p>${db.aboutVoice?`<p class="about-voice">${esc(db.aboutVoice[l])}</p>`:''}${prose(db.aboutOpening[l].split('\n\n').slice(1).join('\n\n'))}`:''}${prose(db.intro[l].split('\n\n').slice(1).join('\n\n'))}<h2>${b('ملاحظة على المصادر','A note on sources')[l]}</h2>${prose(db.sourceNote[l])}${note(l)}<p class="sources-link">${b('كل جملة اتاخدت منها قرارات الأهلية، زي ما هي من صفحة الجهة، موجودة في ','Every sentence the eligibility decisions rest on, quoted from the organisation\u2019s own page, is on ')[l]}${local('sources.html',b('صفحة المصادر','the sources page')[l])}.</p>${correction(l)}</article>`);
 
 // Same shape as the guide page: a decision line, at most two short lines, and a
