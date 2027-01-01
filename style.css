@@ -49,10 +49,11 @@ html[lang="ar"] .menu-toggle{font-family:var(--arabic);font-size:.92rem}
 .menu-panel a:hover{background:var(--wash);color:var(--green)}
 .menu-panel a[aria-current="page"]{color:var(--green);font-weight:700;background:var(--wash)}
 .menu-panel a[aria-current="page"]::after{content:"";margin-inline-start:auto;inline-size:6px;block-size:6px;border-radius:50%;background:var(--green);flex:0 0 auto}
-/* From 900px up the section list sits in the header itself; the button is only
-   for narrow screens. Same links, same order, no extra chrome. */
-@media(min-width:900px){
+/* From 1024px up the section list sits in the header itself; below that the
+   button keeps the header on one line. Same links, same order, no extra chrome. */
+@media(min-width:1024px){
   .menu-toggle{display:none}
+  .menu{margin-inline-start:18px}
   .menu-panel{position:static;display:block!important;min-inline-size:0;max-inline-size:none;padding:0;border:0;background:none;box-shadow:none}
   .menu-panel[hidden]{display:block!important}
   .menu-panel ul{display:flex;align-items:center;gap:2px;flex-wrap:wrap}
