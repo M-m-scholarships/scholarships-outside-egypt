@@ -300,6 +300,20 @@ html[lang="ar"] .chip-label{letter-spacing:0;font-size:.76rem}
 .detail-fields>div:last-child{border:0}
 .detail-fields dt{font-weight:700;color:var(--green);font-size:.9rem}
 .detail-fields dd,.date-detail{overflow-wrap:anywhere}
+.factsheet{margin-block-start:26px}
+.factsheet h2{font-size:var(--fs-body);color:var(--green);margin-block-end:9px}
+.fact-rows{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin:0}
+.fact-row{display:grid;grid-template-columns:minmax(120px,1fr) minmax(0,3.6fr);gap:6px 14px;padding:11px 16px;border-block-end:1px solid var(--line)}
+.fact-row:last-child{border:0}
+.fact-row dt{font-weight:700;color:var(--green);font-size:.86rem}
+.fact-row dd{margin:0;overflow-wrap:anywhere;font-size:.95rem}
+.fact-tag{display:inline-block;margin-inline-start:8px;padding:1px 8px;border-radius:var(--r);font-size:.72rem;font-weight:700;white-space:nowrap;vertical-align:middle}
+.fact-tag.ok{color:var(--green);background:var(--wash)}
+.fact-tag.nc{color:var(--amber);background:var(--amber-wash)}
+.fact-np{color:var(--grey);font-size:.86rem}
+.fact-note{margin-block-start:10px;font-size:.82rem;color:var(--muted)}
+@media(max-width:620px){.fact-row{grid-template-columns:minmax(0,1fr);gap:2px}}
+
 .url{overflow-wrap:anywhere;unicode-bidi:isolate;display:inline-block;max-width:100%}
 .research-note{margin-block-start:24px;padding:12px 15px;border-radius:var(--r);border-inline-start:3px solid var(--green);background:var(--sand);font-size:.9rem;color:var(--muted)}
 .research-note strong{color:var(--ink)}

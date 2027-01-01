@@ -274,6 +274,9 @@ const detailGroups = [
   {heading:b('ملاحظات','Notes'),labels:['Status','Note','Why it\u2019s not available','Why it\u2019s not a fit']}
 ];
 const detailTop = new Set(['Country','Deadline']);
+const factCovered = new Set(['Country','Deadline','Application link','Fees','Tests','Application system','Recommendation','Recommendations','Interview','Eligibility','Financial aid']);
+const leftoverSection = (s,l) => { const rest = s.fields.filter(f => !factCovered.has(f.label.en)); return rest.length ? `<section class="detail-section"><h2>${b('ملاحظات','Notes')[l]}</h2><dl class="detail-fields">${rest.map(f=>`<div><dt>${esc(f.label[l])}</dt><dd>${rich(f.text[l])}</dd></div>`).join('')}</dl></section>` : ''; };
+
 
 // Three lines on an entry: who it suits, what the selection weighs (only what the
 // institution publishes, "not published" where it says nothing), and one step to
@@ -347,6 +350,54 @@ function instSummary(s,l){
     ? `${s.name.ar} — ${typeLabel(s,'ar')} ${where}. ${awardText} السن والصف والمستندات ولينك التقديم الرسمي.`
     : `${s.name.en} — ${typeLabel(s,'en').toLowerCase()} ${where}. ${awardText} Age, grade, documents and the official application link.`;
 }
+
+// Fact sheet: the fields a reader checks, each marked with what it rests on.
+// A value is shown only where the entry already holds it; nothing is filled in.
+const factLabels = {
+  ok: b('مؤكد','Confirmed'), np: b('مش منشور على صفحتهم','Not published'), nc: b('محتاج تأكيد','Needs confirmation')
+};
+const condOf = (s,l) => {
+  const c = COND[s.slug] || {};
+  const el = s.eligibility || {};
+  let age = c.age ? c.age[l] : null, grade = c.grade ? c.grade[l] : null;
+  if (!age) {
+    if (el.birthFrom || el.birthTo) age = l==='ar' ? `من مواليد ${el.birthFrom?dateLabel(el.birthFrom,'ar'):'…'} لحد ${el.birthTo?dateLabel(el.birthTo,'ar'):'…'}` : `Born between ${el.birthFrom||'…'} and ${el.birthTo||'…'}`;
+    else if (el.ageMin || el.ageMax) age = l==='ar' ? `من ${el.ageMin||'…'} لـ${el.ageMax||'…'} سنة` : `Ages ${el.ageMin||'…'} to ${el.ageMax||'…'}`;
+  }
+  if (!grade && el.minCompletedGrade) grade = l==='ar' ? `بعد إتمام ${(grades.find(x=>x.v===el.minCompletedGrade)||{}).ar||''}` : `After completing grade ${el.minCompletedGrade}`;
+  return {age, grade};
+};
+const factSheet = (s,l) => {
+  const F = n => { const f = s.fields.find(x => x.label.en === n); return f ? f.text[l] : null; };
+  const el = s.eligibility || {};
+  const q = sources[s.slug] || {};
+  const {age, grade} = condOf(s,l);
+  const rows = [];
+  // A row with a value is marked confirmed (or needs-confirmation when the entry
+  // itself says the fact is from an older review). A row with no value says so.
+  const add = (label, val, state='ok') => rows.push(`<div class="fact-row"><dt>${label}</dt><dd>${val?`${val}<span class="fact-tag ${state}">${factLabels[state][l]}</span>`:`<span class="fact-np">${factLabels.np[l]}</span>`}</dd></div>`);
+  add(b('الاسم الرسمي','Official name')[l], esc(s.name[l]), 'ok');
+  add(b('الجهة','Institution')[l], esc(s.name[l]), 'ok');
+  add(b('البلد','Country')[l], F('Country'), 'ok');
+  add(b('الفئة','Category')[l], esc(typeLabel(s,l)), 'ok');
+  add(b('وصف قصير','Short description')[l], esc(instSummary(s,l)), 'ok');
+  add(b('الأهلية','Eligibility')[l], esc(F('Eligibility') || (el.note ? el.note[l] : '')), 'ok');
+  add(b('الجنسيات المؤهلة','Eligible nationalities')[l], s.who ? esc(s.who[l]) : null);
+  add(b('السن','Age')[l], age ? esc(age) : null);
+  add(b('الشروط الدراسية','Academic requirements')[l], grade ? esc(grade) : null);
+  add(b('التمويل','Funding')[l], esc(F('Financial aid') || (s.money ? s.money[l] : '')), 'ok');
+  add(b('رسوم التقديم','Application fee')[l], F('Fees'));
+  add(b('المستندات المطلوبة','Required documents')[l], s.docs ? esc(s.docs[l]) : null, 'ok');
+  add(b('التوصيات','Recommendation requirements')[l], F('Recommendations') || F('Recommendation'));
+  add(b('متطلبات الإنجليزية والامتحانات والمقابلات','English, tests and interviews')[l], [F('Tests'), F('Interview')].filter(Boolean).join(' ') || null);
+  add(b('خطوات التقديم','Application steps')[l], F('Application system') || null);
+  add(b('الديدلاين بتوقيته','Deadline with its timezone')[l], s.calendar && s.calendar.text ? esc(s.calendar.text[l]) : null, q.deadlineFrom ? 'nc' : 'ok');
+  add(b('لينك التقديم الرسمي','Official application link')[l], `<a class="url" dir="ltr" href="${esc(s.url)}" rel="noopener">${esc(s.url.replace(/^https?:\/\//,''))}</a>`, 'ok');
+  add(b('المصدر الرسمي','Official source link')[l], el.source ? `<a class="url" dir="ltr" href="${esc(el.source)}" rel="noopener">${esc(el.source.replace(/^https?:\/\//,''))}</a>` : null);
+  add(b('آخر مراجعة','Last verified')[l], esc(dateLabel(db.researchDate,l)), 'ok');
+  return `<section class="factsheet"><h2>${b('بطاقة الفرصة','Fact sheet')[l]}</h2><dl class="fact-rows">${rows.join('')}</dl><p class="fact-note">${b('«مؤكد» يعني المعلومة من صفحة الجهة نفسها. «مش منشور على صفحتهم» يعني الجهة ما نشرتش المعلومة. «محتاج تأكيد» يعني المعلومة موجودة بس محتاجة مراجعة.','Confirmed means the fact comes from the institution’s own page. Not published means the institution does not state it. Needs confirmation means the fact is here but should be checked again.')[l]}</p></section>`;
+};
+
 for (const [i,s] of schools.entries()) {
   const instDesc=b(clip(instSummary(s,'ar')),clip(instSummary(s,'en')));
   save(`institutions/${s.slug}.html`,'institution',s.name,'../',instDesc,l=>{
@@ -355,7 +406,7 @@ for (const [i,s] of schools.entries()) {
     const leftover = s.fields.filter(f=>!detailTop.has(f.label.en) && !detailGroups.some(g=>g.labels.includes(f.label.en)));
     grouped[grouped.length-1] = grouped[grouped.length-1].concat(leftover);
     const sections = detailGroups.map((g,i)=>grouped[i].length?`<section class="detail-section"><h2>${esc(g.heading[l])}</h2><dl class="detail-fields">${grouped[i].map(f=>`<div><dt>${esc(f.label[l])}</dt><dd>${rich(f.text[l])}</dd></div>`).join('')}</dl></section>`:'').join('');
-    return `<article class="detail"><div class="backline">${local('../opportunities.html',b('كل الفرص','All opportunities')[l])}<span class="ordinal">${String(s.number).padStart(2,'0')} / ${schools.length}</span></div><header class="detail-head"><div class="detail-head-copy"><div class="detail-status">${statusBadge(s.status,badgeLabel(s,l),status.closed[l],s)}</div><h1><bdi>${esc(s.name[l])}</bdi></h1><p class="lead">${rich(field(s,'Country')[l])}</p><p class="actions"><a class="button" href="${esc(s.url)}">${official[l]}</a>${shareButton(s,l)}</p></div><div class="detail-deadline"><p class="deadline-label">${b('الديدلاين','Deadline')[l]}</p><p class="deadline-text">${rich(field(s,'Deadline')[l])}</p>${countdown(s)?`<p class="deadline-count">${countdown(s)}</p>`:''}<p class="count-note">${esc(countNote[l])}</p><p class="plan-link">${local('../start.html#plan',b('إزاي تخطط من الديدلاين','Plan backwards from the deadline')[l])}</p><div class="deadline-money"><p class="deadline-label">${b('الفلوس','Money')[l]}</p><p class="money-text">${rich(s.money[l])}</p></div></div></header>${fitCard(s,l)}${timelineBlock(s,l)}${prepareBlock(s,l)}${sections}${note(l)}<nav class="neighbors" aria-label="${b('الفرص المجاورة','Adjacent opportunities')[l]}">${neighbor(schools[i-1],b('الفرصة اللي قبلها','Previous opportunity')[l])}${neighbor(schools[i+1],b('الفرصة اللي بعدها','Next opportunity')[l])}</nav></article>`;
+    return `<article class="detail"><div class="backline">${local('../opportunities.html',b('كل الفرص','All opportunities')[l])}<span class="ordinal">${String(s.number).padStart(2,'0')} / ${schools.length}</span></div><header class="detail-head"><div class="detail-head-copy"><div class="detail-status">${statusBadge(s.status,badgeLabel(s,l),status.closed[l],s)}</div><h1><bdi>${esc(s.name[l])}</bdi></h1><p class="lead">${rich(field(s,'Country')[l])}</p><p class="actions"><a class="button" href="${esc(s.url)}">${official[l]}</a>${shareButton(s,l)}</p></div><div class="detail-deadline"><p class="deadline-label">${b('الديدلاين','Deadline')[l]}</p><p class="deadline-text">${rich(field(s,'Deadline')[l])}</p>${countdown(s)?`<p class="deadline-count">${countdown(s)}</p>`:''}<p class="count-note">${esc(countNote[l])}</p><p class="plan-link">${local('../start.html#plan',b('إزاي تخطط من الديدلاين','Plan backwards from the deadline')[l])}</p><div class="deadline-money"><p class="deadline-label">${b('الفلوس','Money')[l]}</p><p class="money-text">${rich(s.money[l])}</p></div></div></header>${fitCard(s,l)}${timelineBlock(s,l)}${prepareBlock(s,l)}${factSheet(s,l)}${leftoverSection(s,l)}${note(l)}<nav class="neighbors" aria-label="${b('الفرص المجاورة','Adjacent opportunities')[l]}">${neighbor(schools[i-1],b('الفرصة اللي قبلها','Previous opportunity')[l])}${neighbor(schools[i+1],b('الفرصة اللي بعدها','Next opportunity')[l])}</nav></article>`;
   });
 }
 // One decision line per section, at most two short lines under it, and any
