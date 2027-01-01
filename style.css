@@ -49,6 +49,18 @@ html[lang="ar"] .menu-toggle{font-family:var(--arabic);font-size:.92rem}
 .menu-panel a:hover{background:var(--wash);color:var(--green)}
 .menu-panel a[aria-current="page"]{color:var(--green);font-weight:700;background:var(--wash)}
 .menu-panel a[aria-current="page"]::after{content:"";margin-inline-start:auto;inline-size:6px;block-size:6px;border-radius:50%;background:var(--green);flex:0 0 auto}
+/* From 900px up the section list sits in the header itself; the button is only
+   for narrow screens. Same links, same order, no extra chrome. */
+@media(min-width:900px){
+  .menu-toggle{display:none}
+  .menu-panel{position:static;display:block!important;min-inline-size:0;max-inline-size:none;padding:0;border:0;background:none;box-shadow:none}
+  .menu-panel[hidden]{display:block!important}
+  .menu-panel ul{display:flex;align-items:center;gap:2px;flex-wrap:wrap}
+  .menu-panel a{min-block-size:38px;padding:6px 10px;font-size:.9rem;white-space:nowrap}
+  .menu-panel a[aria-current="page"]{background:none;padding-inline:10px}
+  .menu-panel a[aria-current="page"]::after{content:none}
+  .menu-panel a[aria-current="page"]{box-shadow:inset 0 -2px 0 var(--green);border-radius:0}
+}
 main{padding-block:42px 62px}
 h1,h2,h3,p,ul,ol,dl,dd{margin-block:0}
 dd{margin-inline:0}
@@ -120,6 +132,16 @@ html[lang="ar"] .kicker{letter-spacing:0;text-transform:none;font-size:.86rem}
 .picker-row{display:grid;gap:7px}
 .picker-label{font-size:.86rem;font-weight:700;color:var(--green)}
 .picker-pills{display:flex;flex-wrap:wrap;gap:7px}
+/* Filters folded behind one control; the count says how many are in use. */
+.filter-drawer{margin:0 0 18px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.filter-summary{display:flex;align-items:center;gap:8px;min-block-size:44px;padding:0 14px;font-size:.92rem;font-weight:700;color:var(--green);cursor:pointer;list-style:none}
+.filter-summary::-webkit-details-marker{display:none}
+.filter-summary::after{content:"";margin-inline-start:auto;inline-size:8px;block-size:8px;border-inline-end:2px solid currentColor;border-block-end:2px solid currentColor;transform:rotate(45deg);transition:transform .15s}
+.filter-drawer[open] .filter-summary::after{transform:rotate(-135deg)}
+.filter-count{display:inline-flex;align-items:center;justify-content:center;min-inline-size:20px;block-size:20px;padding:0 6px;border-radius:999px;background:var(--green);color:#fdfbf5;font-size:.75rem;font-weight:700}
+.filter-count[hidden]{display:none}
+.filter-drawer[data-active="0"] .filter-summary{color:var(--ink);font-weight:600}
+.filter-drawer .pickers{padding:2px 14px 14px;margin:0}
 .pill{appearance:none;font:inherit;font-size:.9rem;font-weight:600;min-height:44px;min-width:40px;padding:0 6px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);cursor:pointer;line-height:1.2}
 .pill:hover{border-color:var(--green)}
 .pill.on{background:var(--green);border-color:var(--green);color:#fdfbf5}
@@ -315,6 +337,17 @@ html[lang="ar"] .chip-label{letter-spacing:0;font-size:.76rem}
 @media(max-width:620px){.fact-row{grid-template-columns:minmax(0,1fr);gap:2px}}
 
 .url{overflow-wrap:anywhere;unicode-bidi:isolate;display:inline-block;max-width:100%}
+.card-more{margin-block-start:12px;border-block-start:1px solid var(--line);padding-block-start:10px}
+.card-more summary{display:flex;align-items:center;gap:6px;min-block-size:40px;font-size:.88rem;font-weight:700;color:var(--green);cursor:pointer;list-style:none}
+.card-more summary::-webkit-details-marker{display:none}
+.card-more summary::after{content:"";inline-size:7px;block-size:7px;border-inline-end:2px solid currentColor;border-block-end:2px solid currentColor;transform:rotate(45deg);transition:transform .15s}
+.card-more[open] summary::after{transform:rotate(-135deg)}
+.card-more>*+*{margin-block-start:10px}
+.src-summary{margin:4px 0 8px;font-size:.9rem;line-height:1.6;color:var(--muted)}
+.src-quotes summary{display:inline-flex;align-items:center;gap:6px;min-block-size:36px;font-size:.86rem;font-weight:700;color:var(--green);cursor:pointer;list-style:none}
+.src-quotes summary::-webkit-details-marker{display:none}
+.src-quotes summary::after{content:"";inline-size:7px;block-size:7px;border-inline-end:2px solid currentColor;border-block-end:2px solid currentColor;transform:rotate(45deg);transition:transform .15s}
+.src-quotes[open] summary::after{transform:rotate(-135deg)}
 .research-note{margin-block-start:24px;padding:12px 15px;border-radius:var(--r);border-inline-start:3px solid var(--green);background:var(--sand);font-size:.9rem;color:var(--muted)}
 .research-note strong{color:var(--ink)}
 .neighbors{display:flex;justify-content:space-between;gap:12px;margin-block-start:16px}

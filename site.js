@@ -220,6 +220,14 @@
       const all = [...document.querySelectorAll('[data-school]')];
       const none = typed.length > 0 && all.length > 0 && all.every(c => c.hidden);
       for (const note of document.querySelectorAll('[data-search-empty]')) note.hidden = !none;
+      // The filter control carries the number of pills in use, so a narrowed list
+      // always says why it is narrowed while the pills themselves stay folded.
+      const active = (pickedAge ? 1 : 0) + (pickedGrade ? 1 : 0);
+      for (const badge of document.querySelectorAll('[data-filter-count]')) {
+        badge.textContent = active ? String(active) : '';
+        badge.hidden = !active;
+      }
+      for (const drawer of document.querySelectorAll('[data-filter-drawer]')) drawer.dataset.active = String(active);
       arrange();
     };
     // The home page carries the same box: it hands the word to this page as ?q=.
