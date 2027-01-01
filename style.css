@@ -91,7 +91,7 @@ html[lang="ar"] .kicker{letter-spacing:0;text-transform:none;font-size:.86rem}
 .rejected li span{font-size:.85rem;color:var(--muted);line-height:1.6}
 .sources{display:grid;gap:14px;margin-block-start:18px}
 .src{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
-.src h2{margin:0;font-size:1.02rem;line-height:1.4}
+.src h2{margin:0;font-size:1.02rem;line-height:1.4;overflow-wrap:anywhere}
 .src h2 a{color:var(--ink);text-decoration:none}
 .src h2 a:hover{color:var(--green);text-decoration:underline}
 .src-url{margin:2px 0 10px;font-size:.76rem;word-break:break-all}
@@ -99,7 +99,7 @@ html[lang="ar"] .kicker{letter-spacing:0;text-transform:none;font-size:.86rem}
 .src dl{margin:0;display:grid;gap:8px}
 .src dl>div{display:grid;grid-template-columns:72px minmax(0,1fr);gap:10px;align-items:start}
 .src dt{font-size:.8rem;font-weight:700;color:var(--muted)}
-.src dd{margin:0;font-size:.9rem;line-height:1.6}
+.src dd{margin:0;font-size:.9rem;line-height:1.6;overflow-wrap:anywhere}
 .quote{display:block;margin:0 0 4px;line-height:1.65}
 .quote[dir="ltr"]{text-align:start}
 .quote-note{display:block;color:var(--muted);font-size:.84rem;margin-block-start:4px}

@@ -4,6 +4,8 @@
   const state = () => new URLSearchParams(disk ? location.hash.startsWith('#view:') ? location.hash.slice(6) : '' : location.search);
   let preferred;
   try { preferred = localStorage.getItem('scholarships-language'); } catch {}
+  const fromLink = state().get('lang');
+  if (['ar','en'].includes(fromLink)) { preferred = fromLink; try { localStorage.setItem('scholarships-language',fromLink); } catch {} }
   const chosen = () => ['ar','en'].includes(state().get('lang')) ? state().get('lang') : preferred === 'en' ? 'en' : 'ar';
   const setDocument = lang => {
     document.documentElement.lang = lang;
@@ -307,8 +309,16 @@
     for (const form of document.querySelectorAll('.correction-form')) {
       const page = form.querySelector('[data-correction-page]');
       if (page) page.value = location.href.split('#')[0];
+      form.addEventListener('submit', () => {
+        const btn = form.querySelector('button[type="submit"]');
+        if (!btn || btn.disabled) return;
+        btn.disabled = true;
+        if (btn.dataset.sending) btn.textContent = btn.dataset.sending;
+      });
     }
     if (new URLSearchParams(location.search).get('sent') === '1') {
+      const shown = [...document.querySelectorAll('.correction')].find(x => x.offsetParent !== null);
+      if (shown) requestAnimationFrame(() => shown.scrollIntoView());
       for (const section of document.querySelectorAll('.correction')) {
         const form = section.querySelector('.correction-form');
         if (form) form.hidden = true;
